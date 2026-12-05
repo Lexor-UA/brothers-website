@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T00:49:56.282Z",
+  "updatedAt": "2026-12-05T01:12:50.950Z",
   "club": {
     "name": "Brothers",
     "abbr": "BRS",
@@ -24,7 +24,7 @@
       "cleanSheets": 22,
       "goalsScored": 165,
       "goalsConceded": 116,
-      "avgPossession": "51.1%",
+      "avgPossession": "51.2%",
       "passSuccess": "80.4%",
       "avgXg": 2.84
     },

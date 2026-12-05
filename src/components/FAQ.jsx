@@ -76,7 +76,7 @@ export default function FAQ() {
             Головний трофей клубу на сьогодні — <strong className="text-[#D4AF37]">Кубок UCFL (10 Сезон)</strong>, завойований у запеклій боротьбі серед найсильніших команд України.
           </p>
           <p>
-            Brothers виступає в європейських дивізіонах <strong className="text-[#FBF8F0]">VPG Europe (League Four, SuperLeague Series)</strong>, кубках <strong className="text-[#FBF8F0]">VPG Pro Series</strong> та національній лізі й Кубку <strong className="text-[#FBF8F0]">UCFL</strong> (достовірна статистика на <code className="text-[#D4AF37]">ucfl.pro</code>). Стратегічною метою команди є кваліфікація на грандіозний європейський LAN-фінал в Амстердамі з призовим фондом <strong className="text-[#D4AF37]">$10,000</strong>.
+            Brothers виступає у двох чемпіонатах — <strong className="text-[#FBF8F0]">Лізі UCFL</strong> та <strong className="text-[#FBF8F0]">VPG League Four</strong> — і в трьох кубках: <strong className="text-[#FBF8F0]">VPG Pro Series Cup</strong>, <strong className="text-[#FBF8F0]">Sunday League Cup</strong> (VPG SuperLeague Series) та <strong className="text-[#FBF8F0]">Кубку UCFL</strong> (достовірна статистика UCFL — на <code className="text-[#D4AF37]">ucfl.pro</code>). Стратегічною метою команди є кваліфікація на європейський LAN-фінал в Амстердамі з призовим фондом <strong className="text-[#D4AF37]">$10,000</strong>.
           </p>
         </div>
       ),

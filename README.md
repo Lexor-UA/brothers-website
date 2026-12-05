@@ -7,7 +7,7 @@
 - **Засновники клубу:** Lexor (Олександр Спіян) та Gorchak (Петро Горчак)
 - **Головний тренер:** Dr. House (Олександр Сірик)
 - **Титули:** Володарі Кубка UCFL (10 Сезон)
-- **Турніри:** Ліга та Кубок UCFL (`ucfl.pro`), VPG Europe League Four, VPG SuperLeague Series, VPG European Pro Series (`virtualprogaming.com`)
+- **Турніри:** Ліга UCFL та VPG League Four; кубки — VPG Pro Series Cup, Sunday League Cup (VPG SuperLeague Series) та Кубок UCFL
 
 ---
 
@@ -15,7 +15,7 @@
 
 Проєкт містить автоматичний сканер `scripts/sync-stats.mjs`, який розділяє джерела правди:
 1. **`ucfl.pro` (`https://www.ucfl.pro/teams/4`)** — виключне джерело даних для **ліги UCFL**, **Кубка UCFL**, актуального складу та детальної статистики гравців у UCFL (за сезон та за весь час).
-2. **`virtualprogaming.com` (`https://api.virtualprogaming.com/public`)** — джерело даних для всіх **інших ліг VPG** (`League Four`, `SuperLeague Series`), кубкових турнірів **VPG Pro Series** (сітка плей-оф та набрані `Cup Points`) і статистики гравців у VPG (без дублювання дзеркала UCFL).
+2. **`virtualprogaming.com` (`https://api.virtualprogaming.com/public`)** — джерело даних для **VPG League Four**, кубків **VPG Pro Series Cup** та **Sunday League Cup** (сітка плей-оф, `Cup Points`) і статистики гравців у VPG (без дублювання дзеркала UCFL).
 
 Оновлення даних вручну:
 ```bash

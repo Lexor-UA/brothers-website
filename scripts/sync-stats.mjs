@@ -10,6 +10,11 @@ const SRC_OUT_PATH = path.join(ROOT_DIR, 'src', 'data', 'clubStats.json');
 const PUB_OUT_PATH = path.join(ROOT_DIR, 'public', 'data', 'club-stats.json');
 
 const VPG_API = 'https://api.virtualprogaming.com/public';
+const VPG_CDN = 'https://virtualprogaming.com/cdn-cgi/imagedelivery/cl8ocWLdmZDs72LEaQYaYw/';
+
+function vpgLogo(logoId) {
+  return logoId ? `${VPG_CDN}${logoId}/public` : null;
+}
 const VPG_UCFL_LEAGUE_ID = 2027; // Excluded from VPG stats because ucfl.pro is authoritative for UCFL
 
 const POS_EN_TO_UK = {
@@ -133,6 +138,7 @@ async function scrapeUcfl(ucflTeamUrl) {
           : 'D';
         return {
           opponent: lines[0] || '',
+          opponentLogo: item.querySelector('img')?.src || null,
           competition: lines[1] || 'UCFL Season 11',
           score: badgeEl?.innerText.trim() || '',
           outcome,
@@ -156,6 +162,7 @@ async function scrapeUcfl(ucflTeamUrl) {
             const lines = item.innerText.split('\n').map((s) => s.trim()).filter(Boolean);
             return {
               opponent: lines[0] || '',
+              opponentLogo: item.querySelector('img')?.src || null,
               competition: lines[1] || 'UCFL Season 11',
               date: lines[lines.length - 1] || '',
             };
@@ -355,6 +362,7 @@ async function scrapeUcfl(ucflTeamUrl) {
           return {
             rank: parseInt(tds[0], 10) || 0,
             team: tds[1] || '',
+            logo: tr.querySelector('img')?.src || null,
             played: parseInt(tds[2], 10) || 0,
             wins: parseInt(tds[3], 10) || 0,
             draws: parseInt(tds[4], 10) || 0,
@@ -371,30 +379,142 @@ async function scrapeUcfl(ucflTeamUrl) {
 
     const brothersStanding = leagueStandings.find((r) => r.team.toLowerCase() === 'brothers') || null;
 
-    // Click CUP tab on ucfl.pro homepage
+    // UCFL Cup bracket (homepage → "Cup" switch)
     let ucflCup = {
       season: currentSeasonNumber,
       defendingChampions: true,
       previousTitle: 'Володарі Кубка UCFL (Сезон 10)',
-      currentStage: 'Чвертьфінал (1/4 Фіналу)',
-      status: 'Сітка сформована • Brothers стартує з 1/4 фіналу (автопрохід 1/8)',
-      roundOf16Note: 'Brothers — Автопрохід (сіяний володар Кубка)',
-      matches: [],
+      rounds: [],
+      brothersPath: [],
+      currentStage: 'Чвертьфінал',
+      currentStageCode: 'QF',
+      projectedOpponent: null,
+      eliminated: false,
     };
 
-    const cupSwitch = page.locator('button:has-text("Cup"), a:has-text("Cup")').first();
+    const cupSwitch = page.locator('button:has-text("Cup")').first();
     if (await cupSwitch.count()) {
       await cupSwitch.click();
-      await page.waitForTimeout(1300);
-      const cupRawText = await page.evaluate(() =>
-        (document.querySelector('main')?.innerText || document.body.innerText).replace(/\s+/g, ' ')
-      );
-      if (cupRawText.includes('FINAL')) {
-        const hasQuarter = cupRawText.includes('QUARTER-FINAL');
-        const brothersDefault = /Brothers\s+Default/i.test(cupRawText);
-        if (brothersDefault && hasQuarter) {
-          ucflCup.currentStage = 'Чвертьфінал (1/4 Фіналу)';
-          ucflCup.status = 'Очікується старт 1/4 фіналу • Автопрохід 1/8';
+      await page.waitForTimeout(1500);
+      const rounds = await page.evaluate(() => {
+        return [...document.querySelectorAll('.cup-bracket .cup-bracket-round')].map((roundEl) => {
+          const title = roundEl.querySelector('.cup-bracket-round-title')?.innerText.trim() || '';
+          const matches = [...roundEl.querySelectorAll('.cup-bracket-match')].map((mEl) => {
+            const teams = [...mEl.querySelectorAll('.cup-bracket-team')].map((tEl) => {
+              const scoreEl = tEl.querySelector('.cup-bracket-team-score');
+              const penEl = tEl.querySelector('.cup-bracket-team-penalties');
+              const penText = penEl?.innerText.replace(/[()]/g, '').trim() || '';
+              const rawScore = scoreEl ? scoreEl.innerText.replace(penEl?.innerText || '', '').trim() : '';
+              return {
+                name: tEl.querySelector('.cup-bracket-team-name')?.innerText.trim() || tEl.innerText.trim(),
+                logo: tEl.querySelector('img')?.src || null,
+                score: rawScore === '' ? null : Number(rawScore),
+                penalties: penText === '' ? null : Number(penText),
+                winner: tEl.className.includes('cup-bracket-winner'),
+                loser: tEl.className.includes('cup-bracket-loser'),
+              };
+            });
+            return {
+              date: mEl.querySelector('.cup-bracket-match-date')?.innerText.trim() || null,
+              teams,
+            };
+          });
+          return { title, matches };
+        });
+      });
+
+      const codeFor = (title, count) => {
+        const t = title.toUpperCase();
+        if (t.includes('SEMI')) return { code: 'SF', label: '1/2' };
+        if (t.includes('QUARTER')) return { code: 'QF', label: '1/4' };
+        if (t === 'FINAL' || t.endsWith(' FINAL') || t === 'ФІНАЛ') return { code: 'FINAL', label: 'Фінал' };
+        if (t.includes('1/8') || count === 8) return { code: 'R016', label: '1/8' };
+        if (t.includes('1/16') || count === 16) return { code: 'R032', label: '1/16' };
+        return { code: t, label: title };
+      };
+
+      const normalizedRounds = rounds.map((r) => {
+        const meta = codeFor(r.title, r.matches.length);
+        return { ...meta, title: r.title, matches: r.matches };
+      });
+
+      if (normalizedRounds.length) {
+        ucflCup.rounds = normalizedRounds.map((r) => ({
+          code: r.code,
+          label: r.label,
+          matches: r.matches.map((m) => ({
+            date: m.date,
+            teams: m.teams.map((t) => ({ name: t.name, logo: t.logo, score: t.score, penalties: t.penalties, winner: t.winner })),
+          })),
+        }));
+
+        // Walk the bracket to build Brothers' path
+        const isBro = (t) => t?.name?.toLowerCase() === 'brothers';
+        let alive = true;
+        let lastStage = null;
+        for (let ri = 0; ri < normalizedRounds.length; ri++) {
+          const r = normalizedRounds[ri];
+          const mIdx = r.matches.findIndex((m) => m.teams.some(isBro));
+          if (mIdx === -1) continue;
+          const m = r.matches[mIdx];
+          const me = m.teams.find(isBro);
+          const opp = m.teams.find((t) => !isBro(t)) || null;
+          const isBye = !opp || /default|bye/i.test(opp.name) || m.teams.length < 2 || opp.name === '';
+          const played = me.score !== null && opp?.score !== null && opp?.score !== undefined;
+          let outcome = 'SCHEDULED';
+          if (isBye) outcome = 'BYE';
+          else if (me.winner) outcome = 'W';
+          else if (opp?.winner) outcome = 'L';
+          else if (played) outcome = me.score > opp.score ? 'W' : me.score < opp.score ? 'L' : 'D';
+
+          ucflCup.brothersPath.push({
+            stageCode: r.code,
+            stageLabel: r.label,
+            matchIndex: mIdx,
+            opponent: isBye ? null : opp.name,
+            opponentLogo: isBye ? null : opp.logo,
+            score: played && !isBye ? `${me.score}:${opp.score}` : null,
+            penalties: me.penalties !== null && opp?.penalties !== null && opp?.penalties !== undefined ? `${me.penalties}:${opp.penalties}` : null,
+            date: m.date,
+            outcome,
+          });
+          lastStage = { roundIndex: ri, matchIndex: mIdx, outcome };
+          if (outcome === 'L') alive = false;
+        }
+
+        ucflCup.eliminated = !alive;
+
+        if (lastStage && alive) {
+          const advanced = ['W', 'BYE'].includes(lastStage.outcome);
+          const nextRoundIdx = advanced ? lastStage.roundIndex + 1 : lastStage.roundIndex;
+          const nextRound = normalizedRounds[nextRoundIdx];
+          if (nextRound) {
+            ucflCup.currentStageCode = nextRound.code;
+            ucflCup.currentStage = nextRound.code === 'FINAL' ? 'Фінал' : nextRound.code === 'SF' ? 'Півфінал' : nextRound.code === 'QF' ? 'Чвертьфінал' : nextRound.label;
+
+            // Projected opponent: winner of the sibling match in the previous round
+            if (advanced) {
+              const prevRound = normalizedRounds[lastStage.roundIndex];
+              const siblingIdx = lastStage.matchIndex % 2 === 0 ? lastStage.matchIndex + 1 : lastStage.matchIndex - 1;
+              const sibling = prevRound.matches[siblingIdx];
+              const siblingWinner = sibling?.teams.find((t) => t.winner);
+              if (siblingWinner) {
+                const loser = sibling.teams.find((t) => !t.winner);
+                const fmt = (t) => `${t.score ?? ''}${t.penalties !== null ? ` (${t.penalties})` : ''}`;
+                ucflCup.projectedOpponent = {
+                  name: siblingWinner.name,
+                  logo: siblingWinner.logo,
+                  via: loser ? `${siblingWinner.name} ${fmt(siblingWinner)}:${fmt(loser)} ${loser.name}`.replace(/\s+:/, ':') : null,
+                };
+              }
+            }
+          } else if (lastStage.outcome === 'W') {
+            ucflCup.currentStage = 'Чемпіони 🏆';
+            ucflCup.currentStageCode = 'CHAMPION';
+          }
+        } else if (!alive) {
+          ucflCup.currentStage = 'Вибули';
+          ucflCup.currentStageCode = 'OUT';
         }
       }
     }
@@ -442,6 +562,7 @@ async function scrapeVpg(meta) {
         rank: idx + 1,
         team: row.team_name,
         slug: row.team_slug,
+        logo: vpgLogo(row.team_logo),
         played: row.played,
         wins: row.wins,
         draws: row.draws,
@@ -494,12 +615,14 @@ async function scrapeVpg(meta) {
       : totalRoundsObj?.total_rounds || 0;
 
     const knockoutMatches = [];
+    const rounds = [];
     for (let r = 0; r < totalRounds; r++) {
       const roundArr = await fetchJsonSafe(
         `${VPG_API}/tournaments/${encodeURIComponent(tSlug)}/knockout/matches/?round_num=${r}`
       );
       if (!Array.isArray(roundArr) || roundArr.length === 0) continue;
       const stageMeta = roundStageLabel(roundArr.length);
+      rounds.push({ index: r, code: stageMeta.code, label: stageMeta.label, matches: roundArr.length, pointsLT: stageMeta.pointsLT });
       const broMatches = roundArr.filter(
         (m) => m.home_slug === slug || m.away_slug === slug || m.home_name === 'Brothers' || m.away_name === 'Brothers'
       );
@@ -526,7 +649,8 @@ async function scrapeVpg(meta) {
           status: m.status,
           isHome,
           opponent,
-          score: m.status === 'complete' ? `${m.home_score}:${m.away_score}` : 'VS',
+          opponentLogo: vpgLogo(isHome ? m.away_logo : m.home_logo),
+          score: m.status === 'complete' ? `${myScore}:${oppScore}` : 'VS',
           homeName: m.home_name,
           awayName: m.away_name,
           outcome,
@@ -554,15 +678,17 @@ async function scrapeVpg(meta) {
       groupStanding,
       groupSize,
       totalRounds,
+      rounds,
       currentStage,
       guaranteedCupPoints,
+      eliminated: knockoutMatches.some((m) => m.outcome === 'L'),
       knockoutMatches,
     };
   }
 
-  const [proSeriesLT, superLeague] = await Promise.all([
-    scanTournament('European-Pro-Series-LT', 'VPG European Pro Series (Lower Tier)', 'EU Pro Series • Lower Tier'),
-    scanTournament('SuperLeague-Series', 'VPG SuperLeague Series', 'VPG International • SuperLeague'),
+  const [proSeriesLT, sundayCup] = await Promise.all([
+    scanTournament('European-Pro-Series-LT', 'VPG Pro Series Cup', 'European Pro Series • Lower Tier'),
+    scanTournament('SuperLeague-Series', 'Sunday League Cup', 'VPG SuperLeague Series • Неділя'),
   ]);
 
   // 3. Per-player VPG Season 20 match_data (STRICTLY excluding UCFL league_id=2027!)
@@ -580,6 +706,8 @@ async function scrapeVpg(meta) {
           datetime: m.datetime,
           homeName: m.home_name,
           awayName: m.away_name,
+          homeLogo: m.home_logo,
+          awayLogo: m.away_logo,
           homeScore: m.home_score,
           awayScore: m.away_score,
           status: m.status,
@@ -691,10 +819,16 @@ async function scrapeVpg(meta) {
         datetime: m.datetime,
         competition: m.tournamentName || m.leagueName || 'VPG Europe',
         opponent: isHome ? m.awayName : m.homeName,
-        score: `${m.homeScore}:${m.awayScore}`,
+        opponentLogo: vpgLogo(isHome ? m.awayLogo : m.homeLogo),
+        score: `${myScore}:${oppScore}`,
         outcome: myScore > oppScore ? 'W' : myScore < oppScore ? 'L' : 'D',
       };
     });
+
+  const leagueFourForm = discoveredVpgMatches
+    .filter((m) => m.competition === 'League Four')
+    .slice(0, 5)
+    .map((m) => m.outcome);
 
   return {
     season: currentVpgSeason,
@@ -712,11 +846,12 @@ async function scrapeVpg(meta) {
         season: currentVpgSeason,
         standing: l4Standing,
         tableTop: l4Table.slice(0, 6),
+        form: leagueFourForm,
       },
-      superLeague,
     },
     cups: {
       proSeriesLT,
+      sundayCup,
     },
     trophies: Array.isArray(trophies) ? trophies : [],
     contracts: activeContracts,

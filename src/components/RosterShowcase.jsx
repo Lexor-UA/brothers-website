@@ -165,7 +165,7 @@ export default function RosterShowcase({ onOpenAppModal, clubStats }) {
                 { label: 'Сухі / Відбори', value: `${vpgS20.cleanSheets || 0} / ${vpgS20.tackles || 0}` },
                 { label: 'Сер. Рейтинг', value: vpgS20.avgRating ? vpgS20.avgRating.toFixed(2) : '—' },
               ],
-          extraLabel: `Кубки VPG (Pro Series & SuperLeague): ${vpgS20.cupMatches || 0} ігор (${vpgS20.cupGoals || 0}Г + ${vpgS20.cupAssists || 0}А)`,
+          extraLabel: `Кубки VPG (Pro Series & Sunday League): ${vpgS20.cupMatches || 0} ігор (${vpgS20.cupGoals || 0}Г + ${vpgS20.cupAssists || 0}А)`,
         };
 
   return (

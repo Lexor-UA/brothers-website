@@ -7,8 +7,9 @@ export default function Hero({ clubStats }) {
   const ucflPts = clubStats?.ucfl?.standing?.points;
   const l4Rank = clubStats?.vpg?.leagues?.leagueFour?.standing?.rank;
   const l4Pts = clubStats?.vpg?.leagues?.leagueFour?.standing?.points;
-  const proSeriesStage = clubStats?.vpg?.cups?.proSeriesLT?.currentStage || '1/4 Фіналу';
-  const proSeriesPts = clubStats?.vpg?.cups?.proSeriesLT?.guaranteedCupPoints || 80;
+  const proSeriesStage = clubStats?.vpg?.cups?.proSeriesLT?.knockoutMatches?.find((m) => m.outcome === 'SCHEDULED')?.stageCode;
+  const sundayStage = clubStats?.vpg?.cups?.sundayCup?.knockoutMatches?.find((m) => m.outcome === 'SCHEDULED')?.stageCode;
+  const shortStage = { R064: '1/32', R032: '1/16', R016: '1/8', QF: '1/4', SF: '1/2', FINAL: 'Фінал' };
 
   const statsItems = [
     {
@@ -22,14 +23,14 @@ export default function Hero({ clubStats }) {
       detail: l4Pts ? `${l4Pts} очок • VPG Europe` : 'Європейський дивізіон',
     },
     {
-      label: 'VPG Pro Series Cup',
-      value: proSeriesStage.includes('1/4') ? '1/4 Фіналу' : proSeriesStage,
-      detail: `${proSeriesPts} Cup Points • LAN Шлях`,
+      label: 'Кубки VPG',
+      value: `${shortStage[proSeriesStage] || '1/4'} • ${shortStage[sundayStage] || '1/16'}`,
+      detail: 'Pro Series • Sunday League',
     },
     {
       label: 'Кубок UCFL',
       value: 'Володарі 🏆',
-      detail: 'Титул S10 • Старт S11 (1/4)',
+      detail: 'Титул S10 • старт S11 з 1/4',
     },
   ];
 

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T01:12:50.950Z",
+  "updatedAt": "2026-12-05T01:27:01.979Z",
   "club": {
     "name": "Brothers",
     "abbr": "BRS",
@@ -31,6 +31,7 @@
     "standing": {
       "rank": 2,
       "team": "Brothers",
+      "logo": "https://esports-teams.t3.storage.dev/teams/022c8f14-1a20-4bbb-96c1-20f459d6e378.png",
       "played": 15,
       "wins": 12,
       "draws": 2,
@@ -51,6 +52,7 @@
       {
         "rank": 1,
         "team": "PaV Esports",
+        "logo": "https://esports-teams.t3.storage.dev/teams/3a8d1e90-fd55-426e-a38a-d237950a075a.png",
         "played": 16,
         "wins": 14,
         "draws": 2,
@@ -70,6 +72,7 @@
       {
         "rank": 2,
         "team": "Brothers",
+        "logo": "https://esports-teams.t3.storage.dev/teams/022c8f14-1a20-4bbb-96c1-20f459d6e378.png",
         "played": 15,
         "wins": 12,
         "draws": 2,
@@ -89,6 +92,7 @@
       {
         "rank": 3,
         "team": "CFC Dirty",
+        "logo": "https://esports-teams.t3.storage.dev/teams/704336c3-046a-453d-8c46-ad0aac45a3d5.png",
         "played": 16,
         "wins": 11,
         "draws": 2,
@@ -108,6 +112,7 @@
       {
         "rank": 4,
         "team": "Red Ruta",
+        "logo": "https://esports-teams.t3.storage.dev/teams/e7bd2ade-9288-4ff5-849e-ce05e2d4efd5.png",
         "played": 18,
         "wins": 10,
         "draws": 4,
@@ -127,6 +132,7 @@
       {
         "rank": 5,
         "team": "Illusion",
+        "logo": "https://esports-teams.t3.storage.dev/teams/71dc4f1e-ab89-4364-aa4e-f5113d698c3d.png",
         "played": 18,
         "wins": 9,
         "draws": 6,
@@ -146,6 +152,7 @@
       {
         "rank": 6,
         "team": "Fallen Angels",
+        "logo": "https://esports-teams.t3.storage.dev/teams/1cad0f7f-9852-46db-aad2-1091bbfa2255.png",
         "played": 18,
         "wins": 9,
         "draws": 3,
@@ -166,6 +173,7 @@
     "recentMatches": [
       {
         "opponent": "VFC KRYVBASS",
+        "opponentLogo": "https://esports-teams.t3.storage.dev/teams/92131ffe-a05e-4734-ad09-85f85e3b36ee.png",
         "competition": "UCFL season 11 · Round 19",
         "score": "2:0",
         "outcome": "W",
@@ -173,6 +181,7 @@
       },
       {
         "opponent": "PaV Esports",
+        "opponentLogo": "https://esports-teams.t3.storage.dev/teams/3a8d1e90-fd55-426e-a38a-d237950a075a.png",
         "competition": "UCFL season 11 · Round 14",
         "score": "0:1",
         "outcome": "L",
@@ -180,6 +189,7 @@
       },
       {
         "opponent": "VFC Ukraine",
+        "opponentLogo": "https://esports-teams.t3.storage.dev/teams/5453270a-bbb6-478e-a759-b00689defe56.png",
         "competition": "UCFL season 11 · Round 15",
         "score": "11:1",
         "outcome": "W",
@@ -187,6 +197,7 @@
       },
       {
         "opponent": "VFC Crystall",
+        "opponentLogo": "https://esports-teams.t3.storage.dev/teams/082cb5e3-8b5b-430a-a558-1af5d3e5cdca.png",
         "competition": "UCFL season 11 · Round 13",
         "score": "5:0",
         "outcome": "W",
@@ -194,6 +205,7 @@
       },
       {
         "opponent": "Red Ruta",
+        "opponentLogo": "https://esports-teams.t3.storage.dev/teams/e7bd2ade-9288-4ff5-849e-ce05e2d4efd5.png",
         "competition": "UCFL season 11 · Round 11",
         "score": "2:0",
         "outcome": "W",
@@ -201,6 +213,7 @@
       },
       {
         "opponent": "CFC Dnipro",
+        "opponentLogo": "https://esports-teams.t3.storage.dev/teams/449a258a-93b9-4f5b-b8cd-15792b1dcfac.png",
         "competition": "UCFL season 11 · Round 12",
         "score": "1:0",
         "outcome": "W",
@@ -208,6 +221,7 @@
       },
       {
         "opponent": "Centuria Athl",
+        "opponentLogo": "https://esports-teams.t3.storage.dev/teams/6a656145-9e02-45f0-866e-8087d31e7591.png",
         "competition": "UCFL season 11 · Round 10",
         "score": "4:0",
         "outcome": "W",
@@ -215,6 +229,7 @@
       },
       {
         "opponent": "SC Aurum",
+        "opponentLogo": "https://esports-teams.t3.storage.dev/teams/e6c5ced8-9f84-4478-81cf-793bcbfb3ad8.PNG",
         "competition": "UCFL season 11 · Round 9",
         "score": "4:0",
         "outcome": "W",
@@ -222,6 +237,7 @@
       },
       {
         "opponent": "Scythe eSports",
+        "opponentLogo": "https://esports-teams.t3.storage.dev/teams/fd0cbfdd-a42f-4e8a-b697-2e84049c45e2.png",
         "competition": "UCFL season 11 · Round 7",
         "score": "4:2",
         "outcome": "W",
@@ -229,6 +245,7 @@
       },
       {
         "opponent": "Illusion",
+        "opponentLogo": "https://esports-teams.t3.storage.dev/teams/71dc4f1e-ab89-4364-aa4e-f5113d698c3d.png",
         "competition": "UCFL season 11 · Round 8",
         "score": "2:2",
         "outcome": "D",
@@ -238,31 +255,37 @@
     "upcomingMatches": [
       {
         "opponent": "Fallen Angels",
+        "opponentLogo": "https://esports-teams.t3.storage.dev/teams/1cad0f7f-9852-46db-aad2-1091bbfa2255.png",
         "competition": "UCFL season 11 · Round 20",
         "date": "2026-12-07 22:00"
       },
       {
         "opponent": "Arsenal Kyiv",
+        "opponentLogo": "https://esports-teams.t3.storage.dev/teams/7dd1c723-a93f-4015-8a75-a36fdd1b7b89.png",
         "competition": "UCFL season 11 · Round 16",
         "date": "2026-12-09 22:00"
       },
       {
         "opponent": "CFC Dirty",
+        "opponentLogo": "https://esports-teams.t3.storage.dev/teams/704336c3-046a-453d-8c46-ad0aac45a3d5.png",
         "competition": "UCFL season 11 · Round 17",
         "date": "2026-12-09 22:00"
       },
       {
         "opponent": "Scythe eSports",
+        "opponentLogo": "https://esports-teams.t3.storage.dev/teams/fd0cbfdd-a42f-4e8a-b697-2e84049c45e2.png",
         "competition": "UCFL season 11 · Round 22",
         "date": "2026-12-10 21:45"
       },
       {
         "opponent": "SC Aurum",
+        "opponentLogo": "https://esports-teams.t3.storage.dev/teams/e6c5ced8-9f84-4478-81cf-793bcbfb3ad8.PNG",
         "competition": "UCFL season 11 · Round 23",
         "date": "2026-12-10 22:15"
       },
       {
         "opponent": "Horse Strife",
+        "opponentLogo": "https://esports-teams.t3.storage.dev/teams/1720c617-b69b-4d0e-993f-e6abb73a56c0.png",
         "competition": "UCFL season 11 · Round 18",
         "date": "2026-12-10 22:30"
       }
@@ -1160,10 +1183,338 @@
       "season": 11,
       "defendingChampions": true,
       "previousTitle": "Володарі Кубка UCFL (Сезон 10)",
-      "currentStage": "Чвертьфінал (1/4 Фіналу)",
-      "status": "Очікується старт 1/4 фіналу • Автопрохід 1/8",
-      "roundOf16Note": "Brothers — Автопрохід (сіяний володар Кубка)",
-      "matches": []
+      "rounds": [
+        {
+          "code": "R016",
+          "label": "1/8",
+          "matches": [
+            {
+              "date": "18.11.26 22:30",
+              "teams": [
+                {
+                  "name": "PaV Esports",
+                  "logo": "https://esports-teams.t3.storage.dev/teams/3a8d1e90-fd55-426e-a38a-d237950a075a.png",
+                  "score": 4,
+                  "penalties": null,
+                  "winner": true
+                },
+                {
+                  "name": "CFC Dirty",
+                  "logo": "https://esports-teams.t3.storage.dev/teams/704336c3-046a-453d-8c46-ad0aac45a3d5.png",
+                  "score": 1,
+                  "penalties": null,
+                  "winner": false
+                }
+              ]
+            },
+            {
+              "date": "16.11.26 22:30",
+              "teams": [
+                {
+                  "name": "CFC Dnipro",
+                  "logo": "https://esports-teams.t3.storage.dev/teams/449a258a-93b9-4f5b-b8cd-15792b1dcfac.png",
+                  "score": 0,
+                  "penalties": 4,
+                  "winner": false
+                },
+                {
+                  "name": "Horse Strife",
+                  "logo": "https://esports-teams.t3.storage.dev/teams/1720c617-b69b-4d0e-993f-e6abb73a56c0.png",
+                  "score": 0,
+                  "penalties": 5,
+                  "winner": true
+                }
+              ]
+            },
+            {
+              "date": "16.11.26 22:30",
+              "teams": [
+                {
+                  "name": "SC Aurum",
+                  "logo": "https://esports-teams.t3.storage.dev/teams/e6c5ced8-9f84-4478-81cf-793bcbfb3ad8.PNG",
+                  "score": 0,
+                  "penalties": 3,
+                  "winner": false
+                },
+                {
+                  "name": "Red Ruta",
+                  "logo": "https://esports-teams.t3.storage.dev/teams/e7bd2ade-9288-4ff5-849e-ce05e2d4efd5.png",
+                  "score": 0,
+                  "penalties": 5,
+                  "winner": true
+                }
+              ]
+            },
+            {
+              "date": "16.11.26 22:30",
+              "teams": [
+                {
+                  "name": "Fallen Angels",
+                  "logo": "https://esports-teams.t3.storage.dev/teams/1cad0f7f-9852-46db-aad2-1091bbfa2255.png",
+                  "score": 1,
+                  "penalties": null,
+                  "winner": true
+                },
+                {
+                  "name": "Scythe eSports",
+                  "logo": "https://esports-teams.t3.storage.dev/teams/fd0cbfdd-a42f-4e8a-b697-2e84049c45e2.png",
+                  "score": 0,
+                  "penalties": null,
+                  "winner": false
+                }
+              ]
+            },
+            {
+              "date": "16.11.26 22:30",
+              "teams": [
+                {
+                  "name": "Centuria Athl",
+                  "logo": "https://esports-teams.t3.storage.dev/teams/6a656145-9e02-45f0-866e-8087d31e7591.png",
+                  "score": 0,
+                  "penalties": null,
+                  "winner": false
+                },
+                {
+                  "name": "VFC Crystall",
+                  "logo": "https://esports-teams.t3.storage.dev/teams/082cb5e3-8b5b-430a-a558-1af5d3e5cdca.png",
+                  "score": 3,
+                  "penalties": null,
+                  "winner": true
+                }
+              ]
+            },
+            {
+              "date": "16.11.26 22:30",
+              "teams": [
+                {
+                  "name": "Illusion",
+                  "logo": "https://esports-teams.t3.storage.dev/teams/71dc4f1e-ab89-4364-aa4e-f5113d698c3d.png",
+                  "score": 1,
+                  "penalties": null,
+                  "winner": true
+                },
+                {
+                  "name": "VFC KRYVBASS",
+                  "logo": "https://esports-teams.t3.storage.dev/teams/92131ffe-a05e-4734-ad09-85f85e3b36ee.png",
+                  "score": 0,
+                  "penalties": null,
+                  "winner": false
+                }
+              ]
+            },
+            {
+              "date": "16.11.26 22:30",
+              "teams": [
+                {
+                  "name": "Arsenal Kyiv",
+                  "logo": "https://esports-teams.t3.storage.dev/teams/7dd1c723-a93f-4015-8a75-a36fdd1b7b89.png",
+                  "score": 0,
+                  "penalties": null,
+                  "winner": false
+                },
+                {
+                  "name": "VFC Ukraine",
+                  "logo": "https://esports-teams.t3.storage.dev/teams/5453270a-bbb6-478e-a759-b00689defe56.png",
+                  "score": 1,
+                  "penalties": null,
+                  "winner": true
+                }
+              ]
+            },
+            {
+              "date": null,
+              "teams": [
+                {
+                  "name": "Brothers",
+                  "logo": "https://esports-teams.t3.storage.dev/teams/022c8f14-1a20-4bbb-96c1-20f459d6e378.png",
+                  "score": null,
+                  "penalties": null,
+                  "winner": false
+                },
+                {
+                  "name": "Default",
+                  "logo": null,
+                  "score": null,
+                  "penalties": null,
+                  "winner": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "code": "QF",
+          "label": "1/4",
+          "matches": [
+            {
+              "date": null,
+              "teams": [
+                {
+                  "name": "Winner of R1 M1",
+                  "logo": null,
+                  "score": null,
+                  "penalties": null,
+                  "winner": false
+                },
+                {
+                  "name": "Winner of R1 M2",
+                  "logo": null,
+                  "score": null,
+                  "penalties": null,
+                  "winner": false
+                }
+              ]
+            },
+            {
+              "date": null,
+              "teams": [
+                {
+                  "name": "Winner of R1 M3",
+                  "logo": null,
+                  "score": null,
+                  "penalties": null,
+                  "winner": false
+                },
+                {
+                  "name": "Winner of R1 M4",
+                  "logo": null,
+                  "score": null,
+                  "penalties": null,
+                  "winner": false
+                }
+              ]
+            },
+            {
+              "date": null,
+              "teams": [
+                {
+                  "name": "Winner of R1 M5",
+                  "logo": null,
+                  "score": null,
+                  "penalties": null,
+                  "winner": false
+                },
+                {
+                  "name": "Winner of R1 M6",
+                  "logo": null,
+                  "score": null,
+                  "penalties": null,
+                  "winner": false
+                }
+              ]
+            },
+            {
+              "date": null,
+              "teams": [
+                {
+                  "name": "Winner of R1 M7",
+                  "logo": null,
+                  "score": null,
+                  "penalties": null,
+                  "winner": false
+                },
+                {
+                  "name": "Winner of R1 M8",
+                  "logo": null,
+                  "score": null,
+                  "penalties": null,
+                  "winner": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "code": "SF",
+          "label": "1/2",
+          "matches": [
+            {
+              "date": null,
+              "teams": [
+                {
+                  "name": "Winner of R2 M1",
+                  "logo": null,
+                  "score": null,
+                  "penalties": null,
+                  "winner": false
+                },
+                {
+                  "name": "Winner of R2 M2",
+                  "logo": null,
+                  "score": null,
+                  "penalties": null,
+                  "winner": false
+                }
+              ]
+            },
+            {
+              "date": null,
+              "teams": [
+                {
+                  "name": "Winner of R2 M3",
+                  "logo": null,
+                  "score": null,
+                  "penalties": null,
+                  "winner": false
+                },
+                {
+                  "name": "Winner of R2 M4",
+                  "logo": null,
+                  "score": null,
+                  "penalties": null,
+                  "winner": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "code": "FINAL",
+          "label": "Фінал",
+          "matches": [
+            {
+              "date": null,
+              "teams": [
+                {
+                  "name": "Winner of R3 M1",
+                  "logo": null,
+                  "score": null,
+                  "penalties": null,
+                  "winner": false
+                },
+                {
+                  "name": "Winner of R3 M2",
+                  "logo": null,
+                  "score": null,
+                  "penalties": null,
+                  "winner": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "brothersPath": [
+        {
+          "stageCode": "R016",
+          "stageLabel": "1/8",
+          "matchIndex": 7,
+          "opponent": null,
+          "opponentLogo": null,
+          "score": null,
+          "penalties": null,
+          "date": null,
+          "outcome": "BYE"
+        }
+      ],
+      "currentStage": "Чвертьфінал",
+      "currentStageCode": "QF",
+      "projectedOpponent": {
+        "name": "VFC Ukraine",
+        "logo": "https://esports-teams.t3.storage.dev/teams/5453270a-bbb6-478e-a759-b00689defe56.png",
+        "via": "VFC Ukraine 1:0 Arsenal Kyiv"
+      },
+      "eliminated": false
     }
   },
   "vpg": {
@@ -1189,6 +1540,7 @@
           "rank": 2,
           "team": "Brothers",
           "slug": "BrothersUA",
+          "logo": "https://virtualprogaming.com/cdn-cgi/imagedelivery/cl8ocWLdmZDs72LEaQYaYw/admin_72d8808d-aaca-4e8f-aee0-f9a8b5e629b7/public",
           "played": 36,
           "wins": 24,
           "draws": 3,
@@ -1203,6 +1555,7 @@
             "rank": 1,
             "team": "ACG PCS AC",
             "slug": "PCSACADEMY",
+            "logo": "https://virtualprogaming.com/cdn-cgi/imagedelivery/cl8ocWLdmZDs72LEaQYaYw/admin_6fd4197f-0983-4dcd-a8b8-329f13e909ec/public",
             "played": 36,
             "wins": 23,
             "draws": 7,
@@ -1216,6 +1569,7 @@
             "rank": 2,
             "team": "Brothers",
             "slug": "BrothersUA",
+            "logo": "https://virtualprogaming.com/cdn-cgi/imagedelivery/cl8ocWLdmZDs72LEaQYaYw/admin_72d8808d-aaca-4e8f-aee0-f9a8b5e629b7/public",
             "played": 36,
             "wins": 24,
             "draws": 3,
@@ -1229,6 +1583,7 @@
             "rank": 3,
             "team": "UNICOS GAMING",
             "slug": "unicos-gaming",
+            "logo": "https://virtualprogaming.com/cdn-cgi/imagedelivery/cl8ocWLdmZDs72LEaQYaYw/admin_642683dc-157a-4c30-bb0c-b6fc6739bb75/public",
             "played": 36,
             "wins": 21,
             "draws": 10,
@@ -1242,6 +1597,7 @@
             "rank": 4,
             "team": "Zceosh Army",
             "slug": "Zceosh-Army",
+            "logo": "https://virtualprogaming.com/cdn-cgi/imagedelivery/cl8ocWLdmZDs72LEaQYaYw/admin_2bc485c0-9dcb-4223-b83c-db31db904c80/public",
             "played": 36,
             "wins": 22,
             "draws": 6,
@@ -1255,6 +1611,7 @@
             "rank": 5,
             "team": "ACG Citadel",
             "slug": "Citadel",
+            "logo": "https://virtualprogaming.com/cdn-cgi/imagedelivery/cl8ocWLdmZDs72LEaQYaYw/admin_c224b96c-275c-489d-a7e6-f878b2d8ca78/public",
             "played": 35,
             "wins": 23,
             "draws": 2,
@@ -1268,6 +1625,7 @@
             "rank": 6,
             "team": "Wangchester United",
             "slug": "wangchester-united",
+            "logo": "https://virtualprogaming.com/cdn-cgi/imagedelivery/cl8ocWLdmZDs72LEaQYaYw/admin_bc7b220f-e2d7-4f84-ae35-78eff89dcdab/public",
             "played": 37,
             "wins": 21,
             "draws": 7,
@@ -1277,54 +1635,21 @@
             "gd": 34,
             "points": 70
           }
-        ]
-      },
-      "superLeague": {
-        "slug": "SuperLeague-Series",
-        "name": "VPG SuperLeague Series",
-        "tier": "VPG International • SuperLeague",
-        "season": 20,
-        "groupStanding": {
-          "groupNumber": 1,
-          "rank": 7,
-          "totalTeams": 60,
-          "played": 15,
-          "wins": 11,
-          "draws": 2,
-          "losses": 2,
-          "gf": 43,
-          "ga": 16,
-          "gd": 27,
-          "points": 35
-        },
-        "groupSize": 60,
-        "totalRounds": 5,
-        "currentStage": "1/16 Фіналу (R032)",
-        "guaranteedCupPoints": 40,
-        "knockoutMatches": [
-          {
-            "id": 1693162,
-            "roundIndex": 0,
-            "stageCode": "R032",
-            "stageLabel": "1/16 Фіналу (R032)",
-            "guaranteedPointsLT": 40,
-            "datetime": "2026-12-06T20:15:00+00:00",
-            "status": "scheduled",
-            "isHome": true,
-            "opponent": "Mesmerize",
-            "score": "VS",
-            "homeName": "Brothers",
-            "awayName": "Mesmerize",
-            "outcome": "SCHEDULED"
-          }
+        ],
+        "form": [
+          "W",
+          "W",
+          "W",
+          "W",
+          "W"
         ]
       }
     },
     "cups": {
       "proSeriesLT": {
         "slug": "European-Pro-Series-LT",
-        "name": "VPG European Pro Series (Lower Tier)",
-        "tier": "EU Pro Series • Lower Tier",
+        "name": "VPG Pro Series Cup",
+        "tier": "European Pro Series • Lower Tier",
         "season": 20,
         "groupStanding": {
           "groupNumber": 1,
@@ -1341,8 +1666,53 @@
         },
         "groupSize": 126,
         "totalRounds": 6,
+        "rounds": [
+          {
+            "index": 0,
+            "code": "R064",
+            "label": "1/32 Фіналу (R064)",
+            "matches": 32,
+            "pointsLT": 30
+          },
+          {
+            "index": 1,
+            "code": "R032",
+            "label": "1/16 Фіналу (R032)",
+            "matches": 16,
+            "pointsLT": 40
+          },
+          {
+            "index": 2,
+            "code": "R016",
+            "label": "1/8 Фіналу (R016)",
+            "matches": 8,
+            "pointsLT": 60
+          },
+          {
+            "index": 3,
+            "code": "QF",
+            "label": "Чвертьфінал (1/4)",
+            "matches": 4,
+            "pointsLT": 80
+          },
+          {
+            "index": 4,
+            "code": "SF",
+            "label": "Півфінал (1/2)",
+            "matches": 2,
+            "pointsLT": 110
+          },
+          {
+            "index": 5,
+            "code": "FINAL",
+            "label": "Гранд-Фінал",
+            "matches": 1,
+            "pointsLT": 140
+          }
+        ],
         "currentStage": "Чвертьфінал (1/4)",
         "guaranteedCupPoints": 80,
+        "eliminated": false,
         "knockoutMatches": [
           {
             "id": 1691564,
@@ -1354,6 +1724,7 @@
             "status": "complete",
             "isHome": true,
             "opponent": "Article 15",
+            "opponentLogo": "https://virtualprogaming.com/cdn-cgi/imagedelivery/cl8ocWLdmZDs72LEaQYaYw/admin_2c3a7932-ddde-4f8a-b3c7-66a4b2f46e6d/public",
             "score": "9:0",
             "homeName": "Brothers",
             "awayName": "Article 15",
@@ -1369,7 +1740,8 @@
             "status": "complete",
             "isHome": false,
             "opponent": "Total Madness",
-            "score": "1:3",
+            "opponentLogo": "https://virtualprogaming.com/cdn-cgi/imagedelivery/cl8ocWLdmZDs72LEaQYaYw/admin_421a6e74-b48d-47b3-aee0-31aaa484891a/public",
+            "score": "3:1",
             "homeName": "Total Madness",
             "awayName": "Brothers",
             "outcome": "W"
@@ -1384,6 +1756,7 @@
             "status": "complete",
             "isHome": true,
             "opponent": "AUREUS ESPORT",
+            "opponentLogo": "https://virtualprogaming.com/cdn-cgi/imagedelivery/cl8ocWLdmZDs72LEaQYaYw/admin_8ebccc86-6cc3-4bc4-a720-e2b960bbb4cd/public",
             "score": "1:0",
             "homeName": "Brothers",
             "awayName": "AUREUS ESPORT",
@@ -1399,9 +1772,89 @@
             "status": "scheduled",
             "isHome": true,
             "opponent": "No Loss eSports",
+            "opponentLogo": "https://virtualprogaming.com/cdn-cgi/imagedelivery/cl8ocWLdmZDs72LEaQYaYw/admin_a652d9a1-aed9-4461-b640-4a154448c2d0/public",
             "score": "VS",
             "homeName": "Brothers",
             "awayName": "No Loss eSports",
+            "outcome": "SCHEDULED"
+          }
+        ]
+      },
+      "sundayCup": {
+        "slug": "SuperLeague-Series",
+        "name": "Sunday League Cup",
+        "tier": "VPG SuperLeague Series • Неділя",
+        "season": 20,
+        "groupStanding": {
+          "groupNumber": 1,
+          "rank": 7,
+          "totalTeams": 60,
+          "played": 15,
+          "wins": 11,
+          "draws": 2,
+          "losses": 2,
+          "gf": 43,
+          "ga": 16,
+          "gd": 27,
+          "points": 35
+        },
+        "groupSize": 60,
+        "totalRounds": 5,
+        "rounds": [
+          {
+            "index": 0,
+            "code": "R032",
+            "label": "1/16 Фіналу (R032)",
+            "matches": 16,
+            "pointsLT": 40
+          },
+          {
+            "index": 1,
+            "code": "R016",
+            "label": "1/8 Фіналу (R016)",
+            "matches": 8,
+            "pointsLT": 60
+          },
+          {
+            "index": 2,
+            "code": "QF",
+            "label": "Чвертьфінал (1/4)",
+            "matches": 4,
+            "pointsLT": 80
+          },
+          {
+            "index": 3,
+            "code": "SF",
+            "label": "Півфінал (1/2)",
+            "matches": 2,
+            "pointsLT": 110
+          },
+          {
+            "index": 4,
+            "code": "FINAL",
+            "label": "Гранд-Фінал",
+            "matches": 1,
+            "pointsLT": 140
+          }
+        ],
+        "currentStage": "1/16 Фіналу (R032)",
+        "guaranteedCupPoints": 40,
+        "eliminated": false,
+        "knockoutMatches": [
+          {
+            "id": 1693162,
+            "roundIndex": 0,
+            "stageCode": "R032",
+            "stageLabel": "1/16 Фіналу (R032)",
+            "guaranteedPointsLT": 40,
+            "datetime": "2026-12-06T20:15:00+00:00",
+            "status": "scheduled",
+            "isHome": true,
+            "opponent": "Mesmerize",
+            "opponentLogo": "https://virtualprogaming.com/cdn-cgi/imagedelivery/cl8ocWLdmZDs72LEaQYaYw/admin_4922a620-59ff-4003-a978-6a1cc35f8e72/public",
+            "score": "VS",
+            "homeName": "Brothers",
+            "awayName": "Mesmerize",
             "outcome": "SCHEDULED"
           }
         ]
@@ -1493,7 +1946,8 @@
         "datetime": "2026-12-03T21:15:00+00:00",
         "competition": "League Four",
         "opponent": "AUREUS ESPORT",
-        "score": "1:3",
+        "opponentLogo": "https://virtualprogaming.com/cdn-cgi/imagedelivery/cl8ocWLdmZDs72LEaQYaYw/admin_8ebccc86-6cc3-4bc4-a720-e2b960bbb4cd/public",
+        "score": "3:1",
         "outcome": "W"
       },
       {
@@ -1501,6 +1955,7 @@
         "datetime": "2026-12-01T21:35:00+00:00",
         "competition": "European Pro Series LT",
         "opponent": "AUREUS ESPORT",
+        "opponentLogo": "https://virtualprogaming.com/cdn-cgi/imagedelivery/cl8ocWLdmZDs72LEaQYaYw/admin_8ebccc86-6cc3-4bc4-a720-e2b960bbb4cd/public",
         "score": "1:0",
         "outcome": "W"
       },
@@ -1509,7 +1964,8 @@
         "datetime": "2026-12-01T21:15:00+00:00",
         "competition": "League Four",
         "opponent": "Birmingham CB",
-        "score": "2:3",
+        "opponentLogo": "https://virtualprogaming.com/cdn-cgi/imagedelivery/cl8ocWLdmZDs72LEaQYaYw/admin_56b2be18-72ad-4246-bed3-4d8ab91ed6e0/public",
+        "score": "3:2",
         "outcome": "W"
       },
       {
@@ -1517,6 +1973,7 @@
         "datetime": "2026-12-01T20:45:00+00:00",
         "competition": "League Four",
         "opponent": "Clutch Ravens",
+        "opponentLogo": "https://virtualprogaming.com/cdn-cgi/imagedelivery/cl8ocWLdmZDs72LEaQYaYw/admin_ba5e882a-b578-425f-87eb-6506f978eca6/public",
         "score": "3:2",
         "outcome": "W"
       },
@@ -1525,7 +1982,8 @@
         "datetime": "2026-11-30T21:15:00+00:00",
         "competition": "League Four",
         "opponent": "Ascended Esports",
-        "score": "0:1",
+        "opponentLogo": "https://virtualprogaming.com/cdn-cgi/imagedelivery/cl8ocWLdmZDs72LEaQYaYw/admin_899e1038-d00a-4ae5-bcf9-c37028f77d47/public",
+        "score": "1:0",
         "outcome": "W"
       },
       {
@@ -1533,7 +1991,8 @@
         "datetime": "2026-11-30T20:45:00+00:00",
         "competition": "League Four",
         "opponent": "Nifty Esports",
-        "score": "1:3",
+        "opponentLogo": "https://virtualprogaming.com/cdn-cgi/imagedelivery/cl8ocWLdmZDs72LEaQYaYw/admin_ff775dcc-5641-4d7f-bc6e-a2bb59751a15/public",
+        "score": "3:1",
         "outcome": "W"
       },
       {
@@ -1541,7 +2000,8 @@
         "datetime": "2026-11-30T20:15:00+00:00",
         "competition": "League Four",
         "opponent": "ACG Citadel",
-        "score": "3:1",
+        "opponentLogo": "https://virtualprogaming.com/cdn-cgi/imagedelivery/cl8ocWLdmZDs72LEaQYaYw/admin_c224b96c-275c-489d-a7e6-f878b2d8ca78/public",
+        "score": "1:3",
         "outcome": "L"
       },
       {
@@ -1549,7 +2009,8 @@
         "datetime": "2026-11-29T21:15:00+00:00",
         "competition": "SuperLeague Series",
         "opponent": "Positivity NEXUM",
-        "score": "3:2",
+        "opponentLogo": "https://virtualprogaming.com/cdn-cgi/imagedelivery/cl8ocWLdmZDs72LEaQYaYw/admin_53aa764a-6b6c-46ce-8009-7e2d234067e6/public",
+        "score": "2:3",
         "outcome": "L"
       },
       {
@@ -1557,6 +2018,7 @@
         "datetime": "2026-11-29T20:45:00+00:00",
         "competition": "SuperLeague Series",
         "opponent": "RSN eSports",
+        "opponentLogo": "https://virtualprogaming.com/cdn-cgi/imagedelivery/cl8ocWLdmZDs72LEaQYaYw/2d357ba1-d47a-4339-8534-372493b1cf00/public",
         "score": "3:0",
         "outcome": "W"
       },
@@ -1565,6 +2027,7 @@
         "datetime": "2026-11-29T20:15:00+00:00",
         "competition": "SuperLeague Series",
         "opponent": "Viperzz Esports",
+        "opponentLogo": "https://virtualprogaming.com/cdn-cgi/imagedelivery/cl8ocWLdmZDs72LEaQYaYw/admin_b06b9c7f-bb89-43b0-b511-3c4be7cfef40/public",
         "score": "1:1",
         "outcome": "D"
       },
@@ -1573,6 +2036,7 @@
         "datetime": "2026-11-26T21:15:00+00:00",
         "competition": "League Four",
         "opponent": "IMPERIALS",
+        "opponentLogo": "https://virtualprogaming.com/cdn-cgi/imagedelivery/cl8ocWLdmZDs72LEaQYaYw/admin_72286069-0d08-4459-b851-5f6d30fbd46d/public",
         "score": "7:1",
         "outcome": "W"
       },
@@ -1581,7 +2045,8 @@
         "datetime": "2026-11-26T20:45:00+00:00",
         "competition": "League Four",
         "opponent": "KFK Esports",
-        "score": "1:2",
+        "opponentLogo": "https://virtualprogaming.com/cdn-cgi/imagedelivery/cl8ocWLdmZDs72LEaQYaYw/admin_87fb8c53-cbe2-4728-9291-8e18d387782b/public",
+        "score": "2:1",
         "outcome": "W"
       }
     ]

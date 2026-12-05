@@ -2,14 +2,46 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { Trophy, ChevronDown, Crown, ArrowRight, Music } from 'lucide-react';
 
-export default function Hero() {
+export default function Hero({ clubStats }) {
+  const ucflRank = clubStats?.ucfl?.standing?.rank;
+  const ucflPts = clubStats?.ucfl?.standing?.points;
+  const l4Rank = clubStats?.vpg?.leagues?.leagueFour?.standing?.rank;
+  const l4Pts = clubStats?.vpg?.leagues?.leagueFour?.standing?.points;
+  const proSeriesStage = clubStats?.vpg?.cups?.proSeriesLT?.currentStage || '1/4 Фіналу';
+  const proSeriesPts = clubStats?.vpg?.cups?.proSeriesLT?.guaranteedCupPoints || 80;
+
+  const statsItems = [
+    {
+      label: 'Ліга UCFL (Сезон 11)',
+      value: ucflRank ? `#${ucflRank} Місце` : 'Топ-2',
+      detail: ucflPts ? `${ucflPts} очок • ucfl.pro` : 'Боротьба за золото',
+    },
+    {
+      label: 'VPG League Four',
+      value: l4Rank ? `#${l4Rank} Місце` : 'Топ-2',
+      detail: l4Pts ? `${l4Pts} очок • VPG Europe` : 'Європейський дивізіон',
+    },
+    {
+      label: 'VPG Pro Series Cup',
+      value: proSeriesStage.includes('1/4') ? '1/4 Фіналу' : proSeriesStage,
+      detail: `${proSeriesPts} Cup Points • LAN Шлях`,
+    },
+    {
+      label: 'Кубок UCFL',
+      value: 'Володарі 🏆',
+      detail: 'Титул S10 • Старт S11 (1/4)',
+    },
+  ];
+
   return (
     <section className="relative min-h-[96vh] flex items-center justify-center pt-28 pb-20 px-4 sm:px-6 lg:px-8 overflow-hidden">
       {/* Background Image with Dark Luxury Vignette and Gradients */}
       <div className="absolute inset-0 z-0">
         <img
           src="/images/hero_bg.jpg"
-          alt="Brothers Chairman's Lounge & Stadium"
+          alt="Brothers Club Lounge & Stadium"
+          fetchPriority="high"
+          decoding="async"
           className="w-full h-full object-cover object-center filter brightness-[0.42] contrast-[1.12] scale-105"
         />
         {/* Multilayered Overlays */}
@@ -29,7 +61,7 @@ export default function Hero() {
         >
           <Crown className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-[#D4AF37] shrink-0" />
           <span className="text-[10px] sm:text-xs uppercase tracking-[0.14em] sm:tracking-[0.25em] font-cinzel text-[#FBF8F0] font-semibold truncate sm:whitespace-normal">
-            VPG Офіційна Платформа • EA FC 27 Pro Clubs
+            UCFL & VPG Europe • EA FC 27 Pro Clubs
           </span>
           <span className="w-1.5 h-1.5 rounded-full bg-[#D4AF37] animate-ping shrink-0" />
         </motion.div>
@@ -47,6 +79,10 @@ export default function Hero() {
             <img
               src="/logo.png"
               alt="Brothers Official Crest"
+              width="288"
+              height="288"
+              fetchPriority="high"
+              decoding="async"
               className="relative z-10 w-full h-full object-contain filter drop-shadow-[0_15px_35px_rgba(212,175,55,0.45)] hover:scale-105 transition-transform duration-500"
             />
           </div>
@@ -83,7 +119,7 @@ export default function Hero() {
           transition={{ duration: 1.0, ease: [0.16, 1, 0.3, 1], delay: 0.6 }}
           className="max-w-2xl text-base sm:text-lg text-[#C8C4B7] font-light leading-relaxed mb-10 tracking-wide"
         >
-          Професійний клуб в EA FC 27 (Pro Clubs). Синдикат, що створює власну спадщину.
+          Професійний український кіберклуб в EA FC 27 (Pro Clubs). Клуб, що створює власну спадщину на всеукраїнській та європейській аренах.
         </motion.p>
 
         {/* Action Buttons */}
@@ -97,7 +133,7 @@ export default function Hero() {
             href="#syndicate"
             className="w-full sm:w-auto px-8 py-4 rounded-xl gold-btn-primary shimmer-effect flex items-center justify-center gap-3 text-sm font-bold tracking-[0.16em] uppercase cursor-pointer"
           >
-            <span>Наша історія</span>
+            <span>Склад та Історія</span>
             <ArrowRight className="w-4 h-4" />
           </a>
 
@@ -106,7 +142,7 @@ export default function Hero() {
             className="w-full sm:w-auto px-8 py-4 rounded-xl gold-btn-secondary flex items-center justify-center gap-3 text-sm font-semibold tracking-[0.16em] uppercase cursor-pointer"
           >
             <Trophy className="w-4 h-4 text-[#D4AF37]" />
-            <span>Досягнення</span>
+            <span>Ліги та Кубки</span>
           </a>
 
           <a
@@ -118,19 +154,14 @@ export default function Hero() {
           </a>
         </motion.div>
 
-        {/* Quick Aristocratic Stats Bar */}
+        {/* Live Club Stats Bar */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1.0, ease: [0.16, 1, 0.3, 1], delay: 0.9 }}
           className="grid grid-cols-2 md:grid-cols-4 gap-4 w-full max-w-4xl"
         >
-          {[
-            { label: 'Рік заснування', value: '2025', detail: 'Ера започаткована' },
-            { label: 'Зіграні сезони', value: '2 Сезони', detail: 'Успішний шлях' },
-            { label: 'Старт нових ліг', value: '19 Жовтня', detail: 'Готовність 100%' },
-            { label: 'Головний трофей', value: 'UCFL Cup', detail: '10 сезон чемпіони' },
-          ].map((item, idx) => (
+          {statsItems.map((item, idx) => (
             <div
               key={idx}
               className="dark-glass rounded-xl p-4 border border-[#C5A059]/20 flex flex-col items-center justify-center text-center transition-all duration-300 hover:border-[#D4AF37]/50 hover:bg-[#0B132B]/80"

@@ -28,6 +28,7 @@ export default function Empire({ onOpenAppModal }) {
   const [isMuted, setIsMuted] = useState(false);
   const [phoneTab, setPhoneTab] = useState('hub');
   const audioElementRef = useRef(null);
+  const audioCtxRef = useRef(null);
   const visualizerCanvasRef = useRef(null);
   const animFrameRef = useRef(null);
   const analyserRef = useRef(null);
@@ -72,7 +73,7 @@ export default function Empire({ onOpenAppModal }) {
         source.connect(analyser);
         analyser.connect(ctx.destination);
         analyserRef.current = analyser;
-        window._empireAudioCtx = ctx;
+        audioCtxRef.current = ctx;
       } catch (err) {
         console.log('Using synthetic audio visualizer fallback:', err);
       }
@@ -85,9 +86,9 @@ export default function Empire({ onOpenAppModal }) {
   // Play / Pause Toggle
   const toggleAnthem = async () => {
     const audio = getAudio();
-    if (window._empireAudioCtx && window._empireAudioCtx.state === 'suspended') {
+    if (audioCtxRef.current && audioCtxRef.current.state === 'suspended') {
       try {
-        await window._empireAudioCtx.resume();
+        await audioCtxRef.current.resume();
       } catch {
         // audio context resume on user gesture
       }
@@ -99,7 +100,7 @@ export default function Empire({ onOpenAppModal }) {
         setIsPlayingMusic(true);
       } catch (err) {
         console.warn('Audio play restricted or error:', err);
-        setIsPlayingMusic(true);
+        setIsPlayingMusic(false);
       }
     } else {
       audio.pause();
@@ -127,13 +128,17 @@ export default function Empire({ onOpenAppModal }) {
   };
 
   // Restart Track
-  const restartTrack = () => {
+  const restartTrack = async () => {
     const audio = getAudio();
     audio.currentTime = 0;
     setCurrentTime(0);
     if (!isPlayingMusic) {
-      audio.play();
-      setIsPlayingMusic(true);
+      try {
+        await audio.play();
+        setIsPlayingMusic(true);
+      } catch {
+        setIsPlayingMusic(false);
+      }
     }
   };
 
@@ -142,10 +147,17 @@ export default function Empire({ onOpenAppModal }) {
       if (audioElementRef.current) {
         audioElementRef.current.pause();
       }
+      if (audioCtxRef.current) {
+        try {
+          audioCtxRef.current.close();
+        } catch {
+          // ignore
+        }
+      }
     };
   }, []);
 
-  // Audio Canvas Visualizer
+  // Audio Canvas Visualizer (draws idle bars once when paused; animates at 60fps only while playing)
   useEffect(() => {
     const canvas = visualizerCanvasRef.current;
     if (!canvas) return;
@@ -153,7 +165,7 @@ export default function Empire({ onOpenAppModal }) {
     if (!ctx) return;
 
     let t = 0;
-    const render = () => {
+    const drawFrame = () => {
       ctx.clearRect(0, 0, canvas.width, canvas.height);
       const bars = 22;
       const barWidth = canvas.width / bars - 2;
@@ -178,15 +190,15 @@ export default function Empire({ onOpenAppModal }) {
         const y = canvas.height - height;
 
         ctx.fillStyle = isPlayingMusic ? '#D4AF37' : 'rgba(197, 160, 89, 0.3)';
-        ctx.shadowColor = 'rgba(212, 175, 55, 0.6)';
-        ctx.shadowBlur = isPlayingMusic ? 6 : 0;
         ctx.fillRect(x, y, barWidth, height);
       }
       t += 1;
-      animFrameRef.current = requestAnimationFrame(render);
+      if (isPlayingMusic) {
+        animFrameRef.current = requestAnimationFrame(drawFrame);
+      }
     };
 
-    render();
+    drawFrame();
     return () => cancelAnimationFrame(animFrameRef.current);
   }, [isPlayingMusic]);
 
@@ -248,7 +260,9 @@ export default function Empire({ onOpenAppModal }) {
               <div className="absolute inset-0 z-0">
                 <img
                   src="/images/media_studio.jpg"
-                  alt="Brothers Syndicate Media Studio"
+                  alt="Brothers Media Studio"
+                  loading="lazy"
+                  decoding="async"
                   className="w-full h-full object-cover filter brightness-[0.3] contrast-[1.2] transition-transform duration-700 hover:scale-105"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#050814] via-[#050814]/70 to-[#050814]/80" />
@@ -279,23 +293,25 @@ export default function Empire({ onOpenAppModal }) {
                 {/* Exact user text and leadership statement */}
                 <div className="p-4 rounded-xl bg-[#050814]/85 border border-[#C5A059]/30 backdrop-blur-md mb-5 shadow-lg">
                   <p className="text-base sm:text-lg text-[#F5EEDB] font-cormorant italic leading-relaxed">
-                    «Медіа-відділом займаються гравці нашого клубу. <strong className="text-[#D4AF37] not-italic font-cinzel">BRS_Lunnek</strong> займається трансляціями матчів, а <strong className="text-[#D4AF37] not-italic font-cinzel">BRS_Hasfer</strong> займається Тік Током.»
+                    «Медіа-відділом займаються гравці нашого клубу. <strong className="text-[#D4AF37] not-italic font-cinzel">BRS_luneek1</strong> займається трансляціями матчів, а <strong className="text-[#D4AF37] not-italic font-cinzel">BRS_Hasfer23</strong> займається Тік Током.»
                   </p>
                 </div>
 
                 {/* Media Team Leads: Lunnek & Hasfer */}
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-5">
-                  {/* BRS_Lunnek - Match Broadcasts */}
+                  {/* BRS_luneek1 - Match Broadcasts */}
                   <div className="p-3 rounded-xl bg-[#050814]/80 border border-[#C5A059]/25 flex items-center gap-3">
                     <img
-                      src="/images/player_card_lunnek.jpg?v=screen"
-                      alt="BRS_Lunnek"
+                      src="/images/player_card_lunnek.jpg"
+                      alt="BRS_luneek1"
+                      loading="lazy"
+                      decoding="async"
                       className="w-12 h-12 rounded-lg object-cover object-top border border-[#D4AF37]/50 shadow-md shrink-0"
                     />
                     <div className="min-w-0">
                       <div className="flex items-center gap-1.5">
                         <span className="font-cinzel text-xs font-bold text-[#FBF8F0] truncate">
-                          BRS_Lunnek
+                          BRS_luneek1
                         </span>
                         <span className="px-1.5 py-0.2 rounded bg-red-600/30 border border-red-500/40 text-[9px] font-mono text-red-300 font-bold">
                           STREAMER
@@ -310,17 +326,19 @@ export default function Empire({ onOpenAppModal }) {
                     </div>
                   </div>
 
-                  {/* BRS_Hasfer - TikTok */}
+                  {/* BRS_Hasfer23 - TikTok */}
                   <div className="p-3 rounded-xl bg-[#050814]/80 border border-[#C5A059]/25 flex items-center gap-3">
                     <img
-                      src="/images/player_card_hasfer.jpg?v=screen"
-                      alt="BRS_Hasfer"
+                      src="/images/player_card_hasfer.jpg"
+                      alt="BRS_Hasfer23"
+                      loading="lazy"
+                      decoding="async"
                       className="w-12 h-12 rounded-lg object-contain bg-[#050814] p-0.5 border border-[#D4AF37]/50 shadow-md shrink-0"
                     />
                     <div className="min-w-0">
                       <div className="flex items-center gap-1.5">
                         <span className="font-cinzel text-xs font-bold text-[#FBF8F0] truncate">
-                          BRS_Hasfer
+                          BRS_Hasfer23
                         </span>
                         <span className="px-1.5 py-0.2 rounded bg-[#101C3D] border border-[#C5A059]/40 text-[9px] font-mono text-[#D4AF37] font-bold">
                           TIKTOK
@@ -423,6 +441,8 @@ export default function Empire({ onOpenAppModal }) {
                 <img
                   src="/images/gold_vinyl.jpg"
                   alt="Gold Vinyl Record"
+                  loading="lazy"
+                  decoding="async"
                   className="w-full h-full object-cover filter brightness-[0.4] contrast-[1.2]"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#050814] via-[#050814]/70 to-[#050814]/90" />
@@ -447,29 +467,33 @@ export default function Empire({ onOpenAppModal }) {
                     </div>
                   </div>
 
-                  <div className="px-3 py-1 rounded-full bg-[#D4AF37]/20 border border-[#D4AF37]/50 text-[#FBF8F0] text-[11px] font-mono font-bold tracking-wider animate-pulse">
-                    09.10 RELEASE
+                  <div className="px-3 py-1 rounded-full bg-emerald-950/80 border border-emerald-500/40 text-emerald-300 text-[11px] font-mono font-bold tracking-wider">
+                    OUT NOW
                   </div>
                 </div>
 
-                {/* Exact user text */}
+                {/* Label Statement */}
                 <div className="p-4 rounded-xl bg-[#050814]/80 border border-[#C5A059]/25 backdrop-blur-md mb-6">
                   <p className="text-base sm:text-lg text-[#F5EEDB] font-cormorant italic leading-relaxed">
-                    «Власний лейбл на всіх музичних платформах. Під продюсуванням від <strong className="text-[#D4AF37] not-italic font-cinzel">Spiian Production</strong>. Реліз першого треку — 9 жовтня.»
+                    «Власний лейбл клубу <strong className="text-[#FBF8F0] not-italic font-cinzel">Brothers</strong> на всіх музичних платформах під продюсуванням від <strong className="text-[#D4AF37] not-italic font-cinzel">Spiian Production</strong>.»
                   </p>
                 </div>
 
                 {/* Interactive Vinyl Audio Player */}
                 <div className="p-4 sm:p-5 rounded-xl bg-[#0B132B]/90 border border-[#C5A059]/35 shadow-xl relative">
                   <div className="flex items-center gap-4 mb-3">
-                    <div
-                      className="relative w-16 h-16 rounded-full overflow-hidden border-2 border-[#D4AF37] shadow-[0_0_20px_rgba(212,175,55,0.5)] flex-shrink-0 cursor-pointer group"
+                    <button
+                      type="button"
+                      className="relative w-16 h-16 rounded-full overflow-hidden border-2 border-[#D4AF37] shadow-[0_0_20px_rgba(212,175,55,0.5)] flex-shrink-0 cursor-pointer group focus:outline-none"
                       onClick={toggleAnthem}
+                      aria-label={isPlayingMusic ? 'Пауза гімну' : 'Слухати гімн «Брати після гри»'}
                       title={isPlayingMusic ? 'Пауза' : 'Слухати гімн «Брати після гри»'}
                     >
                       <img
                         src="/images/gold_vinyl.jpg"
                         alt="24k Gold Vinyl"
+                        loading="lazy"
+                        decoding="async"
                         className={`w-full h-full object-cover transition-transform ${
                           isPlayingMusic ? 'animate-spin' : 'group-hover:scale-105'
                         }`}
@@ -478,7 +502,7 @@ export default function Empire({ onOpenAppModal }) {
                       <div className="absolute inset-0 flex items-center justify-center">
                         <div className="w-4 h-4 rounded-full bg-[#050814] border border-[#D4AF37]" />
                       </div>
-                    </div>
+                    </button>
 
                     <div className="flex-1 min-w-0">
                       <div className="flex items-center gap-2">
@@ -560,7 +584,7 @@ export default function Empire({ onOpenAppModal }) {
 
                       <a
                         href="/audio/anthem.mp3"
-                        download="Брати_після_гри_Brothers_FC.mp3"
+                        download="Брати_після_гри_Brothers.mp3"
                         className="p-1 rounded text-[#A6A295] hover:text-[#D4AF37] transition-colors cursor-pointer flex items-center gap-1 text-[10px] font-cinzel"
                         title="Завантажити оригінальний трек у MP3"
                       >
@@ -581,7 +605,7 @@ export default function Empire({ onOpenAppModal }) {
                   <span className="text-[#D4AF37] font-cinzel font-semibold">Spiian Production</span>
                 </div>
                 <span className="font-cinzel text-[#D4AF37] font-semibold">
-                  Реліз: 9 Жовтня
+                  Офіційний реліз
                 </span>
               </div>
             </TiltCard>
@@ -701,9 +725,9 @@ export default function Empire({ onOpenAppModal }) {
                   {phoneTab === 'roster' ? (
                     <div>
                       <span className="font-cinzel text-[#D4AF37] font-bold block mb-1">
-                        👥 РОСТЕР, ПРОФІЛІ ГРАВЦІВ ТА ТРОФЕЇ (91 OVR)
+                        👥 АКТУАЛЬНИЙ РОСТЕР, ПРОФІЛІ ГРАВЦІВ ТА ТРОФЕЇ
                       </span>
-                      Повний склад команди (11 основних гравців та 7 спеціалістів штабу), детальні картки керівництва: <strong className="text-[#FBF8F0]">Lexor_UA (#99, ЦЗ)</strong>, <strong className="text-[#FBF8F0]">BRS_Gorchak_UA (ЦЗ)</strong>, <strong className="text-[#FBF8F0]">BRS_Hasfer (#4, 92 OVR, TikTok)</strong> та <strong className="text-[#FBF8F0]">BRS_Lunnek (#17, 90 OVR, Streamer)</strong>, а також закритий кабінет для тренерського штабу та медіа-відділу.
+                      Повний оновлений склад клубу <strong className="text-[#FBF8F0]">Brothers</strong>, детальні картки керівництва та лідерів: <strong className="text-[#FBF8F0]">Lexor_UA (#99, ЦЗ)</strong>, <strong className="text-[#FBF8F0]">BRS_gorchak_ua (#2, ЦЗ)</strong>, <strong className="text-[#FBF8F0]">BRS_Hasfer23 (#4, TikTok)</strong> та <strong className="text-[#FBF8F0]">BRS_luneek1 (#17, Streamer)</strong>, а також закритий кабінет для тренерського штабу та медіа-відділу.
                     </div>
                   ) : phoneTab === 'player' ? (
                     <div>
@@ -715,9 +739,9 @@ export default function Empire({ onOpenAppModal }) {
                   ) : phoneTab === 'splash' ? (
                     <div>
                       <span className="font-cinzel text-[#D4AF37] font-bold block mb-1">
-                        🛡️ ОФІЦІЙНИЙ ВХІД У ХАБ СИНДИКАТУ
+                        🛡️ ОФІЦІЙНИЙ ВХІД У ДОДАТОК BROTHERS
                       </span>
-                      Сплеш-скрін завантаження з фірмовим гербом Brothers та синхронізацією з платформою VPG Cyber Club.
+                      Сплеш-скрін завантаження з фірмовим гербом Brothers та швидким доступом до всіх клубних розділів.
                     </div>
                   ) : (
                     <div>
@@ -822,7 +846,7 @@ export default function Empire({ onOpenAppModal }) {
                         : phoneTab === 'player'
                         ? 'Картка Гравця • Pro Clubs'
                         : phoneTab === 'splash'
-                        ? 'Вхід у Синдикат • VPG Cyber Club'
+                        ? 'Вхід у Додаток • Brothers'
                         : 'Matchday Hub • Brothers'
                     }
                   />

@@ -1,7 +1,7 @@
 import React from 'react';
 
 /**
- * High-fidelity Apple & Google Play brand vectors for Brothers Syndicate
+ * High-fidelity Apple, Google Play & Discord brand vectors for Brothers
  */
 
 export function AppleLogo({ className = "w-5 h-5", fill = "currentColor" }) {

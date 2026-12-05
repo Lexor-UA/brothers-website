@@ -5,7 +5,7 @@ import TiltCard from './TiltCard';
 import TacticalBoard from './TacticalBoard';
 import RosterShowcase from './RosterShowcase';
 
-export default function Syndicate({ onOpenAppModal }) {
+export default function Syndicate({ onOpenAppModal, clubStats }) {
   const leaders = [
     {
       name: 'Lexor',
@@ -14,10 +14,10 @@ export default function Syndicate({ onOpenAppModal }) {
       number: '#99',
       ovr: '90 OVR',
       role: 'Діючий Співвласник Клубу',
-      heritage: 'Ветеран кіберфутболу • Колишній польовий гравець #99',
+      heritage: 'Ветеран кіберфутболу • Польовий гравець #99',
       badge: 'FOUNDER #99',
       image: '/images/lexor.jpg',
-      bio: 'Один із засновників та ідейних лідерів клубу Brothers. Легендарний гравець з багаторічним чемпіонським досвідом. Сьогодні професійно керує стратегічним розвитком, медійним масштабуванням та партнерствами синдикату.',
+      bio: 'Один із засновників та ідейних лідерів клубу Brothers. Легендарний гравець з багаторічним чемпіонським досвідом. Сьогодні професійно керує стратегічним розвитком, медійним масштабуванням та партнерствами клубу.',
       trophies: [
         {
           title: 'Регіональний Чемпіон України',
@@ -35,14 +35,14 @@ export default function Syndicate({ onOpenAppModal }) {
     {
       name: 'Gorchak',
       realName: 'Петро Горчак',
-      gamertag: 'BRS_Gorchak_UA',
-      number: 'Co-Owner',
+      gamertag: 'BRS_gorchak_ua',
+      number: '#2',
       ovr: '90 OVR',
       role: 'Співзасновник Клубу • Діючий Гравець',
       heritage: 'Один із кращих захисників • Піонер Pro Clubs з 2012',
-      badge: 'CO-FOUNDER',
+      badge: 'CO-FOUNDER #2',
       image: '/images/gorchak.jpg',
-      bio: 'Один із засновників клубу Brothers та діючий польовий гравець, один із кращих захисників команди. Справжній ветеран кіберфутболу: розпочав свій шлях у режимі Pro Clubs ще у 2012–2013 роках у складі першої української команди «Ukraine». Разом із Brothers тріумфував та виграв Кубок UCFL 10-го сезону, а також має солідний досвід гри на міжнародній арені в європейських дивізіонах VPG Europe — Elite B та Championship A.',
+      bio: 'Один із засновників клубу Brothers та діючий польовий гравець, один із кращих захисників команди (70+ матчів у UCFL). Розпочав шлях у Pro Clubs ще у 2012–2013 роках у складі першої української команди «Ukraine». Володар Кубка UCFL 10-го сезону з великим досвідом виступів у VPG Europe — Elite B та Championship A.',
       trophies: [
         {
           title: 'Володар Кубка UCFL (Сезон 10)',
@@ -55,32 +55,32 @@ export default function Syndicate({ onOpenAppModal }) {
           type: 'award',
         },
       ],
-      signature: 'Петро Горчак (BRS_Gorchak_UA)',
+      signature: 'Петро Горчак (BRS_gorchak_ua)',
     },
     {
       name: 'Dr. House',
       realName: 'Олександр Сірик',
-      gamertag: 'Dr_House',
-      number: 'Coach',
-      ovr: 'Head Coach',
+      gamertag: 'Hou5e',
+      number: '#1',
+      ovr: '90 OVR',
       role: 'Головний Тренер Клубу',
       heritage: 'Олександр Сірик • Очільник Тренерського Штабу',
       badge: 'HEAD COACH',
       image: '/images/house.jpg',
-      bio: 'Тактичний мозок та головний стратег команди. Олександр Сірик розробляє унікальні схеми розіграшів у Pro Clubs EA FC 27, детально аналізує кожного суперника та веде Brothers до європейських вершин.',
+      bio: 'Тактичний мозок та головний стратег команди. Олександр Сірик розробляє унікальні схеми розіграшів у Pro Clubs EA FC 27, особисто цементує оборону на полі (89.4% точних передач у UCFL) та веде Brothers до європейських вершин.',
       trophies: [
         {
-          title: 'Головний Тренер Синдикату',
+          title: 'Головний Тренер Brothers',
           sub: 'Архітектор тактичних схем Pro Clubs',
           type: 'trophy',
         },
         {
-          title: '2 Успішні Сезони VPG',
-          sub: 'Підготовка команди до європейських турнірів',
+          title: 'Топ-2 UCFL & VPG League Four',
+          sub: 'Чвертьфіналіст VPG European Pro Series',
           type: 'award',
         },
       ],
-      signature: 'Олександр Сірик (Dr. House)',
+      signature: 'Олександр Сірик (Hou5e)',
     },
   ];
 
@@ -91,6 +91,8 @@ export default function Syndicate({ onOpenAppModal }) {
         <img
           src="/images/leadership_study.jpg"
           alt="Boardroom study"
+          loading="lazy"
+          decoding="async"
           className="w-full h-full object-cover filter blur-[2px]"
         />
         <div className="absolute inset-0 bg-gradient-to-b from-[#050814] via-[#050814]/85 to-[#050814]" />
@@ -117,7 +119,7 @@ export default function Syndicate({ onOpenAppModal }) {
             transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1], delay: 0.1 }}
             className="font-cinzel text-3xl sm:text-5xl font-bold tracking-[0.14em] uppercase text-[#FBF8F0] mb-6"
           >
-            <span className="gold-text-gradient">Синдикат</span>
+            Клуб <span className="gold-text-gradient">Brothers</span>
           </motion.h2>
 
           <motion.div
@@ -144,13 +146,13 @@ export default function Syndicate({ onOpenAppModal }) {
 
             {/* Watermark Crest Background */}
             <div className="absolute inset-0 flex items-center justify-center opacity-[0.04] pointer-events-none">
-              <img src="/logo.png" alt="Brothers crest watermark" className="w-96 h-96 object-contain filter grayscale" />
+              <img src="/logo.png" alt="Brothers crest watermark" loading="lazy" decoding="async" className="w-96 h-96 object-contain filter grayscale" />
             </div>
 
             {/* Top Manifesto Badge */}
             <div className="inline-flex items-center gap-2 px-4 py-1 rounded-full bg-[#D4AF37]/10 border border-[#D4AF37]/30 text-[10px] uppercase font-cinzel font-bold tracking-[0.24em] text-[#D4AF37] mb-8 shadow-sm">
               <Crown className="w-3.5 h-3.5 text-[#D4AF37]" />
-              <span>Офіційний Маніфест Синдикату</span>
+              <span>Офіційний Маніфест Клубу</span>
             </div>
 
             {/* Core Founding Statement - Seamless Typographic Harmony */}
@@ -231,6 +233,8 @@ export default function Syndicate({ onOpenAppModal }) {
                       <img
                         src={leader.image}
                         alt={leader.name}
+                        loading="lazy"
+                        decoding="async"
                         className="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-105"
                       />
                       {/* Cinematic gradient fade at bottom */}
@@ -238,7 +242,7 @@ export default function Syndicate({ onOpenAppModal }) {
 
                       {/* Floating Kit Number Badge */}
                       <div className="absolute top-3 left-3 px-3 py-1 rounded-full bg-[#050814]/90 border border-[#D4AF37] text-xs font-mono font-bold text-[#D4AF37] shadow-xl backdrop-blur-md flex items-center gap-1.5">
-                        {leader.number.includes('Owner') ? (
+                        {leader.badge.includes('FOUNDER') ? (
                           <Crown className="w-3.5 h-3.5 text-[#D4AF37]" />
                         ) : (
                           <Shield className="w-3.5 h-3.5 text-[#D4AF37]" />
@@ -466,7 +470,7 @@ export default function Syndicate({ onOpenAppModal }) {
           viewport={{ once: true, margin: '-50px' }}
           transition={{ duration: 0.9, ease: [0.16, 1, 0.3, 1] }}
         >
-          <RosterShowcase onOpenAppModal={onOpenAppModal} />
+          <RosterShowcase onOpenAppModal={onOpenAppModal} clubStats={clubStats} />
         </motion.div>
 
         {/* Interactive Tactical Board Section */}

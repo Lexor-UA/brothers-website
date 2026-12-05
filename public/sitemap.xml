@@ -3,13 +3,13 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://brothers.co.ua/</loc>
-    <lastmod>2026-11-08</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <image:image>
       <image:loc>https://brothers.co.ua/logo.png</image:loc>
-      <image:title>Brothers Esports Official Crest</image:title>
-      <image:caption>Офіційний герб українського кіберклубу Brothers Esports</image:caption>
+      <image:title>Brothers Official Crest</image:title>
+      <image:caption>Офіційний герб українського кіберспортивного клубу Brothers</image:caption>
     </image:image>
   </url>
 </urlset>

@@ -1,0 +1,50 @@
+name: Sync Brothers Club Stats (UCFL + VPG)
+
+on:
+  schedule:
+    # Runs daily after evening matchdays (23:45 & 01:15 Kyiv time) and midday
+    - cron: '45 21 * * *'
+    - cron: '15 23 * * *'
+    - cron: '0 10 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync-stats:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Install Chromium for Playwright-core
+        run: npx playwright-core install --with-deps chromium
+
+      - name: Scan ucfl.pro & virtualprogaming.com
+        run: npm run sync
+
+      - name: Verify production build
+        run: npm run build
+
+      - name: Commit and push updated statistics
+        run: |
+          git config user.name "Brothers Stats Bot"
+          git config user.email "bot@brothers.co.ua"
+          git add src/data/clubStats.json public/data/club-stats.json
+          if git diff --staged --quiet; then
+            echo "No changes in club stats."
+          else
+            git commit -m "chore(stats): auto-sync Brothers stats from ucfl.pro & VPG"
+            git push
+          fi

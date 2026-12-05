@@ -16,7 +16,7 @@ export default function Navbar({ onOpenAppModal }) {
   }, []);
 
   const navLinks = [
-    { name: 'Синдикат', href: '#syndicate', index: 'I' },
+    { name: 'Клуб', href: '#syndicate', index: 'I' },
     { name: 'Екосистема', href: '#empire', index: 'II' },
     { name: 'Арена', href: '#arena', index: 'III' },
     { name: 'Амстердам', href: '#amsterdam', index: 'IV' },
@@ -54,6 +54,9 @@ export default function Navbar({ onOpenAppModal }) {
                     <img
                       src="/logo.png"
                       alt="Brothers Crest"
+                      width="64"
+                      height="64"
+                      decoding="async"
                       className="w-full h-full object-contain scale-120 transition-transform duration-300 group-hover:scale-125 drop-shadow-[0_2px_10px_rgba(212,175,55,0.5)]"
                     />
                   </div>
@@ -69,7 +72,7 @@ export default function Navbar({ onOpenAppModal }) {
                   BROTHERS
                 </span>
                 <span className="text-[9px] sm:text-[10px] tracking-[0.18em] sm:tracking-[0.24em] text-[#C5A059] uppercase font-semibold mt-0.5 flex items-center gap-1 sm:gap-1.5">
-                  <span>SYNDICATE</span>
+                  <span>UKRAINE</span>
                   <span className="text-[#D4AF37] text-[7px] sm:text-[8px]">✦</span>
                   <span>EST. 2025</span>
                 </span>
@@ -179,9 +182,9 @@ export default function Navbar({ onOpenAppModal }) {
             <div className="flex flex-col gap-3.5 max-w-lg mx-auto">
               <div className="pb-2.5 border-b border-[#C5A059]/15 flex items-center justify-between">
                 <span className="text-xs uppercase tracking-[0.2em] text-[#C5A059] font-cinzel font-semibold">
-                  Навігація Синдикату
+                  Навігація Клубу
                 </span>
-                <span className="text-[10px] text-white/50 font-mono">VPG PRO CLUBS</span>
+                <span className="text-[10px] text-white/50 font-mono">PRO CLUBS</span>
               </div>
 
               {navLinks.map((link) => (

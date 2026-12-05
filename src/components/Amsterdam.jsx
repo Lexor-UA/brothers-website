@@ -1,26 +1,115 @@
-import React, { useState } from 'react';
+import React, { useState, useRef, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Plane, Trophy, Sparkles, Cpu, Crown } from 'lucide-react';
+import { Plane, Trophy, Sparkles, Cpu, Crown, Download } from 'lucide-react';
 import TiltCard from './TiltCard';
 
-export default function Amsterdam() {
+export default function Amsterdam({ clubStats }) {
   const [ticketSaved, setTicketSaved] = useState(false);
   const [ticketId] = useState(() => Math.floor(1000 + Math.random() * 9000));
+  const toastTimerRef = useRef(null);
+
+  useEffect(() => {
+    return () => {
+      if (toastTimerRef.current) clearTimeout(toastTimerRef.current);
+    };
+  }, []);
+
+  const proSeries = clubStats?.vpg?.cups?.proSeriesLT;
+  const guaranteedPts = proSeries?.guaranteedCupPoints || 80;
+  const currentStage = proSeries?.currentStage || 'Чвертьфінал (1/4)';
 
   const stages = [
-    { round: 'Раунд 01', title: 'Груповий Етап', status: 'Очікується старт' },
-    { round: 'Раунд 02', title: '1/16 Плей-оф', status: 'Очікується старт' },
-    { round: 'Раунд 03', title: 'Кваліфікація Pro Series', status: 'Очікується старт' },
-    { round: 'Раунд 04', title: 'Півфінал Відбору', status: 'Очікується старт' },
-    { round: 'Гранд-Фінал', title: 'Амстердам Офлайн', status: 'Головна Мета', isFinal: true },
+    {
+      round: 'Етап 01',
+      title: 'Груповий Відбір',
+      status: proSeries?.groupStanding
+        ? `Пройдено ✓ (${proSeries.groupStanding.wins}В–${proSeries.groupStanding.losses}П)`
+        : 'Пройдено ✓',
+      done: true,
+    },
+    {
+      round: 'Етап 02',
+      title: '1/32 та 1/16 Плей-оф',
+      status: 'Пройдено ✓ (9:0 • 3:1)',
+      done: true,
+    },
+    {
+      round: 'Етап 03',
+      title: '1/8 Фіналу Pro Series',
+      status: 'Пройдено ✓ (1:0)',
+      done: true,
+    },
+    {
+      round: 'Етап 04',
+      title: '1/4 та Півфінал',
+      status: `Активно • ${guaranteedPts}+ Pts`,
+      active: true,
+    },
+    {
+      round: 'Гранд-Фінал',
+      title: 'Амстердам Офлайн',
+      status: 'Головна Мета ($10K)',
+      isFinal: true,
+    },
   ];
 
-  const handleSaveTicket = () => {
-    setTicketSaved(true);
-    setTimeout(() => setTicketSaved(false), 4000);
-  };
+  const displayName = 'BROTHERS';
 
-  const displayName = 'BROTHERS FC';
+  const handleSaveTicket = () => {
+    try {
+      const canvas = document.createElement('canvas');
+      canvas.width = 960;
+      canvas.height = 420;
+      const ctx = canvas.getContext('2d');
+      if (ctx) {
+        const bg = ctx.createLinearGradient(0, 0, 960, 420);
+        bg.addColorStop(0, '#1C1406');
+        bg.addColorStop(0.5, '#070B19');
+        bg.addColorStop(1, '#1A1204');
+        ctx.fillStyle = bg;
+        ctx.fillRect(0, 0, 960, 420);
+
+        ctx.strokeStyle = '#D4AF37';
+        ctx.lineWidth = 6;
+        ctx.strokeRect(12, 12, 936, 396);
+
+        ctx.fillStyle = '#D4AF37';
+        ctx.font = 'bold 18px Georgia, serif';
+        ctx.fillText('GOLDEN VIP INVITATION • EUROPEAN PRO SERIES', 48, 64);
+
+        ctx.fillStyle = '#FBF8F0';
+        ctx.font = 'bold 54px Georgia, serif';
+        ctx.fillText('BROTHERS', 48, 132);
+
+        ctx.fillStyle = '#C5A059';
+        ctx.font = '20px monospace';
+        ctx.fillText(`KYIV (UA)  ──────✈──────  AMSTERDAM (NL)`, 48, 205);
+
+        ctx.fillStyle = '#EAE6DF';
+        ctx.font = 'bold 22px monospace';
+        ctx.fillText(`STAGE: ${currentStage}   |   CUP POINTS: ${guaranteedPts}+ PTS`, 48, 268);
+
+        ctx.fillStyle = '#34D399';
+        ctx.font = 'bold 22px monospace';
+        ctx.fillText('LAN PRIZE POOL: $10,000 USD', 48, 312);
+
+        ctx.fillStyle = '#D4AF37';
+        ctx.font = '16px monospace';
+        ctx.fillText(`PASS #BRS-AMS-${ticketId}-GOLD-VIP • brothers.co.ua`, 48, 368);
+
+        const link = document.createElement('a');
+        link.download = `Brothers_Amsterdam_VIP_Pass_${ticketId}.png`;
+        link.href = canvas.toDataURL('image/png');
+        link.click();
+      }
+    } catch {
+      // fallback to toast notification
+    }
+
+    setTicketSaved(true);
+    if (toastTimerRef.current) clearTimeout(toastTimerRef.current);
+    toastTimerRef.current = setTimeout(() => setTicketSaved(false), 4000);
+  };
 
   return (
     <section id="amsterdam" className="relative py-28 px-4 sm:px-6 lg:px-8 overflow-hidden bg-[#050814]">
@@ -29,6 +118,8 @@ export default function Amsterdam() {
         <img
           src="/images/amsterdam_vip.jpg"
           alt="Amsterdam Grand Final Atmosphere"
+          loading="lazy"
+          decoding="async"
           className="w-full h-full object-cover filter brightness-[0.4] contrast-[1.2]"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-[#050814] via-[#050814]/75 to-[#050814]" />
@@ -64,10 +155,10 @@ export default function Amsterdam() {
           transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1], delay: 0.2 }}
           className="font-cormorant text-xl sm:text-2xl text-[#F5EEDB] italic max-w-3xl mx-auto leading-relaxed mb-10"
         >
-          «Ми беремо участь у кваліфікації до Pro Series Cup. На кону — путівка на річний офлайн-турнір в Амстердамі!»
+          «Клуб Brothers вже пробився до стадії {currentStage} у VPG European Pro Series, гарантувавши {guaranteedPts}+ рейтингових балів у боротьбі за путівку на офлайн-фінал в Амстердамі!»
         </motion.p>
 
-        {/* Qualification Stages Stepper */}
+        {/* Live Qualification Stages Stepper */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -77,10 +168,10 @@ export default function Amsterdam() {
         >
           <div className="flex items-center justify-between mb-5 flex-wrap gap-2">
             <span className="text-xs uppercase tracking-[0.2em] font-cinzel text-[#A6A295]">
-              Етапи Відбору на Офлайн-Турнір
+              Живий Трекер Відбору (VPG European Pro Series)
             </span>
-            <span className="text-[11px] font-mono px-3 py-1 rounded-full bg-[#101C3D] border border-[#C5A059]/40 text-[#D4AF37]">
-              ⏳ Відбір незабаром розпочнеться
+            <span className="text-[11px] font-mono px-3 py-1 rounded-full bg-emerald-500/15 border border-emerald-400/40 text-emerald-300 font-bold">
+              ⚡ Поточна стадія: {currentStage} • {guaranteedPts} Cup Points
             </span>
           </div>
           <div className="grid grid-cols-2 sm:grid-cols-5 gap-3">
@@ -88,9 +179,13 @@ export default function Amsterdam() {
               <div
                 key={i}
                 className={`p-3.5 rounded-xl border text-center transition-all ${
-                  stg.isFinal
-                    ? 'bg-gradient-to-b from-[#D4AF37]/15 to-[#101C3D]/60 border-[#D4AF37]/60 shadow-[0_0_15px_rgba(212,175,55,0.15)] col-span-2 sm:col-span-1'
-                    : 'bg-[#050814]/70 border-[#C5A059]/25 hover:border-[#D4AF37]/40'
+                  stg.active
+                    ? 'bg-gradient-to-b from-[#D4AF37]/25 to-[#101C3D]/80 border-[#D4AF37] shadow-[0_0_20px_rgba(212,175,55,0.25)]'
+                    : stg.done
+                    ? 'bg-emerald-950/30 border-emerald-500/40'
+                    : stg.isFinal
+                    ? 'bg-gradient-to-b from-[#D4AF37]/15 to-[#101C3D]/60 border-[#D4AF37]/60 col-span-2 sm:col-span-1'
+                    : 'bg-[#050814]/70 border-[#C5A059]/25'
                 }`}
               >
                 <div className="text-[10px] uppercase font-mono tracking-wider text-[#A6A295]">
@@ -101,7 +196,11 @@ export default function Amsterdam() {
                 </div>
                 <div
                   className={`text-[10px] font-mono ${
-                    stg.isFinal ? 'text-[#D4AF37] font-semibold' : 'text-[#8C887B]'
+                    stg.done
+                      ? 'text-emerald-400 font-semibold'
+                      : stg.active || stg.isFinal
+                      ? 'text-[#D4AF37] font-bold'
+                      : 'text-[#8C887B]'
                   }`}
                 >
                   {stg.status}
@@ -111,7 +210,7 @@ export default function Amsterdam() {
           </div>
         </motion.div>
 
-        {/* The 24K Golden VIP Boarding Ticket Design with 3D Tilt */}
+        {/* The 24K Golden VIP Boarding Ticket Design */}
         <motion.div
           initial={{ opacity: 0, scale: 0.94, y: 30 }}
           whileInView={{ opacity: 1, scale: 1, y: 0 }}
@@ -124,7 +223,6 @@ export default function Amsterdam() {
             maxTilt={8}
             glowColor="rgba(255, 230, 130, 0.45)"
           >
-            {/* Guilloche / Currency Security Weave Pattern */}
             <svg className="absolute inset-0 w-full h-full opacity-15 pointer-events-none z-0" xmlns="http://www.w3.org/2000/svg">
               <defs>
                 <pattern id="gold-security-weave" width="40" height="40" patternUnits="userSpaceOnUse">
@@ -136,15 +234,9 @@ export default function Amsterdam() {
               <rect width="100%" height="100%" fill="url(#gold-security-weave)" />
             </svg>
 
-            {/* Radial Gold Ambient Flares */}
-            <div className="absolute top-0 right-0 w-96 h-96 bg-[radial-gradient(circle,rgba(212,175,55,0.2),transparent_70%)] pointer-events-none z-0" />
-            <div className="absolute bottom-0 left-0 w-96 h-96 bg-[radial-gradient(circle,rgba(212,175,55,0.15),transparent_70%)] pointer-events-none z-0" />
-
-            {/* Authentic Boarding Pass Notches (Cutouts) */}
             <div className="hidden lg:block absolute -top-3.5 right-[33.333%] translate-x-1/2 w-7 h-7 rounded-full bg-[#050814] border-b-2 border-[#D4AF37] z-30 shadow-[inset_0_-2px_4px_rgba(0,0,0,0.8)]" />
             <div className="hidden lg:block absolute -bottom-3.5 right-[33.333%] translate-x-1/2 w-7 h-7 rounded-full bg-[#050814] border-t-2 border-[#D4AF37] z-30 shadow-[inset_0_2px_4px_rgba(0,0,0,0.8)]" />
 
-            {/* Ornate Gold Top Light Line */}
             <div className="absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-transparent via-[#FFF8D6] to-transparent z-10" />
 
             {/* Ticket Header Bar */}
@@ -154,7 +246,9 @@ export default function Amsterdam() {
                   <div className="w-full h-full rounded-[14px] bg-[#0A0702] flex items-center justify-center">
                     <img
                       src="/logo.png"
-                      alt="Brothers FC"
+                      alt="Brothers"
+                      loading="lazy"
+                      decoding="async"
                       className="w-8 h-8 object-contain drop-shadow-[0_2px_8px_rgba(212,175,55,0.5)]"
                     />
                   </div>
@@ -162,10 +256,10 @@ export default function Amsterdam() {
                 <div>
                   <div className="flex items-center gap-2">
                     <span className="font-cinzel text-xl sm:text-2xl font-bold tracking-[0.14em] text-[#FBF8F0] block">
-                      BROTHERS FC
+                      BROTHERS
                     </span>
                     <span className="px-2 py-0.5 rounded bg-[#D4AF37]/20 border border-[#D4AF37]/50 text-[10px] font-mono font-bold text-[#D4AF37]">
-                      TIER 1
+                      UKRAINE
                     </span>
                   </div>
                   <span className="text-[10px] uppercase tracking-[0.25em] text-[#D4AF37] font-mono block mt-0.5 font-semibold">
@@ -174,16 +268,15 @@ export default function Amsterdam() {
                 </div>
               </div>
 
-              {/* 24K Gold Chip Indicator & VIP Badge */}
               <div className="flex items-center gap-3">
-                <div className="hidden sm:flex items-center gap-2 px-3 py-1 rounded-lg bg-gradient-to-br from-[#FFE58F]/20 to-[#8C6527]/20 border border-[#D4AF37]/45 shadow-[0_0_12px_rgba(212,175,55,0.2)]">
+                <div className="hidden sm:flex items-center gap-2 px-3 py-1 rounded-lg bg-gradient-to-br from-[#FFE58F]/20 to-[#8C6527]/20 border border-[#D4AF37]/45">
                   <Cpu className="w-3.5 h-3.5 text-[#D4AF37]" />
                   <span className="text-[10px] font-mono text-[#D4AF37] tracking-wider uppercase font-semibold">
                     24K GOLD CHIP
                   </span>
                 </div>
 
-                <div className="flex items-center gap-2 px-4 py-1.5 rounded-full bg-gradient-to-r from-[#D4AF37]/25 via-[#FFF3B0]/20 to-[#D4AF37]/25 border border-[#D4AF37]/60 shadow-[0_0_20px_rgba(212,175,55,0.3)] text-[#FFF2A8] font-cinzel text-xs font-bold tracking-widest uppercase">
+                <div className="flex items-center gap-2 px-4 py-1.5 rounded-full bg-gradient-to-r from-[#D4AF37]/25 via-[#FFF3B0]/20 to-[#D4AF37]/25 border border-[#D4AF37]/60 text-[#FFF2A8] font-cinzel text-xs font-bold tracking-widest uppercase">
                   <Sparkles className="w-3.5 h-3.5 text-[#D4AF37] animate-pulse" />
                   <span>GOLDEN VIP INVITATION</span>
                 </div>
@@ -192,10 +285,8 @@ export default function Amsterdam() {
 
             {/* Ticket Main Body */}
             <div className="p-6 sm:p-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center relative z-10">
-              {/* Left: Route and Tournament Info (8 cols) */}
               <div className="lg:col-span-8 space-y-6 lg:pr-6 lg:border-r-2 lg:border-dashed lg:border-[#D4AF37]/40">
-                {/* Gold Embossed Pass Holder Banner */}
-                <div className="p-4 sm:p-5 rounded-2xl bg-gradient-to-r from-[#32230A]/95 via-[#181308]/95 to-[#32230A]/95 border border-[#D4AF37]/60 shadow-[0_4px_25px_rgba(212,175,55,0.18)] flex flex-wrap items-center justify-between gap-3">
+                <div className="p-4 sm:p-5 rounded-2xl bg-gradient-to-r from-[#32230A]/95 via-[#181308]/95 to-[#32230A]/95 border border-[#D4AF37]/60 flex flex-wrap items-center justify-between gap-3">
                   <div>
                     <div className="text-[10px] uppercase tracking-widest text-[#C5A059] font-mono flex items-center gap-1.5">
                       <Crown className="w-3 h-3 text-[#D4AF37]" />
@@ -207,10 +298,10 @@ export default function Amsterdam() {
                   </div>
                   <div className="text-right">
                     <div className="text-[10px] uppercase tracking-widest text-[#C5A059] font-mono">
-                      LOUNGE SEAT
+                      CUP POINTS ACCUMULATED
                     </div>
                     <div className="font-mono text-sm text-[#FFEBA8] font-bold tracking-wider">
-                      SKYBOX • 01A (PRIORITY)
+                      {guaranteedPts}+ PTS • {currentStage}
                     </div>
                   </div>
                 </div>
@@ -235,13 +326,13 @@ export default function Amsterdam() {
                     </div>
                     <div className="w-full flex items-center gap-1.5">
                       <div className="h-[2px] flex-1 bg-gradient-to-r from-[#D4AF37] via-[#FFF3B0] to-[#C5A059]" />
-                      <div className="p-1.5 rounded-full bg-[#D4AF37]/20 border border-[#D4AF37]/50 shadow-[0_0_12px_rgba(212,175,55,0.4)]">
+                      <div className="p-1.5 rounded-full bg-[#D4AF37]/20 border border-[#D4AF37]/50">
                         <Plane className="w-4 h-4 text-[#FFEBA8] transform rotate-90" />
                       </div>
                       <div className="h-[2px] flex-1 bg-gradient-to-r from-[#C5A059] via-[#FFF3B0] to-[#D4AF37]" />
                     </div>
                     <div className="text-[10px] text-[#A6A295] mt-1.5 font-mono tracking-wider">
-                      SEASON 2025/26 • DIRECT
+                      PRO SERIES S20 • LIVE
                     </div>
                   </div>
 
@@ -273,18 +364,18 @@ export default function Amsterdam() {
                       Кубок
                     </div>
                     <div className="font-cinzel text-xs font-bold text-[#D4AF37] mt-1">
-                      Pro Series Cup
+                      Pro Series LT
                     </div>
                   </div>
                   <div className="p-3 rounded-xl bg-[#1C1407]/80 border border-[#D4AF37]/35 shadow-sm">
                     <div className="text-[9px] uppercase tracking-wider text-[#A6A295] font-mono">
-                      Статус
+                      Стадія Brothers
                     </div>
-                    <div className="font-cinzel text-xs font-bold text-[#FBF8F0] mt-1">
-                      Очікується старт
+                    <div className="font-cinzel text-xs font-bold text-emerald-400 mt-1">
+                      {currentStage}
                     </div>
                   </div>
-                  <div className="p-3 rounded-xl bg-gradient-to-br from-[#2D2109] to-[#120F08] border border-[#D4AF37]/50 shadow-[0_0_15px_rgba(212,175,55,0.2)]">
+                  <div className="p-3 rounded-xl bg-gradient-to-br from-[#2D2109] to-[#120F08] border border-[#D4AF37]/50">
                     <div className="text-[9px] uppercase tracking-wider text-[#D4AF37] font-mono font-bold">
                       LAN Prize Pool
                     </div>
@@ -297,12 +388,11 @@ export default function Amsterdam() {
 
               {/* Right: 24K Gold Boarding Stub (4 cols) */}
               <div className="lg:col-span-4 flex flex-col items-center justify-between p-6 sm:p-7 rounded-2xl bg-gradient-to-b from-[#38270A]/90 via-[#181308] to-[#2B1D06]/90 border border-[#D4AF37]/60 text-center relative shadow-[inset_0_0_30px_rgba(212,175,55,0.15),0_10px_35px_rgba(0,0,0,0.6)]">
-                {/* 24K Gold Trophy Medallion */}
                 <div className="relative mb-3">
                   <div className="absolute inset-0 rounded-full bg-[#D4AF37] blur-md opacity-40 animate-pulse" />
                   <div className="relative w-18 h-18 rounded-full bg-gradient-to-br from-[#FFF5C0] via-[#D4AF37] to-[#88652F] p-0.5 shadow-[0_0_25px_rgba(212,175,55,0.5)]">
                     <div className="w-full h-full rounded-full bg-gradient-to-b from-[#1C1407] to-[#0A0702] flex items-center justify-center border border-[#D4AF37]/50">
-                      <Trophy className="w-9 h-9 text-[#FFEBA8] drop-shadow-[0_2px_8px_rgba(212,175,55,0.6)]" />
+                      <Trophy className="w-9 h-9 text-[#FFEBA8]" />
                     </div>
                   </div>
                 </div>
@@ -318,16 +408,15 @@ export default function Amsterdam() {
                   Амстердам • Головний річний офлайн-турнір європейської еліти.
                 </div>
 
-                {/* 24K Gold Ingot Action Button */}
                 <button
+                  type="button"
                   onClick={handleSaveTicket}
-                  className="w-full py-3.5 px-4 rounded-xl font-cinzel text-xs font-black tracking-[0.14em] uppercase transition-all duration-300 flex items-center justify-center gap-2.5 cursor-pointer bg-gradient-to-r from-[#FFF2A8] via-[#D4AF37] via-[#FFF8D6] to-[#AA8022] text-[#0A0702] shadow-[0_0_35px_rgba(212,175,55,0.7),0_6px_20px_rgba(0,0,0,0.8)] hover:shadow-[0_0_55px_rgba(212,175,55,1)] hover:scale-[1.03] active:scale-[0.98] shimmer-effect"
+                  className="w-full py-3.5 px-4 rounded-xl font-cinzel text-xs font-black tracking-[0.12em] uppercase transition-all duration-300 flex items-center justify-center gap-2 cursor-pointer bg-gradient-to-r from-[#FFF2A8] via-[#D4AF37] via-[#FFF8D6] to-[#AA8022] text-[#0A0702] shadow-[0_0_35px_rgba(212,175,55,0.7),0_6px_20px_rgba(0,0,0,0.8)] hover:shadow-[0_0_55px_rgba(212,175,55,1)] hover:scale-[1.03] active:scale-[0.98] shimmer-effect"
                 >
-                  <Crown className="w-4 h-4 fill-[#0A0702] text-[#0A0702]" />
-                  <span>Зберегти VIP-пропуск</span>
+                  <Download className="w-4 h-4 text-[#0A0702]" />
+                  <span>Завантажити VIP-пропуск</span>
                 </button>
 
-                {/* Realistic Golden Barcode */}
                 <div className="mt-5 pt-3 border-t border-[#D4AF37]/30 w-full flex flex-col items-center">
                   <div className="flex items-center justify-center gap-[2.5px] h-7 w-full max-w-[200px] mb-1.5 opacity-90">
                     {[3, 1, 2, 4, 1, 3, 2, 1, 4, 2, 1, 3, 1, 2, 4, 2, 3, 1, 2, 1, 4, 2].map((w, idx) => (
@@ -339,7 +428,7 @@ export default function Amsterdam() {
                     ))}
                   </div>
                   <span className="text-[9px] text-[#C5A059] font-mono tracking-widest font-semibold">
-                    PASS #BFC-AMS-{ticketId}-GOLD-VIP
+                    PASS #BRS-AMS-{ticketId}-GOLD-VIP
                   </span>
                 </div>
               </div>
@@ -354,17 +443,17 @@ export default function Amsterdam() {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0, y: 20 }}
-              className="fixed bottom-10 right-10 z-50 p-4 rounded-2xl dark-glass border-2 border-[#D4AF37] shadow-[0_10px_45px_rgba(212,175,55,0.6)] flex items-center gap-3 text-left bg-[#100C04]/95"
+              className="fixed bottom-10 right-6 sm:right-10 z-50 p-4 rounded-2xl dark-glass border-2 border-[#D4AF37] shadow-[0_10px_45px_rgba(212,175,55,0.6)] flex items-center gap-3 text-left bg-[#100C04]/95"
             >
-              <div className="w-9 h-9 rounded-full bg-gradient-to-r from-[#FFF0A0] to-[#D4AF37] text-[#050814] flex items-center justify-center font-bold shadow-[0_0_15px_rgba(212,175,55,0.6)]">
+              <div className="w-9 h-9 rounded-full bg-gradient-to-r from-[#FFF0A0] to-[#D4AF37] text-[#050814] flex items-center justify-center font-bold shrink-0">
                 ✓
               </div>
               <div>
                 <div className="font-cinzel text-xs font-bold text-[#FBF8F0]">
-                  ЗОЛОТИЙ VIP-ПРОПУСК АКТИВОВАНО!
+                  ЗОЛОТИЙ VIP-ПРОПУСК ЗБЕРЕЖЕНО!
                 </div>
                 <div className="text-[11px] text-[#D4AF37]">
-                  {displayName} • Пропуск на гранд-фінал в Амстердамі зарезервовано
+                  {displayName} • Іменний PNG-квиток в Амстердам завантажено
                 </div>
               </div>
             </motion.div>

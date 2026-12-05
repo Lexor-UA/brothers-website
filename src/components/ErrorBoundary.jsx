@@ -22,7 +22,7 @@ export default class ErrorBoundary extends React.Component {
             <span className="text-2xl text-[#D4AF37]">✦</span>
           </div>
           <h2 className="text-2xl font-cinzel text-[#D4AF37] mb-2 font-bold tracking-wider">
-            BROTHERS SYNDICATE
+            BROTHERS
           </h2>
           <p className="text-sm text-[#A6A295] mb-6 max-w-md font-sans">
             Виникла тимчасова помилка при відображенні сторінки. Спробуйте оновити.

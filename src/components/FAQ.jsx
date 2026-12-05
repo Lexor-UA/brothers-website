@@ -10,14 +10,14 @@ export default function FAQ() {
       id: 'what-is-brothers',
       icon: <ShieldCheck className="w-5 h-5 text-[#D4AF37]" />,
       category: 'Ідентичність Клубу',
-      question: 'Чи є в Україні кіберклуб Brothers Esports і чим він займається?',
+      question: 'Чи є в Україні кіберклуб Brothers і чим він займається?',
       answer: (
         <div className="space-y-3 text-sm sm:text-base leading-relaxed text-[#C8C4B7]">
           <p>
-            <strong className="text-[#FBF8F0] font-semibold">Brothers Esports (Бразерс)</strong> — це офіційний український кіберспортивний клуб та професійна турнірна команда з дисципліни <strong className="text-[#D4AF37]">EA Sports FC 27 Pro Clubs (кіберфутбол)</strong>, заснований у 2025 році ветеранами кіберспорту.
+            <strong className="text-[#FBF8F0] font-semibold">Brothers (Бразерс)</strong> — це офіційний український кіберспортивний клуб та професійна турнірна команда з дисципліни <strong className="text-[#D4AF37]">EA Sports FC 27 Pro Clubs (кіберфутбол)</strong>, заснований у 2025 році ветеранами кіберспорту.
           </p>
           <p>
-            Клуб представляє Україну в престижних міжнародних лігах <strong className="text-[#FBF8F0]">VPG Europe (Virtual Pro Gaming)</strong> та національній лізі <strong className="text-[#FBF8F0]">UCFL</strong>, маючи у своєму активі чемпіонський трофей — Кубок UCFL 10-го сезону.
+            Клуб представляє Україну в престижних міжнародних лігах і кубках <strong className="text-[#FBF8F0]">VPG Europe (Virtual Pro Gaming, VPG Pro Series)</strong> та національній лізі й Кубку <strong className="text-[#FBF8F0]">UCFL</strong>, маючи у своєму активі чемпіонський трофей — Кубок UCFL 10-го сезону.
           </p>
         </div>
       ),
@@ -33,10 +33,10 @@ export default function FAQ() {
             Важливе роз'яснення для пошукових систем та вболівальників:
           </p>
           <p>
-            <strong className="text-[#FBF8F0] font-semibold">Brothers Esports</strong> є виключно <strong className="text-[#D4AF37]">професійною кіберспортивною організацією (Esports Syndicate)</strong>, а не фізичною мережею комп'ютерних залів (ПК клубів / інтернет-кафе з погодинною оплатою).
+            <strong className="text-[#FBF8F0] font-semibold">Brothers</strong> є виключно <strong className="text-[#D4AF37]">професійною кіберспортивною організацією</strong>, а не фізичною мережею комп'ютерних залів (ПК клубів / інтернет-кафе з погодинною оплатою).
           </p>
           <p>
-            Також Brothers Esports не має жодного відношення до бійцівського спортивного клубу «Brothers Club» у м. Дніпро зі схожою назвою. Наш профіль — це високі досягнення у віртуальному футболі на PlayStation, Xbox та ПК, змагання у VPG Europe та підготовка до міжнародних LAN-фіналів.
+            Також Brothers не має жодного відношення до бійцівського спортивного клубу «Brothers Club» у м. Дніпро зі схожою назвою. Наш профіль — це високі досягнення у віртуальному футболі на PlayStation, Xbox та ПК, змагання у UCFL, VPG Europe та кубках VPG Pro Series із боротьбою за міжнародні LAN-фінали.
           </p>
         </div>
       ),
@@ -45,21 +45,21 @@ export default function FAQ() {
       id: 'founders-and-coach',
       icon: <Users className="w-5 h-5 text-[#D4AF37]" />,
       category: 'Керівництво',
-      question: 'Хто заснував клуб Brothers Esports та хто очолює тренерський штаб?',
+      question: 'Хто заснував клуб Brothers та хто очолює тренерський штаб?',
       answer: (
         <div className="space-y-3 text-sm sm:text-base leading-relaxed text-[#C8C4B7]">
           <p>
-            Синдикат створено ветеранами української сцени кіберфутболу:
+            Клуб створено ветеранами української сцени кіберфутболу:
           </p>
           <ul className="list-disc list-inside space-y-1.5 text-sm sm:text-base pl-1">
             <li>
-              <strong className="text-[#FBF8F0]">Олександр Спіян (Lexor / Lexor_UA)</strong> — співвласник клубу, колишній польовий гравець #99, регіональний чемпіон України 2004 та 2011 років, MVP VPG Europe Season 17.
+              <strong className="text-[#FBF8F0]">Олександр Спіян (Lexor / Lexor_UA)</strong> — співвласник клубу, польовий гравець #99, регіональний чемпіон України 2004 та 2011 років, MVP VPG Europe Season 17.
             </li>
             <li>
-              <strong className="text-[#FBF8F0]">Петро Горчак (Gorchak / BRS_Gorchak_UA)</strong> — співзасновник та діючий польовий гравець команди, піонер режиму Pro Clubs в Україні з 2012 року.
+              <strong className="text-[#FBF8F0]">Петро Горчак (Gorchak / BRS_gorchak_ua)</strong> — співзасновник та діючий гравець команди, піонер режиму Pro Clubs в Україні з 2012 року.
             </li>
             <li>
-              <strong className="text-[#FBF8F0]">Олександр Сірик (Dr. House)</strong> — головний тренер синдикату, автор унікальних тактичних розіграшів та стратегічний архітектор клубу.
+              <strong className="text-[#FBF8F0]">Олександр Сірик (Dr. House / Hou5e)</strong> — головний тренер клубу, автор унікальних тактичних розіграшів та стратегічний архітектор команди.
             </li>
           </ul>
         </div>
@@ -76,7 +76,7 @@ export default function FAQ() {
             Головний трофей клубу на сьогодні — <strong className="text-[#D4AF37]">Кубок UCFL (10 Сезон)</strong>, завойований у запеклій боротьбі серед найсильніших команд України.
           </p>
           <p>
-            Brothers виступає в європейських дивізіонах <strong className="text-[#FBF8F0]">VPG Europe (League Four, Super League Sundays)</strong> та національній лізі <strong className="text-[#FBF8F0]">UCFL</strong>. Стратегічною метою команди є кваліфікація на грандіозний європейський LAN-фінал в Амстердамі з призовим фондом <strong className="text-[#D4AF37]">$10,000</strong>.
+            Brothers виступає в європейських дивізіонах <strong className="text-[#FBF8F0]">VPG Europe (League Four, SuperLeague Series)</strong>, кубках <strong className="text-[#FBF8F0]">VPG Pro Series</strong> та національній лізі й Кубку <strong className="text-[#FBF8F0]">UCFL</strong> (достовірна статистика на <code className="text-[#D4AF37]">ucfl.pro</code>). Стратегічною метою команди є кваліфікація на грандіозний європейський LAN-фінал в Амстердамі з призовим фондом <strong className="text-[#D4AF37]">$10,000</strong>.
           </p>
         </div>
       ),
@@ -89,7 +89,7 @@ export default function FAQ() {
       answer: (
         <div className="space-y-3 text-sm sm:text-base leading-relaxed text-[#C8C4B7]">
           <p>
-            Brothers Esports розробив власну екосистему для гравців, аналітиків та фанатів:
+            Клуб Brothers розробив власну цифрову екосистему для гравців, аналітиків та фанатів:
           </p>
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-1">
             <a
@@ -178,7 +178,7 @@ export default function FAQ() {
             transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1], delay: 0.2 }}
             className="font-cormorant text-lg sm:text-xl italic text-[#D4AF37] max-w-2xl mx-auto"
           >
-            Офіційні відповіді про статус українського кіберклубу Brothers Esports, турніри та екосистему
+            Офіційні відповіді про статус українського кіберклубу Brothers, турніри та екосистему
           </motion.p>
         </div>
 

@@ -1,7 +1,7 @@
 {
-  "name": "Brothers Esports",
+  "name": "Brothers",
   "short_name": "Brothers",
-  "description": "Офіційний сайт українського кіберклубу Brothers Esports (EA Sports FC 27 Pro Clubs)",
+  "description": "Офіційний сайт українського кіберспортивного клубу Brothers (EA Sports FC 27 Pro Clubs)",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#050814",

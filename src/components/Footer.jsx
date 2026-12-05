@@ -71,24 +71,33 @@ export default function Footer() {
 
       <div className="relative z-10 max-w-5xl mx-auto flex flex-col items-center">
         {/* Centered Crest Logo */}
-        <div className="relative mb-6 group cursor-pointer" onClick={scrollToTop}>
+        <button
+          type="button"
+          onClick={scrollToTop}
+          aria-label="Прокрутити на початок сторінки"
+          className="relative mb-6 group cursor-pointer focus:outline-none"
+        >
           <div className="w-24 h-24 sm:w-28 sm:h-28 rounded-full p-1 bg-gradient-to-br from-[#D4AF37] via-[#C5A059] to-[#4A3418] shadow-[0_0_30px_rgba(212,175,55,0.3)] transition-transform duration-500 group-hover:scale-105">
             <div className="w-full h-full rounded-full bg-[#050814] flex items-center justify-center p-2">
               <img
                 src="/logo.png"
-                alt="Brothers Seal"
+                alt="Brothers Official Crest"
+                width="104"
+                height="104"
+                loading="lazy"
+                decoding="async"
                 className="w-full h-full object-contain"
               />
             </div>
           </div>
-        </div>
+        </button>
 
         {/* Club Name & Motto */}
         <h3 className="font-cinzel text-3xl sm:text-4xl font-bold tracking-[0.2em] text-[#FBF8F0] mb-2 uppercase">
           BROTHERS
         </h3>
         <p className="font-cormorant text-lg italic text-[#D4AF37] tracking-wider mb-8">
-          «Virtus et Fraternitas — Синдикат, що створює власну спадщину»
+          «Virtus et Fraternitas — Клуб, що створює власну спадщину»
         </p>
 
         {/* Social Links Icons */}
@@ -150,7 +159,7 @@ export default function Footer() {
         {/* Internal Navigation Links */}
         <div className="flex flex-wrap items-center justify-center gap-6 sm:gap-10 text-xs font-cinzel tracking-[0.16em] uppercase text-[#A6A295] mb-12">
           <a href="#syndicate" className="hover:text-[#D4AF37] transition-colors">
-            Синдикат
+            Клуб
           </a>
           <a href="#empire" className="hover:text-[#D4AF37] transition-colors">
             Екосистема
@@ -161,6 +170,9 @@ export default function Footer() {
           <a href="#amsterdam" className="hover:text-[#D4AF37] transition-colors">
             Амстердам
           </a>
+          <a href="#faq" className="hover:text-[#D4AF37] transition-colors">
+            FAQ
+          </a>
         </div>
 
         {/* Divider */}
@@ -169,7 +181,7 @@ export default function Footer() {
         {/* Exact Copyright String with safe padding from floating audio button */}
         <div className="flex flex-col sm:flex-row items-center justify-between w-full text-xs text-[#8A8679] gap-4 sm:pl-36 pb-6 sm:pb-0">
           <div className="font-mono text-center sm:text-left">
-            © 2025 Brothers. EST. 2025 | VPG
+            © 2025–2026 Brothers. EST. 2025 | UCFL & VPG
           </div>
 
           <button

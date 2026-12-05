@@ -1,0 +1,7 @@
+# Redirect old netlify subdomain to official primary domain (301 Permanent)
+https://brothers-esports.netlify.app/* https://brothers.co.ua/:splat 301!
+http://brothers-esports.netlify.app/* https://brothers.co.ua/:splat 301!
+
+# SPA Fallback
+/* /index.html 200
+

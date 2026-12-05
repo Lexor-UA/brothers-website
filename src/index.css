@@ -1,0 +1,197 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: 'Cinzel', 'Cormorant Garamond', Georgia, serif;
+  --font-display: 'Cinzel', serif;
+  --font-cormorant: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Inter', 'Montserrat', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-sans: 'Inter', sans-serif;
+
+  --color-gold-50: #fbf8f0;
+  --color-gold-100: #f5eedb;
+  --color-gold-200: #e9daa9;
+  --color-gold-300: #ddc278;
+  --color-gold-400: #d4af37;
+  --color-gold-500: #c5a059;
+  --color-gold-600: #a9833f;
+  --color-gold-700: #88652f;
+  --color-gold-800: #6a4d25;
+  --color-gold-900: #4a3418;
+
+  --color-navy-950: #03060f;
+  --color-navy-900: #050814;
+  --color-navy-850: #0b132b;
+  --color-navy-800: #101c3d;
+  --color-navy-700: #1b294d;
+}
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: #050814;
+  color: #E8E5DD;
+  overflow-x: hidden;
+}
+
+/* Custom Typography Helpers */
+.font-cinzel {
+  font-family: 'Cinzel', serif;
+}
+
+.font-cormorant {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+.font-body {
+  font-family: 'Inter', sans-serif;
+}
+
+/* Luxury Metallic Gold Text */
+.gold-text-gradient {
+  background: linear-gradient(135deg, #FBF8F0 0%, #D4AF37 40%, #C5A059 70%, #F5EEDB 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gold-text-subtle {
+  background: linear-gradient(135deg, #E9DAA9 0%, #C5A059 50%, #A9833F 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Luxury Glassmorphism & Gold Borders */
+.gold-border {
+  border: 1px solid rgba(197, 160, 89, 0.28);
+}
+
+.gold-border-glow {
+  border: 1px solid rgba(212, 175, 55, 0.45);
+  box-shadow: 0 0 25px -5px rgba(197, 160, 89, 0.25), inset 0 0 15px -3px rgba(197, 160, 89, 0.15);
+}
+
+.dark-glass {
+  background: rgba(11, 19, 43, 0.65);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(197, 160, 89, 0.18);
+}
+
+.dark-glass-subtle {
+  background: rgba(5, 8, 20, 0.75);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.dark-glass-hover {
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.dark-glass-hover:hover {
+  background: rgba(16, 28, 61, 0.75);
+  border-color: rgba(212, 175, 55, 0.4);
+  box-shadow: 0 12px 35px -10px rgba(0, 0, 0, 0.7), 0 0 30px -8px rgba(197, 160, 89, 0.25);
+  transform: translateY(-3px);
+}
+
+/* Luxury Gold Button Styling */
+.gold-btn-primary {
+  background: linear-gradient(135deg, #D4AF37 0%, #C5A059 50%, #A9833F 100%);
+  color: #050814;
+  font-family: 'Cinzel', serif;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  box-shadow: 0 4px 20px rgba(197, 160, 89, 0.35);
+}
+
+.gold-btn-primary:hover {
+  background: linear-gradient(135deg, #F5EEDB 0%, #D4AF37 50%, #C5A059 100%);
+  box-shadow: 0 6px 30px rgba(212, 175, 55, 0.55);
+  transform: translateY(-2px);
+}
+
+.gold-btn-secondary {
+  background: rgba(11, 19, 43, 0.5);
+  color: #F5EEDB;
+  font-family: 'Cinzel', serif;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  border: 1px solid rgba(197, 160, 89, 0.45);
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  backdrop-filter: blur(12px);
+}
+
+.gold-btn-secondary:hover {
+  background: rgba(197, 160, 89, 0.15);
+  border-color: #D4AF37;
+  color: #FFFFFF;
+  box-shadow: 0 0 25px rgba(197, 160, 89, 0.25);
+  transform: translateY(-2px);
+}
+
+/* Shimmer Light Reflection Effect */
+.shimmer-effect {
+  position: relative;
+  overflow: hidden;
+}
+
+.shimmer-effect::after {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: linear-gradient(
+    60deg,
+    transparent 40%,
+    rgba(255, 255, 255, 0.12) 45%,
+    rgba(212, 175, 55, 0.18) 50%,
+    transparent 55%
+  );
+  transform: rotate(35deg);
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.5s ease;
+}
+
+.shimmer-effect:hover::after {
+  opacity: 1;
+  animation: shimmerSweep 1.8s infinite;
+}
+
+@keyframes shimmerSweep {
+  0% {
+    transform: translateX(-100%) rotate(35deg);
+  }
+  100% {
+    transform: translateX(100%) rotate(35deg);
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #050814;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1C2B54;
+  border-radius: 4px;
+  border: 1px solid rgba(197, 160, 89, 0.3);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #C5A059;
+}

@@ -23,19 +23,34 @@ export default function App() {
   const filterNodeRef = useRef(null);
   const gainNodeRef = useRef(null);
 
-  // Refresh live club stats from /data/club-stats.json if a newer snapshot was deployed
+  // Live stats sync directly from GitHub Raw CDN (0 Netlify build credits used!) with local fallback
   useEffect(() => {
     let cancelled = false;
-    fetch('/data/club-stats.json')
-      .then((res) => (res.ok ? res.json() : null))
-      .then((fresh) => {
-        if (!cancelled && fresh && fresh.updatedAt && fresh.roster?.length) {
-          setClubStats(fresh);
+    const LIVE_STATS_URLS = [
+      'https://raw.githubusercontent.com/Lexor-UA/brothers-website/main/public/data/club-stats.json',
+      '/data/club-stats.json',
+    ];
+
+    (async () => {
+      for (const url of LIVE_STATS_URLS) {
+        try {
+          const res = await fetch(url);
+          if (!res.ok) continue;
+          const fresh = await res.json();
+          if (!cancelled && fresh?.updatedAt && fresh?.roster?.length) {
+            setClubStats((prev) =>
+              !prev?.updatedAt || new Date(fresh.updatedAt) >= new Date(prev.updatedAt)
+                ? fresh
+                : prev
+            );
+            break;
+          }
+        } catch {
+          // try fallback source
         }
-      })
-      .catch(() => {
-        // Keep bundled initialClubStats fallback
-      });
+      }
+    })();
+
     return () => {
       cancelled = true;
     };

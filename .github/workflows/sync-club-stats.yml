@@ -2,7 +2,7 @@ name: Sync Brothers Club Stats (UCFL + VPG)
 
 on:
   schedule:
-    # Runs daily after evening matchdays (23:45 & 01:15 Kyiv time) and midday
+    # Runs automatically after evening matches (23:45 & 01:15 Kyiv time) and midday
     - cron: '45 21 * * *'
     - cron: '15 23 * * *'
     - cron: '0 10 * * *'
@@ -14,7 +14,7 @@ permissions:
 jobs:
   sync-stats:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 8
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -28,8 +28,11 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
-      - name: Install Chromium for Playwright-core
-        run: npx playwright-core install --with-deps chromium
+      - name: Ensure Chrome / Chromium is available
+        run: |
+          if ! command -v google-chrome >/dev/null 2>&1 && ! command -v chromium-browser >/dev/null 2>&1; then
+            npx playwright-core install --with-deps chromium
+          fi
 
       - name: Scan ucfl.pro & virtualprogaming.com
         run: npm run sync
@@ -37,7 +40,7 @@ jobs:
       - name: Verify production build
         run: npm run build
 
-      - name: Commit and push updated statistics
+      - name: Commit and push updated statistics (zero Netlify build credits)
         run: |
           git config user.name "Brothers Stats Bot"
           git config user.email "bot@brothers.co.ua"
@@ -45,6 +48,6 @@ jobs:
           if git diff --staged --quiet; then
             echo "No changes in club stats."
           else
-            git commit -m "chore(stats): auto-sync Brothers stats from ucfl.pro & VPG"
+            git commit -m "chore(stats): auto-sync Brothers stats from ucfl.pro & VPG [skip netlify]"
             git push
           fi

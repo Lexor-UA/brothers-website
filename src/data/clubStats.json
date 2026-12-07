@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T18:37:28.779Z",
+  "updatedAt": "2026-12-07T02:54:46.403Z",
   "club": {
     "name": "Brothers",
     "abbr": "BRS",
@@ -1564,7 +1564,7 @@
       "record": {
         "wins": 149,
         "draws": 30,
-        "losses": 95,
+        "losses": 96,
         "trophies": 6
       }
     },
@@ -1876,7 +1876,7 @@
         ],
         "currentStage": "1/16 Фіналу (R032)",
         "guaranteedCupPoints": 40,
-        "eliminated": false,
+        "eliminated": true,
         "knockoutMatches": [
           {
             "id": 1693162,
@@ -1885,14 +1885,14 @@
             "stageLabel": "1/16 Фіналу (R032)",
             "guaranteedPointsLT": 40,
             "datetime": "2026-12-06T20:15:00+00:00",
-            "status": "scheduled",
+            "status": "complete",
             "isHome": true,
             "opponent": "Mesmerize",
             "opponentLogo": "https://virtualprogaming.com/cdn-cgi/imagedelivery/cl8ocWLdmZDs72LEaQYaYw/admin_4922a620-59ff-4003-a978-6a1cc35f8e72/public",
-            "score": "VS",
+            "score": "1:3",
             "homeName": "Brothers",
             "awayName": "Mesmerize",
-            "outcome": "SCHEDULED"
+            "outcome": "L"
           }
         ]
       }
@@ -1978,6 +1978,15 @@
       }
     ],
     "recentMatches": [
+      {
+        "id": 1693162,
+        "datetime": "2026-12-06T20:15:00+00:00",
+        "competition": "SuperLeague Series",
+        "opponent": "Mesmerize",
+        "opponentLogo": "https://virtualprogaming.com/cdn-cgi/imagedelivery/cl8ocWLdmZDs72LEaQYaYw/admin_4922a620-59ff-4003-a978-6a1cc35f8e72/public",
+        "score": "1:3",
+        "outcome": "L"
+      },
       {
         "id": 1660246,
         "datetime": "2026-12-03T21:15:00+00:00",
@@ -2075,15 +2084,6 @@
         "opponent": "IMPERIALS",
         "opponentLogo": "https://virtualprogaming.com/cdn-cgi/imagedelivery/cl8ocWLdmZDs72LEaQYaYw/admin_72286069-0d08-4459-b851-5f6d30fbd46d/public",
         "score": "7:1",
-        "outcome": "W"
-      },
-      {
-        "id": 1660160,
-        "datetime": "2026-11-26T20:45:00+00:00",
-        "competition": "League Four",
-        "opponent": "KFK Esports",
-        "opponentLogo": "https://virtualprogaming.com/cdn-cgi/imagedelivery/cl8ocWLdmZDs72LEaQYaYw/admin_87fb8c53-cbe2-4728-9291-8e18d387782b/public",
-        "score": "2:1",
         "outcome": "W"
       }
     ]
@@ -2229,15 +2229,15 @@
           "nationality": "UA",
           "isAssistant": true,
           "season": 20,
-          "matches": 12,
+          "matches": 13,
           "goals": 0,
           "assists": 0,
           "cleanSheets": 3,
           "saves": 0,
           "tackles": 8,
-          "passes": 109,
-          "avgRating": 7.51,
-          "cupMatches": 4,
+          "passes": 118,
+          "avgRating": 7.44,
+          "cupMatches": 5,
           "cupGoals": 0,
           "cupAssists": 0
         }
@@ -2308,15 +2308,15 @@
           "nationality": "UA",
           "isAssistant": false,
           "season": 20,
-          "matches": 37,
+          "matches": 38,
           "goals": 0,
           "assists": 0,
           "cleanSheets": 14,
           "saves": 0,
           "tackles": 41,
-          "passes": 422,
-          "avgRating": 7.7,
-          "cupMatches": 13,
+          "passes": 432,
+          "avgRating": 7.67,
+          "cupMatches": 14,
           "cupGoals": 0,
           "cupAssists": 0
         }
@@ -2466,15 +2466,15 @@
           "nationality": "UA",
           "isAssistant": false,
           "season": 20,
-          "matches": 25,
+          "matches": 26,
           "goals": 0,
           "assists": 0,
           "cleanSheets": 9,
-          "saves": 57,
+          "saves": 66,
           "tackles": 0,
-          "passes": 63,
-          "avgRating": 5.82,
-          "cupMatches": 11,
+          "passes": 66,
+          "avgRating": 5.8,
+          "cupMatches": 12,
           "cupGoals": 0,
           "cupAssists": 0
         }
@@ -2618,15 +2618,15 @@
           "nationality": "UA",
           "isAssistant": false,
           "season": 20,
-          "matches": 56,
+          "matches": 57,
           "goals": 7,
           "assists": 0,
           "cleanSheets": 22,
           "saves": 0,
-          "tackles": 55,
-          "passes": 583,
-          "avgRating": 7.62,
-          "cupMatches": 21,
+          "tackles": 56,
+          "passes": 596,
+          "avgRating": 7.61,
+          "cupMatches": 22,
           "cupGoals": 3,
           "cupAssists": 0
         }
@@ -2697,16 +2697,16 @@
           "nationality": "UA",
           "isAssistant": false,
           "season": 20,
-          "matches": 48,
-          "goals": 38,
+          "matches": 49,
+          "goals": 39,
           "assists": 10,
           "cleanSheets": 0,
           "saves": 0,
           "tackles": 38,
-          "passes": 596,
+          "passes": 613,
           "avgRating": 7.51,
-          "cupMatches": 15,
-          "cupGoals": 14,
+          "cupMatches": 16,
+          "cupGoals": 15,
           "cupAssists": 5
         }
       }
@@ -2776,17 +2776,17 @@
           "nationality": "UA",
           "isAssistant": true,
           "season": 20,
-          "matches": 54,
+          "matches": 55,
           "goals": 32,
-          "assists": 17,
+          "assists": 18,
           "cleanSheets": 0,
           "saves": 0,
-          "tackles": 30,
-          "passes": 552,
-          "avgRating": 7.2,
-          "cupMatches": 21,
+          "tackles": 31,
+          "passes": 570,
+          "avgRating": 7.19,
+          "cupMatches": 22,
           "cupGoals": 16,
-          "cupAssists": 11
+          "cupAssists": 12
         }
       }
     },
@@ -2855,15 +2855,15 @@
           "nationality": "PL",
           "isAssistant": false,
           "season": 20,
-          "matches": 56,
+          "matches": 57,
           "goals": 6,
           "assists": 20,
           "cleanSheets": 0,
           "saves": 0,
-          "tackles": 57,
-          "passes": 719,
-          "avgRating": 7.49,
-          "cupMatches": 21,
+          "tackles": 59,
+          "passes": 731,
+          "avgRating": 7.48,
+          "cupMatches": 22,
           "cupGoals": 4,
           "cupAssists": 9
         }
@@ -3243,15 +3243,15 @@
           "nationality": "UA",
           "isAssistant": true,
           "season": 20,
-          "matches": 54,
+          "matches": 55,
           "goals": 2,
           "assists": 8,
           "cleanSheets": 21,
           "saves": 0,
-          "tackles": 53,
-          "passes": 797,
-          "avgRating": 7.33,
-          "cupMatches": 21,
+          "tackles": 54,
+          "passes": 811,
+          "avgRating": 7.32,
+          "cupMatches": 22,
           "cupGoals": 1,
           "cupAssists": 4
         }
@@ -3470,15 +3470,15 @@
           "nationality": "UA",
           "isAssistant": false,
           "season": 20,
-          "matches": 3,
+          "matches": 4,
           "goals": 0,
           "assists": 0,
           "cleanSheets": 1,
           "saves": 0,
-          "tackles": 1,
-          "passes": 6,
+          "tackles": 3,
+          "passes": 28,
           "avgRating": 7.1,
-          "cupMatches": 3,
+          "cupMatches": 4,
           "cupGoals": 0,
           "cupAssists": 0
         }
@@ -3691,15 +3691,15 @@
           "nationality": "UA",
           "isAssistant": false,
           "season": 20,
-          "matches": 56,
+          "matches": 57,
           "goals": 13,
           "assists": 4,
           "cleanSheets": 22,
           "saves": 0,
-          "tackles": 98,
-          "passes": 684,
-          "avgRating": 8.52,
-          "cupMatches": 21,
+          "tackles": 101,
+          "passes": 706,
+          "avgRating": 8.49,
+          "cupMatches": 22,
           "cupGoals": 6,
           "cupAssists": 0
         }

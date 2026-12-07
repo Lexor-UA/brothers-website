@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T04:18:16.972Z",
+  "updatedAt": "2026-12-07T23:41:50.002Z",
   "club": {
     "name": "Brothers",
     "abbr": "BRS",
@@ -15,35 +15,35 @@
   "ucfl": {
     "season": 11,
     "clubOverview": {
-      "matches": 78,
-      "winRate": 51.3,
-      "elo": 1179,
-      "wins": 40,
+      "matches": 80,
+      "winRate": 52.5,
+      "elo": 1193,
+      "wins": 42,
       "draws": 9,
       "losses": 29,
-      "cleanSheets": 22,
-      "goalsScored": 165,
+      "cleanSheets": 24,
+      "goalsScored": 176,
       "goalsConceded": 116,
-      "avgPossession": "51.2%",
-      "passSuccess": "80.4%",
-      "avgXg": 2.84
+      "avgPossession": "51.3%",
+      "passSuccess": "80.5%",
+      "avgXg": 2.81
     },
     "standing": {
       "rank": 2,
       "team": "Brothers",
       "logo": "https://esports-teams.t3.storage.dev/teams/022c8f14-1a20-4bbb-96c1-20f459d6e378.png",
-      "played": 15,
-      "wins": 12,
+      "played": 16,
+      "wins": 13,
       "draws": 2,
       "losses": 1,
-      "gf": 47,
+      "gf": 49,
       "ga": 8,
-      "gd": 39,
-      "points": 38,
+      "gd": 41,
+      "points": 41,
       "form": [
         "W",
-        "W",
         "L",
+        "W",
         "W",
         "W"
       ]
@@ -73,24 +73,64 @@
         "rank": 2,
         "team": "Brothers",
         "logo": "https://esports-teams.t3.storage.dev/teams/022c8f14-1a20-4bbb-96c1-20f459d6e378.png",
-        "played": 15,
-        "wins": 12,
+        "played": 16,
+        "wins": 13,
         "draws": 2,
         "losses": 1,
-        "gf": 47,
+        "gf": 49,
         "ga": 8,
-        "gd": 39,
-        "points": 38,
+        "gd": 41,
+        "points": 41,
         "form": [
           "W",
-          "W",
           "L",
+          "W",
           "W",
           "W"
         ]
       },
       {
         "rank": 3,
+        "team": "Illusion",
+        "logo": "https://esports-teams.t3.storage.dev/teams/71dc4f1e-ab89-4364-aa4e-f5113d698c3d.png",
+        "played": 19,
+        "wins": 11,
+        "draws": 5,
+        "losses": 3,
+        "gf": 35,
+        "ga": 15,
+        "gd": 20,
+        "points": 38,
+        "form": [
+          "W",
+          "D",
+          "D",
+          "W",
+          "W"
+        ]
+      },
+      {
+        "rank": 4,
+        "team": "Red Ruta",
+        "logo": "https://esports-teams.t3.storage.dev/teams/e7bd2ade-9288-4ff5-849e-ce05e2d4efd5.png",
+        "played": 19,
+        "wins": 11,
+        "draws": 4,
+        "losses": 4,
+        "gf": 25,
+        "ga": 16,
+        "gd": 9,
+        "points": 37,
+        "form": [
+          "D",
+          "D",
+          "L",
+          "W",
+          "W"
+        ]
+      },
+      {
+        "rank": 5,
         "team": "CFC Dirty",
         "logo": "https://esports-teams.t3.storage.dev/teams/704336c3-046a-453d-8c46-ad0aac45a3d5.png",
         "played": 16,
@@ -110,67 +150,43 @@
         ]
       },
       {
-        "rank": 4,
-        "team": "Illusion",
-        "logo": "https://esports-teams.t3.storage.dev/teams/71dc4f1e-ab89-4364-aa4e-f5113d698c3d.png",
-        "played": 18,
-        "wins": 10,
-        "draws": 5,
-        "losses": 3,
-        "gf": 29,
-        "ga": 13,
-        "gd": 16,
-        "points": 35,
-        "form": [
-          "W",
-          "W",
-          "D",
-          "D",
-          "W"
-        ]
-      },
-      {
-        "rank": 5,
-        "team": "Red Ruta",
-        "logo": "https://esports-teams.t3.storage.dev/teams/e7bd2ade-9288-4ff5-849e-ce05e2d4efd5.png",
-        "played": 18,
-        "wins": 10,
-        "draws": 4,
-        "losses": 4,
-        "gf": 22,
-        "ga": 16,
-        "gd": 6,
-        "points": 34,
-        "form": [
-          "D",
-          "D",
-          "D",
-          "L",
-          "W"
-        ]
-      },
-      {
         "rank": 6,
         "team": "Arsenal Kyiv",
         "logo": "https://esports-teams.t3.storage.dev/teams/7dd1c723-a93f-4015-8a75-a36fdd1b7b89.png",
-        "played": 16,
+        "played": 17,
         "wins": 9,
         "draws": 2,
-        "losses": 5,
-        "gf": 20,
-        "ga": 14,
-        "gd": 6,
+        "losses": 6,
+        "gf": 22,
+        "ga": 20,
+        "gd": 2,
         "points": 29,
         "form": [
           "W",
           "W",
           "W",
           "W",
-          "W"
+          "L"
         ]
       }
     ],
     "recentMatches": [
+      {
+        "opponent": "VFC Ukraine",
+        "opponentLogo": "https://esports-teams.t3.storage.dev/teams/5453270a-bbb6-478e-a759-b00689defe56.png",
+        "competition": "UCFL Cup season 11 · Final",
+        "score": "9:0",
+        "outcome": "W",
+        "date": "2026-12-07 22:30"
+      },
+      {
+        "opponent": "Fallen Angels",
+        "opponentLogo": "https://esports-teams.t3.storage.dev/teams/1cad0f7f-9852-46db-aad2-1091bbfa2255.png",
+        "competition": "UCFL season 11 · Round 20",
+        "score": "2:0",
+        "outcome": "W",
+        "date": "2026-12-07 22:00"
+      },
       {
         "opponent": "VFC KRYVBASS",
         "opponentLogo": "https://esports-teams.t3.storage.dev/teams/92131ffe-a05e-4734-ad09-85f85e3b36ee.png",
@@ -234,47 +250,25 @@
         "score": "4:0",
         "outcome": "W",
         "date": "2026-11-09 22:00"
-      },
-      {
-        "opponent": "Scythe eSports",
-        "opponentLogo": "https://esports-teams.t3.storage.dev/teams/fd0cbfdd-a42f-4e8a-b697-2e84049c45e2.png",
-        "competition": "UCFL season 11 · Round 7",
-        "score": "4:2",
-        "outcome": "W",
-        "date": "2026-11-05 21:45"
-      },
-      {
-        "opponent": "Illusion",
-        "opponentLogo": "https://esports-teams.t3.storage.dev/teams/71dc4f1e-ab89-4364-aa4e-f5113d698c3d.png",
-        "competition": "UCFL season 11 · Round 8",
-        "score": "2:2",
-        "outcome": "D",
-        "date": "2026-11-03 22:15"
       }
     ],
     "upcomingMatches": [
       {
-        "opponent": "Fallen Angels",
-        "opponentLogo": "https://esports-teams.t3.storage.dev/teams/1cad0f7f-9852-46db-aad2-1091bbfa2255.png",
-        "competition": "UCFL season 11 · Round 20",
-        "date": "2026-12-07 22:00"
+        "opponent": "CFC Dirty",
+        "opponentLogo": "https://esports-teams.t3.storage.dev/teams/704336c3-046a-453d-8c46-ad0aac45a3d5.png",
+        "competition": "UCFL season 11 · Round 17",
+        "date": "2026-12-08 21:45"
       },
       {
-        "opponent": "VFC Ukraine",
-        "opponentLogo": "https://esports-teams.t3.storage.dev/teams/5453270a-bbb6-478e-a759-b00689defe56.png",
-        "competition": "UCFL Cup season 11 · Final",
-        "date": "2026-12-07 22:30"
+        "opponent": "Horse Strife",
+        "opponentLogo": "https://esports-teams.t3.storage.dev/teams/1720c617-b69b-4d0e-993f-e6abb73a56c0.png",
+        "competition": "UCFL season 11 · Round 18",
+        "date": "2026-12-08 22:30"
       },
       {
         "opponent": "Arsenal Kyiv",
         "opponentLogo": "https://esports-teams.t3.storage.dev/teams/7dd1c723-a93f-4015-8a75-a36fdd1b7b89.png",
         "competition": "UCFL season 11 · Round 16",
-        "date": "2026-12-09 22:00"
-      },
-      {
-        "opponent": "CFC Dirty",
-        "opponentLogo": "https://esports-teams.t3.storage.dev/teams/704336c3-046a-453d-8c46-ad0aac45a3d5.png",
-        "competition": "UCFL season 11 · Round 17",
         "date": "2026-12-09 22:00"
       },
       {
@@ -288,6 +282,12 @@
         "opponentLogo": "https://esports-teams.t3.storage.dev/teams/e6c5ced8-9f84-4478-81cf-793bcbfb3ad8.PNG",
         "competition": "UCFL season 11 · Round 23",
         "date": "2026-12-10 22:15"
+      },
+      {
+        "opponent": "Illusion",
+        "opponentLogo": "https://esports-teams.t3.storage.dev/teams/71dc4f1e-ab89-4364-aa4e-f5113d698c3d.png",
+        "competition": "UCFL season 11 · Round 24",
+        "date": "2026-12-14 22:00"
       }
     ],
     "roster": [
@@ -487,14 +487,14 @@
         "goalsConceded": 0
       },
       "elaizer7": {
-        "matches": 15,
+        "matches": 16,
         "goals": 3,
         "assists": 7,
-        "rating": 8.25,
-        "posWon": 69,
-        "passPct": 81.96,
-        "tackles": 27,
-        "interceptions": 41,
+        "rating": 8.19,
+        "posWon": 74,
+        "passPct": 81.82,
+        "tackles": 29,
+        "interceptions": 44,
         "blocks": 0,
         "clearances": 4,
         "saves": 0,
@@ -502,14 +502,14 @@
         "goalsConceded": 0
       },
       "BRS_ETHE": {
-        "matches": 8,
+        "matches": 9,
         "goals": 2,
-        "assists": 3,
-        "rating": 8.1,
-        "posWon": 31,
-        "passPct": 77.78,
+        "assists": 4,
+        "rating": 8.01,
+        "posWon": 33,
+        "passPct": 77.94,
         "tackles": 13,
-        "interceptions": 17,
+        "interceptions": 18,
         "blocks": 0,
         "clearances": 0,
         "saves": 0,
@@ -517,14 +517,14 @@
         "goalsConceded": 0
       },
       "BRS_luneek1": {
-        "matches": 15,
+        "matches": 16,
         "goals": 4,
         "assists": 10,
-        "rating": 7.98,
-        "posWon": 46,
-        "passPct": 78.65,
+        "rating": 7.94,
+        "posWon": 50,
+        "passPct": 79.18,
         "tackles": 13,
-        "interceptions": 37,
+        "interceptions": 40,
         "blocks": 0,
         "clearances": 4,
         "saves": 0,
@@ -562,14 +562,14 @@
         "goalsConceded": 0
       },
       "bogdanych10": {
-        "matches": 13,
-        "goals": 15,
-        "assists": 4,
-        "rating": 7.58,
-        "posWon": 24,
-        "passPct": 84.92,
-        "tackles": 8,
-        "interceptions": 14,
+        "matches": 14,
+        "goals": 16,
+        "assists": 5,
+        "rating": 7.62,
+        "posWon": 25,
+        "passPct": 84.62,
+        "tackles": 10,
+        "interceptions": 15,
         "blocks": 0,
         "clearances": 0,
         "saves": 0,
@@ -652,12 +652,12 @@
         "goalsConceded": 0
       },
       "BRS_Nederfox": {
-        "matches": 14,
-        "goals": 12,
+        "matches": 15,
+        "goals": 13,
         "assists": 3,
         "rating": 7.18,
         "posWon": 22,
-        "passPct": 82.27,
+        "passPct": 82.89,
         "tackles": 11,
         "interceptions": 15,
         "blocks": 0,
@@ -744,14 +744,14 @@
         "goalsConceded": 0
       },
       "elaizer7": {
-        "matches": 15,
+        "matches": 16,
         "goals": 3,
         "assists": 7,
-        "rating": 8.25,
-        "posWon": 69,
-        "passPct": 81.96,
-        "tackles": 27,
-        "interceptions": 41,
+        "rating": 8.19,
+        "posWon": 74,
+        "passPct": 81.82,
+        "tackles": 29,
+        "interceptions": 44,
         "blocks": 0,
         "clearances": 4,
         "saves": 0,
@@ -759,14 +759,14 @@
         "goalsConceded": 0
       },
       "BRS_ETHE": {
-        "matches": 8,
+        "matches": 9,
         "goals": 2,
-        "assists": 3,
-        "rating": 8.1,
-        "posWon": 31,
-        "passPct": 77.78,
+        "assists": 4,
+        "rating": 8.01,
+        "posWon": 33,
+        "passPct": 77.94,
         "tackles": 13,
-        "interceptions": 17,
+        "interceptions": 18,
         "blocks": 0,
         "clearances": 0,
         "saves": 0,
@@ -819,14 +819,14 @@
         "goalsConceded": 0
       },
       "BRS_luneek1": {
-        "matches": 78,
+        "matches": 79,
         "goals": 18,
         "assists": 25,
         "rating": 7.49,
-        "posWon": 222,
-        "passPct": 80.15,
+        "posWon": 226,
+        "passPct": 80.26,
         "tackles": 51,
-        "interceptions": 181,
+        "interceptions": 184,
         "blocks": 5,
         "clearances": 47,
         "saves": 0,
@@ -834,14 +834,14 @@
         "goalsConceded": 0
       },
       "bogdanych10": {
-        "matches": 34,
-        "goals": 26,
-        "assists": 11,
-        "rating": 7.34,
-        "posWon": 51,
-        "passPct": 88.78,
-        "tackles": 16,
-        "interceptions": 27,
+        "matches": 35,
+        "goals": 27,
+        "assists": 12,
+        "rating": 7.36,
+        "posWon": 52,
+        "passPct": 88.5,
+        "tackles": 18,
+        "interceptions": 28,
         "blocks": 0,
         "clearances": 0,
         "saves": 0,
@@ -969,12 +969,12 @@
         "goalsConceded": 0
       },
       "BRS_Nederfox": {
-        "matches": 34,
-        "goals": 24,
+        "matches": 35,
+        "goals": 25,
         "assists": 6,
-        "rating": 7.02,
+        "rating": 7.03,
         "posWon": 63,
-        "passPct": 79.2,
+        "passPct": 79.55,
         "tackles": 24,
         "interceptions": 42,
         "blocks": 0,
@@ -1382,21 +1382,21 @@
                 {
                   "name": "PaV Esports",
                   "logo": "https://esports-teams.t3.storage.dev/teams/3a8d1e90-fd55-426e-a38a-d237950a075a.png",
-                  "score": null,
+                  "score": 7,
                   "penalties": null,
-                  "winner": false
+                  "winner": true
                 },
                 {
                   "name": "Horse Strife",
                   "logo": "https://esports-teams.t3.storage.dev/teams/1720c617-b69b-4d0e-993f-e6abb73a56c0.png",
-                  "score": null,
+                  "score": 0,
                   "penalties": null,
                   "winner": false
                 }
               ]
             },
             {
-              "date": "07.12.26 22:30",
+              "date": "08.12.26 22:30",
               "teams": [
                 {
                   "name": "Red Ruta",
@@ -1420,16 +1420,16 @@
                 {
                   "name": "VFC Crystall",
                   "logo": "https://esports-teams.t3.storage.dev/teams/082cb5e3-8b5b-430a-a558-1af5d3e5cdca.png",
-                  "score": null,
+                  "score": 1,
                   "penalties": null,
                   "winner": false
                 },
                 {
                   "name": "Illusion",
                   "logo": "https://esports-teams.t3.storage.dev/teams/71dc4f1e-ab89-4364-aa4e-f5113d698c3d.png",
-                  "score": null,
+                  "score": 3,
                   "penalties": null,
-                  "winner": false
+                  "winner": true
                 }
               ]
             },
@@ -1439,16 +1439,16 @@
                 {
                   "name": "VFC Ukraine",
                   "logo": "https://esports-teams.t3.storage.dev/teams/5453270a-bbb6-478e-a759-b00689defe56.png",
-                  "score": null,
+                  "score": 0,
                   "penalties": null,
                   "winner": false
                 },
                 {
                   "name": "Brothers",
                   "logo": "https://esports-teams.t3.storage.dev/teams/022c8f14-1a20-4bbb-96c1-20f459d6e378.png",
-                  "score": null,
+                  "score": 9,
                   "penalties": null,
-                  "winner": false
+                  "winner": true
                 }
               ]
             }
@@ -1542,15 +1542,19 @@
           "matchIndex": 3,
           "opponent": "VFC Ukraine",
           "opponentLogo": "https://esports-teams.t3.storage.dev/teams/5453270a-bbb6-478e-a759-b00689defe56.png",
-          "score": null,
+          "score": "9:0",
           "penalties": null,
           "date": "07.12.26 22:30",
-          "outcome": "SCHEDULED"
+          "outcome": "W"
         }
       ],
-      "currentStage": "Чвертьфінал",
-      "currentStageCode": "QF",
-      "projectedOpponent": null,
+      "currentStage": "Півфінал",
+      "currentStageCode": "SF",
+      "projectedOpponent": {
+        "name": "Illusion",
+        "logo": "https://esports-teams.t3.storage.dev/teams/71dc4f1e-ab89-4364-aa4e-f5113d698c3d.png",
+        "via": "Illusion 3:1 VFC Crystall"
+      },
       "eliminated": false
     }
   },
@@ -1564,7 +1568,7 @@
       "record": {
         "wins": 149,
         "draws": 30,
-        "losses": 96,
+        "losses": 98,
         "trophies": 6
       }
     },
@@ -1574,17 +1578,17 @@
         "slug": "League-4-PS5",
         "season": 20,
         "standing": {
-          "rank": 2,
+          "rank": 8,
           "team": "Brothers",
           "slug": "BrothersUA",
           "logo": "https://virtualprogaming.com/cdn-cgi/imagedelivery/cl8ocWLdmZDs72LEaQYaYw/admin_72d8808d-aaca-4e8f-aee0-f9a8b5e629b7/public",
-          "played": 36,
+          "played": 38,
           "wins": 24,
           "draws": 3,
-          "losses": 9,
-          "gf": 80,
-          "ga": 46,
-          "gd": 34,
+          "losses": 11,
+          "gf": 82,
+          "ga": 53,
+          "gd": 29,
           "points": 75
         },
         "tableTop": [
@@ -1593,89 +1597,89 @@
             "team": "ACG PCS AC",
             "slug": "PCSACADEMY",
             "logo": "https://virtualprogaming.com/cdn-cgi/imagedelivery/cl8ocWLdmZDs72LEaQYaYw/admin_6fd4197f-0983-4dcd-a8b8-329f13e909ec/public",
-            "played": 36,
-            "wins": 23,
+            "played": 38,
+            "wins": 24,
             "draws": 7,
-            "losses": 6,
-            "gf": 80,
-            "ga": 31,
-            "gd": 49,
-            "points": 76
+            "losses": 7,
+            "gf": 84,
+            "ga": 33,
+            "gd": 51,
+            "points": 79
           },
           {
             "rank": 2,
-            "team": "Brothers",
-            "slug": "BrothersUA",
-            "logo": "https://virtualprogaming.com/cdn-cgi/imagedelivery/cl8ocWLdmZDs72LEaQYaYw/admin_72d8808d-aaca-4e8f-aee0-f9a8b5e629b7/public",
-            "played": 36,
-            "wins": 24,
-            "draws": 3,
-            "losses": 9,
-            "gf": 80,
-            "ga": 46,
-            "gd": 34,
-            "points": 75
-          },
-          {
-            "rank": 3,
             "team": "UNICOS GAMING",
             "slug": "unicos-gaming",
             "logo": "https://virtualprogaming.com/cdn-cgi/imagedelivery/cl8ocWLdmZDs72LEaQYaYw/admin_642683dc-157a-4c30-bb0c-b6fc6739bb75/public",
-            "played": 36,
-            "wins": 21,
-            "draws": 10,
-            "losses": 5,
-            "gf": 66,
-            "ga": 30,
-            "gd": 36,
-            "points": 73
-          },
-          {
-            "rank": 4,
-            "team": "Zceosh Army",
-            "slug": "Zceosh-Army",
-            "logo": "https://virtualprogaming.com/cdn-cgi/imagedelivery/cl8ocWLdmZDs72LEaQYaYw/admin_2bc485c0-9dcb-4223-b83c-db31db904c80/public",
-            "played": 36,
+            "played": 38,
             "wins": 22,
-            "draws": 6,
-            "losses": 8,
-            "gf": 56,
-            "ga": 33,
-            "gd": 23,
-            "points": 72
+            "draws": 11,
+            "losses": 5,
+            "gf": 68,
+            "ga": 31,
+            "gd": 37,
+            "points": 77
           },
           {
-            "rank": 5,
-            "team": "ACG Citadel",
-            "slug": "Citadel",
-            "logo": "https://virtualprogaming.com/cdn-cgi/imagedelivery/cl8ocWLdmZDs72LEaQYaYw/admin_c224b96c-275c-489d-a7e6-f878b2d8ca78/public",
-            "played": 35,
-            "wins": 23,
-            "draws": 2,
-            "losses": 10,
-            "gf": 77,
-            "ga": 43,
-            "gd": 34,
-            "points": 71
-          },
-          {
-            "rank": 6,
+            "rank": 3,
             "team": "Wangchester United",
             "slug": "wangchester-united",
             "logo": "https://virtualprogaming.com/cdn-cgi/imagedelivery/cl8ocWLdmZDs72LEaQYaYw/admin_bc7b220f-e2d7-4f84-ae35-78eff89dcdab/public",
-            "played": 37,
-            "wins": 21,
+            "played": 39,
+            "wins": 23,
             "draws": 7,
             "losses": 9,
-            "gf": 75,
-            "ga": 41,
-            "gd": 34,
-            "points": 70
+            "gf": 80,
+            "ga": 43,
+            "gd": 37,
+            "points": 76
+          },
+          {
+            "rank": 4,
+            "team": "WARRIORS ESPORTS",
+            "slug": "Warriors-Esports",
+            "logo": "https://virtualprogaming.com/cdn-cgi/imagedelivery/cl8ocWLdmZDs72LEaQYaYw/admin_1587103c-cea0-4f07-bddb-76d8bc407273/public",
+            "played": 39,
+            "wins": 23,
+            "draws": 7,
+            "losses": 9,
+            "gf": 78,
+            "ga": 49,
+            "gd": 29,
+            "points": 76
+          },
+          {
+            "rank": 5,
+            "team": "Zceosh Army",
+            "slug": "Zceosh-Army",
+            "logo": "https://virtualprogaming.com/cdn-cgi/imagedelivery/cl8ocWLdmZDs72LEaQYaYw/admin_2bc485c0-9dcb-4223-b83c-db31db904c80/public",
+            "played": 38,
+            "wins": 23,
+            "draws": 7,
+            "losses": 8,
+            "gf": 62,
+            "ga": 35,
+            "gd": 27,
+            "points": 76
+          },
+          {
+            "rank": 6,
+            "team": "Aurelius",
+            "slug": "Aurelius",
+            "logo": "https://virtualprogaming.com/cdn-cgi/imagedelivery/cl8ocWLdmZDs72LEaQYaYw/admin_0efa21ba-3a80-408d-bb90-b995208ba7fa/public",
+            "played": 39,
+            "wins": 23,
+            "draws": 6,
+            "losses": 10,
+            "gf": 85,
+            "ga": 43,
+            "gd": 42,
+            "points": 75
           }
         ],
         "form": [
-          "W",
-          "W",
+          "L",
+          "L",
           "W",
           "W",
           "W"
@@ -1979,6 +1983,24 @@
     ],
     "recentMatches": [
       {
+        "id": 1660273,
+        "datetime": "2026-12-07T21:15:00+00:00",
+        "competition": "League Four",
+        "opponent": "Wangchester United",
+        "opponentLogo": "https://virtualprogaming.com/cdn-cgi/imagedelivery/cl8ocWLdmZDs72LEaQYaYw/admin_bc7b220f-e2d7-4f84-ae35-78eff89dcdab/public",
+        "score": "2:4",
+        "outcome": "L"
+      },
+      {
+        "id": 1660261,
+        "datetime": "2026-12-07T20:45:00+00:00",
+        "competition": "League Four",
+        "opponent": "Aurelius",
+        "opponentLogo": "https://virtualprogaming.com/cdn-cgi/imagedelivery/cl8ocWLdmZDs72LEaQYaYw/admin_0efa21ba-3a80-408d-bb90-b995208ba7fa/public",
+        "score": "0:3",
+        "outcome": "L"
+      },
+      {
         "id": 1693162,
         "datetime": "2026-12-06T20:15:00+00:00",
         "competition": "SuperLeague Series",
@@ -2066,24 +2088,6 @@
         "opponent": "RSN eSports",
         "opponentLogo": "https://virtualprogaming.com/cdn-cgi/imagedelivery/cl8ocWLdmZDs72LEaQYaYw/2d357ba1-d47a-4339-8534-372493b1cf00/public",
         "score": "3:0",
-        "outcome": "W"
-      },
-      {
-        "id": 1690699,
-        "datetime": "2026-11-29T20:15:00+00:00",
-        "competition": "SuperLeague Series",
-        "opponent": "Viperzz Esports",
-        "opponentLogo": "https://virtualprogaming.com/cdn-cgi/imagedelivery/cl8ocWLdmZDs72LEaQYaYw/admin_b06b9c7f-bb89-43b0-b511-3c4be7cfef40/public",
-        "score": "1:1",
-        "outcome": "D"
-      },
-      {
-        "id": 1660169,
-        "datetime": "2026-11-26T21:15:00+00:00",
-        "competition": "League Four",
-        "opponent": "IMPERIALS",
-        "opponentLogo": "https://virtualprogaming.com/cdn-cgi/imagedelivery/cl8ocWLdmZDs72LEaQYaYw/admin_72286069-0d08-4459-b851-5f6d30fbd46d/public",
-        "score": "7:1",
         "outcome": "W"
       }
     ]
@@ -2308,7 +2312,7 @@
           "nationality": "UA",
           "isAssistant": false,
           "season": 20,
-          "matches": 38,
+          "matches": 40,
           "goals": 0,
           "assists": 0,
           "cleanSheets": 14,
@@ -2466,7 +2470,7 @@
           "nationality": "UA",
           "isAssistant": false,
           "season": 20,
-          "matches": 26,
+          "matches": 28,
           "goals": 0,
           "assists": 0,
           "cleanSheets": 9,
@@ -2618,7 +2622,7 @@
           "nationality": "UA",
           "isAssistant": false,
           "season": 20,
-          "matches": 57,
+          "matches": 59,
           "goals": 7,
           "assists": 0,
           "cleanSheets": 22,
@@ -2662,14 +2666,14 @@
       ],
       "stats": {
         "ucflSeason": {
-          "matches": 13,
-          "goals": 15,
-          "assists": 4,
-          "rating": 7.58,
-          "posWon": 24,
-          "passPct": 84.92,
-          "tackles": 8,
-          "interceptions": 14,
+          "matches": 14,
+          "goals": 16,
+          "assists": 5,
+          "rating": 7.62,
+          "posWon": 25,
+          "passPct": 84.62,
+          "tackles": 10,
+          "interceptions": 15,
           "blocks": 0,
           "clearances": 0,
           "saves": 0,
@@ -2677,14 +2681,14 @@
           "goalsConceded": 0
         },
         "ucflAllTime": {
-          "matches": 34,
-          "goals": 26,
-          "assists": 11,
-          "rating": 7.34,
-          "posWon": 51,
-          "passPct": 88.78,
-          "tackles": 16,
-          "interceptions": 27,
+          "matches": 35,
+          "goals": 27,
+          "assists": 12,
+          "rating": 7.36,
+          "posWon": 52,
+          "passPct": 88.5,
+          "tackles": 18,
+          "interceptions": 28,
           "blocks": 0,
           "clearances": 0,
           "saves": 0,
@@ -2697,7 +2701,7 @@
           "nationality": "UA",
           "isAssistant": false,
           "season": 20,
-          "matches": 49,
+          "matches": 51,
           "goals": 39,
           "assists": 10,
           "cleanSheets": 0,
@@ -2741,12 +2745,12 @@
       ],
       "stats": {
         "ucflSeason": {
-          "matches": 14,
-          "goals": 12,
+          "matches": 15,
+          "goals": 13,
           "assists": 3,
           "rating": 7.18,
           "posWon": 22,
-          "passPct": 82.27,
+          "passPct": 82.89,
           "tackles": 11,
           "interceptions": 15,
           "blocks": 0,
@@ -2756,12 +2760,12 @@
           "goalsConceded": 0
         },
         "ucflAllTime": {
-          "matches": 34,
-          "goals": 24,
+          "matches": 35,
+          "goals": 25,
           "assists": 6,
-          "rating": 7.02,
+          "rating": 7.03,
           "posWon": 63,
-          "passPct": 79.2,
+          "passPct": 79.55,
           "tackles": 24,
           "interceptions": 42,
           "blocks": 0,
@@ -2776,7 +2780,7 @@
           "nationality": "UA",
           "isAssistant": true,
           "season": 20,
-          "matches": 55,
+          "matches": 57,
           "goals": 32,
           "assists": 18,
           "cleanSheets": 0,
@@ -2820,14 +2824,14 @@
       ],
       "stats": {
         "ucflSeason": {
-          "matches": 15,
+          "matches": 16,
           "goals": 4,
           "assists": 10,
-          "rating": 7.98,
-          "posWon": 46,
-          "passPct": 78.65,
+          "rating": 7.94,
+          "posWon": 50,
+          "passPct": 79.18,
           "tackles": 13,
-          "interceptions": 37,
+          "interceptions": 40,
           "blocks": 0,
           "clearances": 4,
           "saves": 0,
@@ -2835,14 +2839,14 @@
           "goalsConceded": 0
         },
         "ucflAllTime": {
-          "matches": 78,
+          "matches": 79,
           "goals": 18,
           "assists": 25,
           "rating": 7.49,
-          "posWon": 222,
-          "passPct": 80.15,
+          "posWon": 226,
+          "passPct": 80.26,
           "tackles": 51,
-          "interceptions": 181,
+          "interceptions": 184,
           "blocks": 5,
           "clearances": 47,
           "saves": 0,
@@ -2855,7 +2859,7 @@
           "nationality": "PL",
           "isAssistant": false,
           "season": 20,
-          "matches": 57,
+          "matches": 59,
           "goals": 6,
           "assists": 20,
           "cleanSheets": 0,
@@ -2972,14 +2976,14 @@
       ],
       "stats": {
         "ucflSeason": {
-          "matches": 15,
+          "matches": 16,
           "goals": 3,
           "assists": 7,
-          "rating": 8.25,
-          "posWon": 69,
-          "passPct": 81.96,
-          "tackles": 27,
-          "interceptions": 41,
+          "rating": 8.19,
+          "posWon": 74,
+          "passPct": 81.82,
+          "tackles": 29,
+          "interceptions": 44,
           "blocks": 0,
           "clearances": 4,
           "saves": 0,
@@ -2987,14 +2991,14 @@
           "goalsConceded": 0
         },
         "ucflAllTime": {
-          "matches": 15,
+          "matches": 16,
           "goals": 3,
           "assists": 7,
-          "rating": 8.25,
-          "posWon": 69,
-          "passPct": 81.96,
-          "tackles": 27,
-          "interceptions": 41,
+          "rating": 8.19,
+          "posWon": 74,
+          "passPct": 81.82,
+          "tackles": 29,
+          "interceptions": 44,
           "blocks": 0,
           "clearances": 4,
           "saves": 0,
@@ -3007,7 +3011,7 @@
           "nationality": "UA",
           "isAssistant": false,
           "season": 20,
-          "matches": 54,
+          "matches": 56,
           "goals": 2,
           "assists": 6,
           "cleanSheets": 22,
@@ -3129,14 +3133,14 @@
       ],
       "stats": {
         "ucflSeason": {
-          "matches": 8,
+          "matches": 9,
           "goals": 2,
-          "assists": 3,
-          "rating": 8.1,
-          "posWon": 31,
-          "passPct": 77.78,
+          "assists": 4,
+          "rating": 8.01,
+          "posWon": 33,
+          "passPct": 77.94,
           "tackles": 13,
-          "interceptions": 17,
+          "interceptions": 18,
           "blocks": 0,
           "clearances": 0,
           "saves": 0,
@@ -3144,14 +3148,14 @@
           "goalsConceded": 0
         },
         "ucflAllTime": {
-          "matches": 8,
+          "matches": 9,
           "goals": 2,
-          "assists": 3,
-          "rating": 8.1,
-          "posWon": 31,
-          "passPct": 77.78,
+          "assists": 4,
+          "rating": 8.01,
+          "posWon": 33,
+          "passPct": 77.94,
           "tackles": 13,
-          "interceptions": 17,
+          "interceptions": 18,
           "blocks": 0,
           "clearances": 0,
           "saves": 0,
@@ -3164,7 +3168,7 @@
           "nationality": "UA",
           "isAssistant": false,
           "season": 20,
-          "matches": 26,
+          "matches": 28,
           "goals": 2,
           "assists": 7,
           "cleanSheets": 0,
@@ -3243,7 +3247,7 @@
           "nationality": "UA",
           "isAssistant": true,
           "season": 20,
-          "matches": 55,
+          "matches": 57,
           "goals": 2,
           "assists": 8,
           "cleanSheets": 21,
@@ -3691,7 +3695,7 @@
           "nationality": "UA",
           "isAssistant": false,
           "season": 20,
-          "matches": 57,
+          "matches": 59,
           "goals": 13,
           "assists": 4,
           "cleanSheets": 22,
@@ -3763,7 +3767,7 @@
           "nationality": "UA",
           "isAssistant": false,
           "season": 20,
-          "matches": 15,
+          "matches": 17,
           "goals": 1,
           "assists": 4,
           "cleanSheets": 0,

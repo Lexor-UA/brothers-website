@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T09:59:05.721Z",
+  "updatedAt": "2026-12-10T11:19:13.417Z",
   "club": {
     "name": "Brothers",
     "abbr": "BRS",
@@ -1402,14 +1402,14 @@
                   "name": "Red Ruta",
                   "logo": "https://esports-teams.t3.storage.dev/teams/e7bd2ade-9288-4ff5-849e-ce05e2d4efd5.png",
                   "score": 1,
-                  "penalties": 13,
+                  "penalties": 11,
                   "winner": true
                 },
                 {
                   "name": "Fallen Angels",
                   "logo": "https://esports-teams.t3.storage.dev/teams/1cad0f7f-9852-46db-aad2-1091bbfa2255.png",
                   "score": 1,
-                  "penalties": 12,
+                  "penalties": 10,
                   "winner": false
                 }
               ]

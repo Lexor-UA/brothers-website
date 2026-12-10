@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T00:42:43.510Z",
+  "updatedAt": "2026-12-10T09:59:05.721Z",
   "club": {
     "name": "Brothers",
     "abbr": "BRS",
@@ -1594,6 +1594,20 @@
         "tableTop": [
           {
             "rank": 1,
+            "team": "Zceosh Army",
+            "slug": "Zceosh-Army",
+            "logo": "https://virtualprogaming.com/cdn-cgi/imagedelivery/cl8ocWLdmZDs72LEaQYaYw/admin_2bc485c0-9dcb-4223-b83c-db31db904c80/public",
+            "played": 41,
+            "wins": 26,
+            "draws": 7,
+            "losses": 8,
+            "gf": 71,
+            "ga": 35,
+            "gd": 36,
+            "points": 85
+          },
+          {
+            "rank": 2,
             "team": "ACG PCS AC",
             "slug": "PCSACADEMY",
             "logo": "https://virtualprogaming.com/cdn-cgi/imagedelivery/cl8ocWLdmZDs72LEaQYaYw/admin_6fd4197f-0983-4dcd-a8b8-329f13e909ec/public",
@@ -1607,7 +1621,7 @@
             "points": 82
           },
           {
-            "rank": 2,
+            "rank": 3,
             "team": "Wangchester United",
             "slug": "wangchester-united",
             "logo": "https://virtualprogaming.com/cdn-cgi/imagedelivery/cl8ocWLdmZDs72LEaQYaYw/admin_bc7b220f-e2d7-4f84-ae35-78eff89dcdab/public",
@@ -1621,7 +1635,7 @@
             "points": 82
           },
           {
-            "rank": 3,
+            "rank": 4,
             "team": "UNICOS GAMING",
             "slug": "unicos-gaming",
             "logo": "https://virtualprogaming.com/cdn-cgi/imagedelivery/cl8ocWLdmZDs72LEaQYaYw/admin_642683dc-157a-4c30-bb0c-b6fc6739bb75/public",
@@ -1633,20 +1647,6 @@
             "ga": 31,
             "gd": 40,
             "points": 80
-          },
-          {
-            "rank": 4,
-            "team": "Zceosh Army",
-            "slug": "Zceosh-Army",
-            "logo": "https://virtualprogaming.com/cdn-cgi/imagedelivery/cl8ocWLdmZDs72LEaQYaYw/admin_2bc485c0-9dcb-4223-b83c-db31db904c80/public",
-            "played": 39,
-            "wins": 24,
-            "draws": 7,
-            "losses": 8,
-            "gf": 64,
-            "ga": 35,
-            "gd": 29,
-            "points": 79
           },
           {
             "rank": 5,

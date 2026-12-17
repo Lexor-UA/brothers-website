@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T19:50:40.071Z",
+  "updatedAt": "2026-12-17T01:56:34.306Z",
   "club": {
     "name": "Brothers",
     "abbr": "BRS",
@@ -17,7 +17,7 @@
     "clubOverview": {
       "matches": 87,
       "winRate": 56.3,
-      "elo": 1248,
+      "elo": 1249,
       "wins": 49,
       "draws": 9,
       "losses": 29,
@@ -29,7 +29,7 @@
       "avgXg": 2.97
     },
     "standing": {
-      "rank": 1,
+      "rank": 2,
       "team": "Brothers",
       "logo": "https://esports-teams.t3.storage.dev/teams/022c8f14-1a20-4bbb-96c1-20f459d6e378.png",
       "played": 22,
@@ -51,6 +51,26 @@
     "tableTop": [
       {
         "rank": 1,
+        "team": "PaV Esports",
+        "logo": "https://esports-teams.t3.storage.dev/teams/3a8d1e90-fd55-426e-a38a-d237950a075a.png",
+        "played": 24,
+        "wins": 20,
+        "draws": 4,
+        "losses": 0,
+        "gf": 94,
+        "ga": 17,
+        "gd": 77,
+        "points": 64,
+        "form": [
+          "W",
+          "D",
+          "D",
+          "W",
+          "W"
+        ]
+      },
+      {
+        "rank": 2,
         "team": "Brothers",
         "logo": "https://esports-teams.t3.storage.dev/teams/022c8f14-1a20-4bbb-96c1-20f459d6e378.png",
         "played": 22,
@@ -70,27 +90,27 @@
         ]
       },
       {
-        "rank": 2,
-        "team": "PaV Esports",
-        "logo": "https://esports-teams.t3.storage.dev/teams/3a8d1e90-fd55-426e-a38a-d237950a075a.png",
-        "played": 22,
-        "wins": 18,
-        "draws": 4,
-        "losses": 0,
-        "gf": 84,
-        "ga": 15,
-        "gd": 69,
-        "points": 58,
+        "rank": 3,
+        "team": "CFC Dirty",
+        "logo": "https://esports-teams.t3.storage.dev/teams/704336c3-046a-453d-8c46-ad0aac45a3d5.png",
+        "played": 24,
+        "wins": 17,
+        "draws": 2,
+        "losses": 5,
+        "gf": 60,
+        "ga": 22,
+        "gd": 38,
+        "points": 53,
         "form": [
           "W",
           "W",
           "W",
-          "D",
-          "D"
+          "W",
+          "W"
         ]
       },
       {
-        "rank": 3,
+        "rank": 4,
         "team": "Red Ruta",
         "logo": "https://esports-teams.t3.storage.dev/teams/e7bd2ade-9288-4ff5-849e-ce05e2d4efd5.png",
         "played": 24,
@@ -107,26 +127,6 @@
           "W",
           "W",
           "D"
-        ]
-      },
-      {
-        "rank": 4,
-        "team": "CFC Dirty",
-        "logo": "https://esports-teams.t3.storage.dev/teams/704336c3-046a-453d-8c46-ad0aac45a3d5.png",
-        "played": 22,
-        "wins": 15,
-        "draws": 2,
-        "losses": 5,
-        "gf": 53,
-        "ga": 21,
-        "gd": 32,
-        "points": 47,
-        "form": [
-          "W",
-          "L",
-          "W",
-          "W",
-          "W"
         ]
       },
       {

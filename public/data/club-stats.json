@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T03:57:14.308Z",
+  "updatedAt": "2026-12-22T17:27:43.579Z",
   "club": {
     "name": "Brothers",
     "abbr": "BRS",
@@ -1664,6 +1664,20 @@
           },
           {
             "rank": 3,
+            "team": "ACG PCS AC",
+            "slug": "PCSACADEMY",
+            "logo": "https://virtualprogaming.com/cdn-cgi/imagedelivery/cl8ocWLdmZDs72LEaQYaYw/admin_6fd4197f-0983-4dcd-a8b8-329f13e909ec/public",
+            "played": 50,
+            "wins": 33,
+            "draws": 7,
+            "losses": 10,
+            "gf": 111,
+            "ga": 39,
+            "gd": 72,
+            "points": 106
+          },
+          {
+            "rank": 4,
             "team": "Wangchester United",
             "slug": "wangchester-united",
             "logo": "https://virtualprogaming.com/cdn-cgi/imagedelivery/cl8ocWLdmZDs72LEaQYaYw/admin_bc7b220f-e2d7-4f84-ae35-78eff89dcdab/public",
@@ -1675,20 +1689,6 @@
             "ga": 52,
             "gd": 58,
             "points": 106
-          },
-          {
-            "rank": 4,
-            "team": "ACG PCS AC",
-            "slug": "PCSACADEMY",
-            "logo": "https://virtualprogaming.com/cdn-cgi/imagedelivery/cl8ocWLdmZDs72LEaQYaYw/admin_6fd4197f-0983-4dcd-a8b8-329f13e909ec/public",
-            "played": 49,
-            "wins": 32,
-            "draws": 7,
-            "losses": 10,
-            "gf": 108,
-            "ga": 39,
-            "gd": 69,
-            "points": 103
           },
           {
             "rank": 5,

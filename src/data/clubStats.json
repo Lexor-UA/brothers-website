@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T17:27:43.579Z",
+  "updatedAt": "2026-12-23T01:47:37.744Z",
   "club": {
     "name": "Brothers",
     "abbr": "BRS",
@@ -15,31 +15,31 @@
   "ucfl": {
     "season": 11,
     "clubOverview": {
-      "matches": 91,
-      "winRate": 56,
+      "matches": 95,
+      "winRate": 57.9,
       "elo": 1255,
-      "wins": 51,
+      "wins": 55,
       "draws": 10,
       "losses": 30,
-      "cleanSheets": 28,
-      "goalsScored": 221,
-      "goalsConceded": 129,
+      "cleanSheets": 30,
+      "goalsScored": 234,
+      "goalsConceded": 133,
       "avgPossession": "51.6%",
       "passSuccess": "80.8%",
-      "avgXg": 2.99
+      "avgXg": 3
     },
     "standing": {
-      "rank": 2,
+      "rank": 1,
       "team": "Brothers",
       "logo": "https://esports-teams.t3.storage.dev/teams/022c8f14-1a20-4bbb-96c1-20f459d6e378.png",
-      "played": 23,
-      "wins": 20,
+      "played": 28,
+      "wins": 25,
       "draws": 2,
       "losses": 1,
-      "gf": 85,
-      "ga": 13,
-      "gd": 72,
-      "points": 62,
+      "gf": 99,
+      "ga": 17,
+      "gd": 82,
+      "points": 77,
       "form": [
         "W",
         "W",
@@ -51,56 +51,56 @@
     "tableTop": [
       {
         "rank": 1,
-        "team": "PaV Esports",
-        "logo": "https://esports-teams.t3.storage.dev/teams/3a8d1e90-fd55-426e-a38a-d237950a075a.png",
-        "played": 24,
-        "wins": 20,
-        "draws": 4,
-        "losses": 0,
-        "gf": 94,
+        "team": "Brothers",
+        "logo": "https://esports-teams.t3.storage.dev/teams/022c8f14-1a20-4bbb-96c1-20f459d6e378.png",
+        "played": 28,
+        "wins": 25,
+        "draws": 2,
+        "losses": 1,
+        "gf": 99,
         "ga": 17,
-        "gd": 77,
-        "points": 64,
+        "gd": 82,
+        "points": 77,
         "form": [
           "W",
-          "D",
-          "D",
+          "W",
+          "W",
           "W",
           "W"
         ]
       },
       {
         "rank": 2,
-        "team": "Brothers",
-        "logo": "https://esports-teams.t3.storage.dev/teams/022c8f14-1a20-4bbb-96c1-20f459d6e378.png",
-        "played": 23,
+        "team": "PaV Esports",
+        "logo": "https://esports-teams.t3.storage.dev/teams/3a8d1e90-fd55-426e-a38a-d237950a075a.png",
+        "played": 26,
         "wins": 20,
-        "draws": 2,
-        "losses": 1,
-        "gf": 85,
-        "ga": 13,
-        "gd": 72,
-        "points": 62,
+        "draws": 4,
+        "losses": 2,
+        "gf": 94,
+        "ga": 19,
+        "gd": 75,
+        "points": 64,
         "form": [
+          "D",
           "W",
           "W",
-          "W",
-          "W",
-          "W"
+          "L",
+          "L"
         ]
       },
       {
         "rank": 3,
         "team": "CFC Dirty",
         "logo": "https://esports-teams.t3.storage.dev/teams/704336c3-046a-453d-8c46-ad0aac45a3d5.png",
-        "played": 26,
-        "wins": 19,
+        "played": 27,
+        "wins": 20,
         "draws": 2,
         "losses": 5,
-        "gf": 65,
+        "gf": 70,
         "ga": 22,
-        "gd": 43,
-        "points": 59,
+        "gd": 48,
+        "points": 62,
         "form": [
           "W",
           "W",
@@ -113,20 +113,20 @@
         "rank": 4,
         "team": "Red Ruta",
         "logo": "https://esports-teams.t3.storage.dev/teams/e7bd2ade-9288-4ff5-849e-ce05e2d4efd5.png",
-        "played": 25,
-        "wins": 16,
-        "draws": 5,
-        "losses": 4,
-        "gf": 39,
-        "ga": 19,
-        "gd": 20,
-        "points": 53,
+        "played": 28,
+        "wins": 17,
+        "draws": 6,
+        "losses": 5,
+        "gf": 46,
+        "ga": 24,
+        "gd": 22,
+        "points": 57,
         "form": [
-          "W",
-          "W",
-          "W",
           "D",
-          "W"
+          "W",
+          "L",
+          "W",
+          "D"
         ]
       },
       {
@@ -153,24 +153,64 @@
         "rank": 6,
         "team": "Fallen Angels",
         "logo": "https://esports-teams.t3.storage.dev/teams/1cad0f7f-9852-46db-aad2-1091bbfa2255.png",
-        "played": 26,
-        "wins": 11,
-        "draws": 4,
+        "played": 28,
+        "wins": 12,
+        "draws": 5,
         "losses": 11,
-        "gf": 41,
-        "ga": 34,
-        "gd": 7,
-        "points": 37,
+        "gf": 44,
+        "ga": 36,
+        "gd": 8,
+        "points": 41,
         "form": [
-          "W",
-          "D",
           "D",
           "W",
-          "L"
+          "L",
+          "W",
+          "D"
         ]
       }
     ],
     "recentMatches": [
+      {
+        "opponent": "VFC Ukraine",
+        "opponentLogo": "https://esports-teams.t3.storage.dev/teams/5453270a-bbb6-478e-a759-b00689defe56.png",
+        "competition": "UCFL season 11 · Round 30",
+        "score": "4:1",
+        "outcome": "W",
+        "date": "2026-12-22 22:15"
+      },
+      {
+        "opponent": "CFC Dnipro",
+        "opponentLogo": "https://esports-teams.t3.storage.dev/teams/449a258a-93b9-4f5b-b8cd-15792b1dcfac.png",
+        "competition": "UCFL season 11 · Round 28",
+        "score": "3:0",
+        "outcome": "W",
+        "date": "2026-12-22 22:00"
+      },
+      {
+        "opponent": "Scythe eSports",
+        "opponentLogo": "https://esports-teams.t3.storage.dev/teams/fd0cbfdd-a42f-4e8a-b697-2e84049c45e2.png",
+        "competition": "UCFL season 11 · Round 22",
+        "score": "2:0",
+        "outcome": "W",
+        "date": "2026-12-22 21:45"
+      },
+      {
+        "opponent": "Red Ruta",
+        "opponentLogo": "https://esports-teams.t3.storage.dev/teams/e7bd2ade-9288-4ff5-849e-ce05e2d4efd5.png",
+        "competition": "UCFL season 11 · Round 26",
+        "score": "4:3",
+        "outcome": "W",
+        "date": "2026-12-22 21:45"
+      },
+      {
+        "opponent": "PaV Esports",
+        "opponentLogo": "https://esports-teams.t3.storage.dev/teams/3a8d1e90-fd55-426e-a38a-d237950a075a.png",
+        "competition": "UCFL season 11 · Round 29",
+        "score": "1:0",
+        "outcome": "W",
+        "date": "2026-12-22 21:45"
+      },
       {
         "opponent": "PaV Esports",
         "opponentLogo": "https://esports-teams.t3.storage.dev/teams/3a8d1e90-fd55-426e-a38a-d237950a075a.png",
@@ -210,80 +250,9 @@
         "score": "3:2",
         "outcome": "W",
         "date": "2026-12-14 22:00"
-      },
-      {
-        "opponent": "Arsenal Kyiv",
-        "opponentLogo": "https://esports-teams.t3.storage.dev/teams/7dd1c723-a93f-4015-8a75-a36fdd1b7b89.png",
-        "competition": "UCFL season 11 · Round 16",
-        "score": "4:1",
-        "outcome": "W",
-        "date": "2026-12-10 22:30"
-      },
-      {
-        "opponent": "SC Aurum",
-        "opponentLogo": "https://esports-teams.t3.storage.dev/teams/e6c5ced8-9f84-4478-81cf-793bcbfb3ad8.PNG",
-        "competition": "UCFL season 11 · Round 23",
-        "score": "4:1",
-        "outcome": "W",
-        "date": "2026-12-10 22:15"
-      },
-      {
-        "opponent": "CFC Dirty",
-        "opponentLogo": "https://esports-teams.t3.storage.dev/teams/704336c3-046a-453d-8c46-ad0aac45a3d5.png",
-        "competition": "UCFL season 11 · Round 17",
-        "score": "4:0",
-        "outcome": "W",
-        "date": "2026-12-08 21:45"
-      },
-      {
-        "opponent": "Horse Strife",
-        "opponentLogo": "https://esports-teams.t3.storage.dev/teams/1720c617-b69b-4d0e-993f-e6abb73a56c0.png",
-        "competition": "UCFL season 11 · Round 18",
-        "score": "6:0",
-        "outcome": "W",
-        "date": "2026-12-07 22:30"
-      },
-      {
-        "opponent": "VFC Ukraine",
-        "opponentLogo": "https://esports-teams.t3.storage.dev/teams/5453270a-bbb6-478e-a759-b00689defe56.png",
-        "competition": "UCFL Cup season 11 · Quarter-final",
-        "score": "9:0",
-        "outcome": "W",
-        "date": "2026-12-07 22:30"
       }
     ],
-    "upcomingMatches": [
-      {
-        "opponent": "PaV Esports",
-        "opponentLogo": "https://esports-teams.t3.storage.dev/teams/3a8d1e90-fd55-426e-a38a-d237950a075a.png",
-        "competition": "UCFL season 11 · Round 29",
-        "date": "2026-12-22 21:45"
-      },
-      {
-        "opponent": "Scythe eSports",
-        "opponentLogo": "https://esports-teams.t3.storage.dev/teams/fd0cbfdd-a42f-4e8a-b697-2e84049c45e2.png",
-        "competition": "UCFL season 11 · Round 22",
-        "date": "2026-12-23 21:45"
-      },
-      {
-        "opponent": "Red Ruta",
-        "opponentLogo": "https://esports-teams.t3.storage.dev/teams/e7bd2ade-9288-4ff5-849e-ce05e2d4efd5.png",
-        "competition": "UCFL season 11 · Round 26",
-        "date": "2026-12-23 21:45"
-      },
-      {
-        "opponent": "CFC Dnipro",
-        "opponentLogo": "https://esports-teams.t3.storage.dev/teams/449a258a-93b9-4f5b-b8cd-15792b1dcfac.png",
-        "competition": "UCFL season 11 · Round 28",
-        "date": "2026-12-23 22:00"
-      },
-      {
-        "opponent": "VFC Ukraine",
-        "opponentLogo": "https://esports-teams.t3.storage.dev/teams/5453270a-bbb6-478e-a759-b00689defe56.png",
-        "competition": "UCFL season 11 · Round 30",
-        "date": "2026-12-24 22:15"
-      }
-    ],
+    "upcomingMatches": [],
     "roster": [
       {
         "handle": "psihi1986",
@@ -1608,7 +1577,7 @@
       "slug": "BrothersUA",
       "eaClubId": 11737,
       "record": {
-        "wins": 167,
+        "wins": 168,
         "draws": 30,
         "losses": 103,
         "trophies": 6
@@ -1793,8 +1762,8 @@
             "pointsLT": 140
           }
         ],
-        "currentStage": "Гранд-Фінал",
-        "guaranteedCupPoints": 140,
+        "currentStage": "Чемпіони Кубка 🏆",
+        "guaranteedCupPoints": 200,
         "eliminated": false,
         "knockoutMatches": [
           {
@@ -1884,14 +1853,14 @@
             "stageLabel": "Гранд-Фінал",
             "guaranteedPointsLT": 140,
             "datetime": "2026-12-21T21:15:00+00:00",
-            "status": "disputed",
+            "status": "complete",
             "isHome": false,
             "opponent": "SC Verl eSports",
             "opponentLogo": "https://virtualprogaming.com/cdn-cgi/imagedelivery/cl8ocWLdmZDs72LEaQYaYw/admin_a08d7946-571a-4ba8-8e6e-161d1495d69d/public",
-            "score": "VS",
+            "score": "2:1",
             "homeName": "SC Verl eSports",
             "awayName": "Brothers",
-            "outcome": "SCHEDULED"
+            "outcome": "W"
           }
         ]
       },
@@ -2071,8 +2040,8 @@
         "competition": "European Pro Series LT",
         "opponent": "SC Verl eSports",
         "opponentLogo": "https://virtualprogaming.com/cdn-cgi/imagedelivery/cl8ocWLdmZDs72LEaQYaYw/admin_a08d7946-571a-4ba8-8e6e-161d1495d69d/public",
-        "score": "0:0",
-        "outcome": "D"
+        "score": "2:1",
+        "outcome": "W"
       },
       {
         "id": 1660396,

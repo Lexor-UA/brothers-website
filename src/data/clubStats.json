@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T17:07:27.598Z",
+  "updatedAt": "2026-12-24T01:57:49.220Z",
   "club": {
     "name": "Brothers",
     "abbr": "BRS",
@@ -25,8 +25,8 @@
       "goalsScored": 234,
       "goalsConceded": 133,
       "avgPossession": "51.7%",
-      "passSuccess": "80.8%",
-      "avgXg": 3
+      "passSuccess": "80.9%",
+      "avgXg": 2.98
     },
     "standing": {
       "rank": 1,
@@ -73,20 +73,20 @@
         "rank": 2,
         "team": "PaV Esports",
         "logo": "https://esports-teams.t3.storage.dev/teams/3a8d1e90-fd55-426e-a38a-d237950a075a.png",
-        "played": 26,
-        "wins": 20,
+        "played": 27,
+        "wins": 21,
         "draws": 4,
         "losses": 2,
-        "gf": 94,
-        "ga": 19,
-        "gd": 75,
-        "points": 64,
+        "gf": 101,
+        "ga": 20,
+        "gd": 81,
+        "points": 67,
         "form": [
-          "D",
           "W",
           "W",
           "L",
-          "L"
+          "L",
+          "W"
         ]
       },
       {
@@ -1633,9 +1633,9 @@
           },
           {
             "rank": 3,
-            "team": "ACG PCS AC",
+            "team": "PCS AC",
             "slug": "PCSACADEMY",
-            "logo": "https://virtualprogaming.com/cdn-cgi/imagedelivery/cl8ocWLdmZDs72LEaQYaYw/admin_6fd4197f-0983-4dcd-a8b8-329f13e909ec/public",
+            "logo": "https://virtualprogaming.com/cdn-cgi/imagedelivery/cl8ocWLdmZDs72LEaQYaYw/admin_c5a9504b-2e58-419d-a953-e66b97d5b990/public",
             "played": 50,
             "wins": 33,
             "draws": 7,
@@ -1661,9 +1661,9 @@
           },
           {
             "rank": 5,
-            "team": "ACG Citadel",
+            "team": "Citadel",
             "slug": "Citadel",
-            "logo": "https://virtualprogaming.com/cdn-cgi/imagedelivery/cl8ocWLdmZDs72LEaQYaYw/admin_c224b96c-275c-489d-a7e6-f878b2d8ca78/public",
+            "logo": "https://virtualprogaming.com/cdn-cgi/imagedelivery/cl8ocWLdmZDs72LEaQYaYw/admin_3254ba06-986f-4949-9919-62bd4a7b679d/public",
             "played": 50,
             "wins": 32,
             "draws": 5,

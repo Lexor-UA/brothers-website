@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T17:09:17.059Z",
+  "updatedAt": "2026-12-26T01:48:42.567Z",
   "club": {
     "name": "Brothers",
     "abbr": "BRS",
@@ -445,9 +445,9 @@
         "interceptions": 81,
         "blocks": 5,
         "clearances": 15,
-        "saves": 51,
-        "savePct": 5,
-        "goalsConceded": 11
+        "saves": 0,
+        "savePct": 0,
+        "goalsConceded": 0
       },
       "BRS_ETHE": {
         "matches": 14,
@@ -460,9 +460,9 @@
         "interceptions": 30,
         "blocks": 0,
         "clearances": 0,
-        "saves": 32,
+        "saves": 0,
         "savePct": 0,
-        "goalsConceded": 5
+        "goalsConceded": 0
       },
       "elaizer7": {
         "matches": 27,
@@ -475,9 +475,9 @@
         "interceptions": 78,
         "blocks": 2,
         "clearances": 6,
-        "saves": 48,
+        "saves": 0,
         "savePct": 0,
-        "goalsConceded": 1
+        "goalsConceded": 0
       },
       "bogdanych10": {
         "matches": 25,
@@ -490,9 +490,9 @@
         "interceptions": 29,
         "blocks": 0,
         "clearances": 1,
-        "saves": 22,
-        "savePct": 1,
-        "goalsConceded": 8
+        "saves": 0,
+        "savePct": 0,
+        "goalsConceded": 0
       },
       "BRS_luneek1": {
         "matches": 26,
@@ -505,9 +505,9 @@
         "interceptions": 59,
         "blocks": 1,
         "clearances": 9,
-        "saves": 21,
+        "saves": 0,
         "savePct": 0,
-        "goalsConceded": 2
+        "goalsConceded": 0
       },
       "BRS_Hasfer23": {
         "matches": 27,
@@ -520,9 +520,9 @@
         "interceptions": 83,
         "blocks": 1,
         "clearances": 23,
-        "saves": 28,
+        "saves": 0,
         "savePct": 0,
-        "goalsConceded": 3
+        "goalsConceded": 0
       },
       "Hou5e": {
         "matches": 18,
@@ -535,7 +535,7 @@
         "interceptions": 58,
         "blocks": 1,
         "clearances": 0,
-        "saves": 16,
+        "saves": 0,
         "savePct": 0,
         "goalsConceded": 0
       },
@@ -550,9 +550,9 @@
         "interceptions": 71,
         "blocks": 2,
         "clearances": 1,
-        "saves": 30,
-        "savePct": 1,
-        "goalsConceded": 4
+        "saves": 0,
+        "savePct": 0,
+        "goalsConceded": 0
       },
       "BRS_Hallowed": {
         "matches": 1,
@@ -565,9 +565,9 @@
         "interceptions": 3,
         "blocks": 0,
         "clearances": 0,
-        "saves": 1,
+        "saves": 0,
         "savePct": 0,
-        "goalsConceded": 2
+        "goalsConceded": 0
       },
       "BRS_Nederfox": {
         "matches": 26,
@@ -580,9 +580,9 @@
         "interceptions": 26,
         "blocks": 0,
         "clearances": 0,
-        "saves": 23,
+        "saves": 0,
         "savePct": 0,
-        "goalsConceded": 3
+        "goalsConceded": 0
       },
       "BRS_SiRiOuS38": {
         "matches": 12,
@@ -595,9 +595,9 @@
         "interceptions": 35,
         "blocks": 0,
         "clearances": 0,
-        "saves": 17,
-        "savePct": 1,
-        "goalsConceded": 1
+        "saves": 0,
+        "savePct": 0,
+        "goalsConceded": 0
       },
       "BRS_Vestern": {
         "matches": 8,
@@ -610,9 +610,9 @@
         "interceptions": 10,
         "blocks": 1,
         "clearances": 0,
-        "saves": 5,
+        "saves": 0,
         "savePct": 0,
-        "goalsConceded": 3
+        "goalsConceded": 0
       },
       "SirGusya": {
         "matches": 6,
@@ -625,7 +625,7 @@
         "interceptions": 8,
         "blocks": 0,
         "clearances": 0,
-        "saves": 7,
+        "saves": 0,
         "savePct": 0,
         "goalsConceded": 0
       },
@@ -640,7 +640,7 @@
         "interceptions": 9,
         "blocks": 0,
         "clearances": 1,
-        "saves": 1,
+        "saves": 0,
         "savePct": 0,
         "goalsConceded": 0
       },
@@ -655,9 +655,9 @@
         "interceptions": 29,
         "blocks": 1,
         "clearances": 8,
-        "saves": 15,
-        "savePct": 1,
-        "goalsConceded": 5
+        "saves": 0,
+        "savePct": 0,
+        "goalsConceded": 0
       },
       "Alex_Legeida": {
         "matches": 4,
@@ -670,7 +670,7 @@
         "interceptions": 8,
         "blocks": 0,
         "clearances": 3,
-        "saves": 1,
+        "saves": 0,
         "savePct": 0,
         "goalsConceded": 0
       },
@@ -685,9 +685,9 @@
         "interceptions": 2,
         "blocks": 0,
         "clearances": 6,
-        "saves": 0,
-        "savePct": 0,
-        "goalsConceded": 0
+        "saves": 16,
+        "savePct": 69.57,
+        "goalsConceded": 7
       },
       "psihi1986": {
         "matches": 12,
@@ -700,9 +700,9 @@
         "interceptions": 1,
         "blocks": 0,
         "clearances": 2,
-        "saves": 0,
-        "savePct": 0,
-        "goalsConceded": 0
+        "saves": 16,
+        "savePct": 66.67,
+        "goalsConceded": 8
       }
     },
     "playerStatsAllTime": {
@@ -2251,7 +2251,7 @@
           "interceptions": 9,
           "blocks": 0,
           "clearances": 1,
-          "saves": 1,
+          "saves": 0,
           "savePct": 0,
           "goalsConceded": 0
         },
@@ -2330,7 +2330,7 @@
           "interceptions": 58,
           "blocks": 1,
           "clearances": 0,
-          "saves": 16,
+          "saves": 0,
           "savePct": 0,
           "goalsConceded": 0
         },
@@ -2409,9 +2409,9 @@
           "interceptions": 2,
           "blocks": 0,
           "clearances": 6,
-          "saves": 0,
-          "savePct": 0,
-          "goalsConceded": 0
+          "saves": 16,
+          "savePct": 69.57,
+          "goalsConceded": 7
         },
         "ucflAllTime": {
           "matches": 51,
@@ -2488,9 +2488,9 @@
           "interceptions": 1,
           "blocks": 0,
           "clearances": 2,
-          "saves": 0,
-          "savePct": 0,
-          "goalsConceded": 0
+          "saves": 16,
+          "savePct": 66.67,
+          "goalsConceded": 8
         },
         "ucflAllTime": {
           "matches": 12,
@@ -2566,9 +2566,9 @@
           "interceptions": 29,
           "blocks": 1,
           "clearances": 8,
-          "saves": 15,
-          "savePct": 1,
-          "goalsConceded": 5
+          "saves": 0,
+          "savePct": 0,
+          "goalsConceded": 0
         },
         "ucflAllTime": {
           "matches": 75,
@@ -2640,9 +2640,9 @@
           "interceptions": 83,
           "blocks": 1,
           "clearances": 23,
-          "saves": 28,
+          "saves": 0,
           "savePct": 0,
-          "goalsConceded": 3
+          "goalsConceded": 0
         },
         "ucflAllTime": {
           "matches": 96,
@@ -2719,9 +2719,9 @@
           "interceptions": 29,
           "blocks": 0,
           "clearances": 1,
-          "saves": 22,
-          "savePct": 1,
-          "goalsConceded": 8
+          "saves": 0,
+          "savePct": 0,
+          "goalsConceded": 0
         },
         "ucflAllTime": {
           "matches": 48,
@@ -2798,9 +2798,9 @@
           "interceptions": 26,
           "blocks": 0,
           "clearances": 0,
-          "saves": 23,
+          "saves": 0,
           "savePct": 0,
-          "goalsConceded": 3
+          "goalsConceded": 0
         },
         "ucflAllTime": {
           "matches": 48,
@@ -2877,9 +2877,9 @@
           "interceptions": 59,
           "blocks": 1,
           "clearances": 9,
-          "saves": 21,
+          "saves": 0,
           "savePct": 0,
-          "goalsConceded": 2
+          "goalsConceded": 0
         },
         "ucflAllTime": {
           "matches": 91,
@@ -2955,9 +2955,9 @@
           "interceptions": 81,
           "blocks": 5,
           "clearances": 15,
-          "saves": 51,
-          "savePct": 5,
-          "goalsConceded": 11
+          "saves": 0,
+          "savePct": 0,
+          "goalsConceded": 0
         },
         "ucflAllTime": {
           "matches": 28,
@@ -3029,9 +3029,9 @@
           "interceptions": 78,
           "blocks": 2,
           "clearances": 6,
-          "saves": 48,
+          "saves": 0,
           "savePct": 0,
-          "goalsConceded": 1
+          "goalsConceded": 0
         },
         "ucflAllTime": {
           "matches": 29,
@@ -3107,9 +3107,9 @@
           "interceptions": 3,
           "blocks": 0,
           "clearances": 0,
-          "saves": 1,
+          "saves": 0,
           "savePct": 0,
-          "goalsConceded": 2
+          "goalsConceded": 0
         },
         "ucflAllTime": {
           "matches": 52,
@@ -3186,9 +3186,9 @@
           "interceptions": 30,
           "blocks": 0,
           "clearances": 0,
-          "saves": 32,
+          "saves": 0,
           "savePct": 0,
-          "goalsConceded": 5
+          "goalsConceded": 0
         },
         "ucflAllTime": {
           "matches": 15,
@@ -3265,9 +3265,9 @@
           "interceptions": 71,
           "blocks": 2,
           "clearances": 1,
-          "saves": 30,
-          "savePct": 1,
-          "goalsConceded": 4
+          "saves": 0,
+          "savePct": 0,
+          "goalsConceded": 0
         },
         "ucflAllTime": {
           "matches": 89,
@@ -3419,9 +3419,9 @@
           "interceptions": 35,
           "blocks": 0,
           "clearances": 0,
-          "saves": 17,
-          "savePct": 1,
-          "goalsConceded": 1
+          "saves": 0,
+          "savePct": 0,
+          "goalsConceded": 0
         },
         "ucflAllTime": {
           "matches": 72,
@@ -3498,7 +3498,7 @@
           "interceptions": 8,
           "blocks": 0,
           "clearances": 3,
-          "saves": 1,
+          "saves": 0,
           "savePct": 0,
           "goalsConceded": 0
         },
@@ -3577,7 +3577,7 @@
           "interceptions": 8,
           "blocks": 0,
           "clearances": 0,
-          "saves": 7,
+          "saves": 0,
           "savePct": 0,
           "goalsConceded": 0
         },

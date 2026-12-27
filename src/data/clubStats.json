@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T02:36:16.219Z",
+  "updatedAt": "2026-12-27T16:51:41.538Z",
   "club": {
     "name": "Brothers",
     "abbr": "BRS",
@@ -17,7 +17,7 @@
     "clubOverview": {
       "matches": 95,
       "winRate": 57.9,
-      "elo": 1255,
+      "elo": 1272,
       "wins": 55,
       "draws": 10,
       "losses": 30,
@@ -1954,21 +1954,21 @@
     ],
     "recentMatches": [
       {
-        "id": 1691609,
-        "datetime": "2026-12-21T21:15:00+00:00",
-        "competition": "European Pro Series LT",
-        "opponent": "SC Verl eSports",
-        "opponentLogo": "https://virtualprogaming.com/cdn-cgi/imagedelivery/cl8ocWLdmZDs72LEaQYaYw/admin_a08d7946-571a-4ba8-8e6e-161d1495d69d/public",
-        "score": "2:1",
-        "outcome": "W"
-      },
-      {
         "id": 1660431,
         "datetime": "2026-12-21T21:15:00+00:00",
         "competition": "League Four",
         "opponent": "Samba Carlos",
         "opponentLogo": "https://virtualprogaming.com/cdn-cgi/imagedelivery/cl8ocWLdmZDs72LEaQYaYw/admin_4a95d977-0fa6-487c-8180-cfc236b06e8b/public",
         "score": "3:0",
+        "outcome": "W"
+      },
+      {
+        "id": 1691609,
+        "datetime": "2026-12-21T21:15:00+00:00",
+        "competition": "European Pro Series LT",
+        "opponent": "SC Verl eSports",
+        "opponentLogo": "https://virtualprogaming.com/cdn-cgi/imagedelivery/cl8ocWLdmZDs72LEaQYaYw/admin_a08d7946-571a-4ba8-8e6e-161d1495d69d/public",
+        "score": "2:1",
         "outcome": "W"
       },
       {

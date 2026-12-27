@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T16:06:55.823Z",
+  "updatedAt": "2026-12-27T01:03:12.773Z",
   "club": {
     "name": "Brothers",
     "abbr": "BRS",
@@ -1580,7 +1580,7 @@
         "wins": 168,
         "draws": 30,
         "losses": 103,
-        "trophies": 6
+        "trophies": 8
       }
     },
     "leagues": {
@@ -1588,106 +1588,8 @@
         "name": "VPG Europe: League Four",
         "slug": "League-4-PS5",
         "season": 20,
-        "standing": {
-          "rank": 7,
-          "team": "Brothers",
-          "slug": "BrothersUA",
-          "logo": "https://virtualprogaming.com/cdn-cgi/imagedelivery/cl8ocWLdmZDs72LEaQYaYw/admin_72d8808d-aaca-4e8f-aee0-f9a8b5e629b7/public",
-          "played": 50,
-          "wins": 31,
-          "draws": 3,
-          "losses": 16,
-          "gf": 109,
-          "ga": 74,
-          "gd": 35,
-          "points": 96
-        },
-        "tableTop": [
-          {
-            "rank": 1,
-            "team": "UNICOS GAMING",
-            "slug": "unicos-gaming",
-            "logo": "https://virtualprogaming.com/cdn-cgi/imagedelivery/cl8ocWLdmZDs72LEaQYaYw/admin_642683dc-157a-4c30-bb0c-b6fc6739bb75/public",
-            "played": 50,
-            "wins": 33,
-            "draws": 12,
-            "losses": 5,
-            "gf": 100,
-            "ga": 34,
-            "gd": 66,
-            "points": 111
-          },
-          {
-            "rank": 2,
-            "team": "Zceosh Army",
-            "slug": "Zceosh-Army",
-            "logo": "https://virtualprogaming.com/cdn-cgi/imagedelivery/cl8ocWLdmZDs72LEaQYaYw/admin_2bc485c0-9dcb-4223-b83c-db31db904c80/public",
-            "played": 50,
-            "wins": 33,
-            "draws": 8,
-            "losses": 9,
-            "gf": 94,
-            "ga": 40,
-            "gd": 54,
-            "points": 107
-          },
-          {
-            "rank": 3,
-            "team": "PCS AC",
-            "slug": "PCSACADEMY",
-            "logo": "https://virtualprogaming.com/cdn-cgi/imagedelivery/cl8ocWLdmZDs72LEaQYaYw/admin_c5a9504b-2e58-419d-a953-e66b97d5b990/public",
-            "played": 50,
-            "wins": 33,
-            "draws": 7,
-            "losses": 10,
-            "gf": 111,
-            "ga": 39,
-            "gd": 72,
-            "points": 106
-          },
-          {
-            "rank": 4,
-            "team": "Wangchester United",
-            "slug": "wangchester-united",
-            "logo": "https://virtualprogaming.com/cdn-cgi/imagedelivery/cl8ocWLdmZDs72LEaQYaYw/admin_bc7b220f-e2d7-4f84-ae35-78eff89dcdab/public",
-            "played": 50,
-            "wins": 33,
-            "draws": 7,
-            "losses": 10,
-            "gf": 110,
-            "ga": 52,
-            "gd": 58,
-            "points": 106
-          },
-          {
-            "rank": 5,
-            "team": "Citadel",
-            "slug": "Citadel",
-            "logo": "https://virtualprogaming.com/cdn-cgi/imagedelivery/cl8ocWLdmZDs72LEaQYaYw/admin_3254ba06-986f-4949-9919-62bd4a7b679d/public",
-            "played": 50,
-            "wins": 32,
-            "draws": 5,
-            "losses": 13,
-            "gf": 108,
-            "ga": 56,
-            "gd": 52,
-            "points": 101
-          },
-          {
-            "rank": 6,
-            "team": "WARRIORS ESPORTS",
-            "slug": "Warriors-Esports",
-            "logo": "https://virtualprogaming.com/cdn-cgi/imagedelivery/cl8ocWLdmZDs72LEaQYaYw/admin_1587103c-cea0-4f07-bddb-76d8bc407273/public",
-            "played": 50,
-            "wins": 31,
-            "draws": 8,
-            "losses": 11,
-            "gf": 97,
-            "ga": 58,
-            "gd": 39,
-            "points": 101
-          }
-        ],
+        "standing": null,
+        "tableTop": [],
         "form": [
           "W",
           "L",
@@ -2022,6 +1924,32 @@
         "wins": 0,
         "draws": 0,
         "losses": 0
+      },
+      {
+        "id": 15590,
+        "name": "League Four - S20 - 7th",
+        "image_id": "admin_4ffece7a-1400-43b9-aa8d-9113ccac2dd1",
+        "season": 20,
+        "value": 1500,
+        "awarded_at": "2026-12-26",
+        "league_id": 1511,
+        "tournament_id": null,
+        "wins": 31,
+        "draws": 3,
+        "losses": 16
+      },
+      {
+        "id": 15612,
+        "name": "EU Pro Series LT - S20 - 1st",
+        "image_id": "admin_89cb62e5-5af5-43e3-ba5c-9bf0bb749634",
+        "season": 20,
+        "value": 2000,
+        "awarded_at": "2026-12-26",
+        "league_id": null,
+        "tournament_id": 2164,
+        "wins": 8,
+        "draws": 0,
+        "losses": 1
       }
     ],
     "recentMatches": [

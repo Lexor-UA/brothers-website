@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T16:51:41.538Z",
+  "updatedAt": "2026-12-28T01:44:01.300Z",
   "club": {
     "name": "Brothers",
     "abbr": "BRS",
@@ -1608,7 +1608,7 @@
         "groupStanding": {
           "groupNumber": 1,
           "rank": 31,
-          "totalTeams": 126,
+          "totalTeams": 125,
           "played": 3,
           "wins": 2,
           "draws": 0,
@@ -1618,7 +1618,7 @@
           "gd": 9,
           "points": 6
         },
-        "groupSize": 126,
+        "groupSize": 125,
         "totalRounds": 6,
         "rounds": [
           {

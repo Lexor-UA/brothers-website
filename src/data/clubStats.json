@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T03:50:05.037Z",
+  "updatedAt": "2027-01-01T17:59:49.800Z",
   "club": {
     "name": "Brothers",
     "abbr": "BRS",
@@ -1577,8 +1577,8 @@
       "slug": "BrothersUA",
       "eaClubId": 11737,
       "record": {
-        "wins": 168,
-        "draws": 30,
+        "wins": 172,
+        "draws": 31,
         "losses": 103,
         "trophies": 8
       }

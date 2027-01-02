@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T17:59:49.800Z",
+  "updatedAt": "2027-01-02T02:14:53.345Z",
   "club": {
     "name": "Brothers",
     "abbr": "BRS",
@@ -1577,10 +1577,10 @@
       "slug": "BrothersUA",
       "eaClubId": 11737,
       "record": {
-        "wins": 172,
-        "draws": 31,
-        "losses": 103,
-        "trophies": 8
+        "wins": 149,
+        "draws": 30,
+        "losses": 95,
+        "trophies": 6
       }
     },
     "leagues": {
@@ -1590,13 +1590,7 @@
         "season": 20,
         "standing": null,
         "tableTop": [],
-        "form": [
-          "W",
-          "L",
-          "L",
-          "W",
-          "W"
-        ]
+        "form": []
       }
     },
     "cups": {
@@ -1605,463 +1599,32 @@
         "name": "VPG Pro Series Cup",
         "tier": "European Pro Series • Lower Tier",
         "season": 20,
-        "groupStanding": {
-          "groupNumber": 1,
-          "rank": 31,
-          "totalTeams": 125,
-          "played": 3,
-          "wins": 2,
-          "draws": 0,
-          "losses": 1,
-          "gf": 12,
-          "ga": 3,
-          "gd": 9,
-          "points": 6
-        },
-        "groupSize": 125,
-        "totalRounds": 6,
-        "rounds": [
-          {
-            "index": 0,
-            "code": "R064",
-            "label": "1/32 Фіналу (R064)",
-            "matches": 32,
-            "pointsLT": 30
-          },
-          {
-            "index": 1,
-            "code": "R032",
-            "label": "1/16 Фіналу (R032)",
-            "matches": 16,
-            "pointsLT": 40
-          },
-          {
-            "index": 2,
-            "code": "R016",
-            "label": "1/8 Фіналу (R016)",
-            "matches": 8,
-            "pointsLT": 60
-          },
-          {
-            "index": 3,
-            "code": "QF",
-            "label": "Чвертьфінал (1/4)",
-            "matches": 4,
-            "pointsLT": 80
-          },
-          {
-            "index": 4,
-            "code": "SF",
-            "label": "Півфінал (1/2)",
-            "matches": 2,
-            "pointsLT": 110
-          },
-          {
-            "index": 5,
-            "code": "FINAL",
-            "label": "Гранд-Фінал",
-            "matches": 1,
-            "pointsLT": 140
-          }
-        ],
-        "currentStage": "Чемпіони Кубка 🏆",
-        "guaranteedCupPoints": 200,
+        "groupStanding": null,
+        "groupSize": 0,
+        "totalRounds": 0,
+        "rounds": [],
+        "currentStage": "Очікується",
+        "guaranteedCupPoints": 0,
         "eliminated": false,
-        "knockoutMatches": [
-          {
-            "id": 1691564,
-            "roundIndex": 0,
-            "stageCode": "R064",
-            "stageLabel": "1/32 Фіналу (R064)",
-            "guaranteedPointsLT": 30,
-            "datetime": "2026-11-17T21:35:00+00:00",
-            "status": "complete",
-            "isHome": true,
-            "opponent": "Article 15",
-            "opponentLogo": "https://virtualprogaming.com/cdn-cgi/imagedelivery/cl8ocWLdmZDs72LEaQYaYw/admin_2c3a7932-ddde-4f8a-b3c7-66a4b2f46e6d/public",
-            "score": "9:0",
-            "homeName": "Brothers",
-            "awayName": "Article 15",
-            "outcome": "W"
-          },
-          {
-            "id": 1691587,
-            "roundIndex": 1,
-            "stageCode": "R032",
-            "stageLabel": "1/16 Фіналу (R032)",
-            "guaranteedPointsLT": 40,
-            "datetime": "2026-11-24T21:35:00+00:00",
-            "status": "complete",
-            "isHome": false,
-            "opponent": "Total Madness",
-            "opponentLogo": "https://virtualprogaming.com/cdn-cgi/imagedelivery/cl8ocWLdmZDs72LEaQYaYw/admin_421a6e74-b48d-47b3-aee0-31aaa484891a/public",
-            "score": "3:1",
-            "homeName": "Total Madness",
-            "awayName": "Brothers",
-            "outcome": "W"
-          },
-          {
-            "id": 1691599,
-            "roundIndex": 2,
-            "stageCode": "R016",
-            "stageLabel": "1/8 Фіналу (R016)",
-            "guaranteedPointsLT": 60,
-            "datetime": "2026-12-01T21:35:00+00:00",
-            "status": "complete",
-            "isHome": true,
-            "opponent": "AUREUS ESPORT",
-            "opponentLogo": "https://virtualprogaming.com/cdn-cgi/imagedelivery/cl8ocWLdmZDs72LEaQYaYw/admin_8ebccc86-6cc3-4bc4-a720-e2b960bbb4cd/public",
-            "score": "1:0",
-            "homeName": "Brothers",
-            "awayName": "AUREUS ESPORT",
-            "outcome": "W"
-          },
-          {
-            "id": 1691605,
-            "roundIndex": 3,
-            "stageCode": "QF",
-            "stageLabel": "Чвертьфінал (1/4)",
-            "guaranteedPointsLT": 80,
-            "datetime": "2026-12-08T21:35:00+00:00",
-            "status": "complete",
-            "isHome": true,
-            "opponent": "No Loss eSports",
-            "opponentLogo": "https://virtualprogaming.com/cdn-cgi/imagedelivery/cl8ocWLdmZDs72LEaQYaYw/admin_a652d9a1-aed9-4461-b640-4a154448c2d0/public",
-            "score": "4:3",
-            "homeName": "Brothers",
-            "awayName": "No Loss eSports",
-            "outcome": "W"
-          },
-          {
-            "id": 1691608,
-            "roundIndex": 4,
-            "stageCode": "SF",
-            "stageLabel": "Півфінал (1/2)",
-            "guaranteedPointsLT": 110,
-            "datetime": "2026-12-15T21:35:00+00:00",
-            "status": "complete",
-            "isHome": true,
-            "opponent": "Nifty Esports",
-            "opponentLogo": "https://virtualprogaming.com/cdn-cgi/imagedelivery/cl8ocWLdmZDs72LEaQYaYw/admin_ff775dcc-5641-4d7f-bc6e-a2bb59751a15/public",
-            "score": "1:0",
-            "homeName": "Brothers",
-            "awayName": "Nifty Esports",
-            "outcome": "W"
-          },
-          {
-            "id": 1691609,
-            "roundIndex": 5,
-            "stageCode": "FINAL",
-            "stageLabel": "Гранд-Фінал",
-            "guaranteedPointsLT": 140,
-            "datetime": "2026-12-21T21:15:00+00:00",
-            "status": "complete",
-            "isHome": false,
-            "opponent": "SC Verl eSports",
-            "opponentLogo": "https://virtualprogaming.com/cdn-cgi/imagedelivery/cl8ocWLdmZDs72LEaQYaYw/admin_a08d7946-571a-4ba8-8e6e-161d1495d69d/public",
-            "score": "2:1",
-            "homeName": "SC Verl eSports",
-            "awayName": "Brothers",
-            "outcome": "W"
-          }
-        ]
+        "knockoutMatches": []
       },
       "sundayCup": {
         "slug": "SuperLeague-Series",
         "name": "Sunday League Cup",
         "tier": "VPG SuperLeague Series • Неділя",
         "season": 20,
-        "groupStanding": {
-          "groupNumber": 1,
-          "rank": 7,
-          "totalTeams": 60,
-          "played": 15,
-          "wins": 11,
-          "draws": 2,
-          "losses": 2,
-          "gf": 43,
-          "ga": 16,
-          "gd": 27,
-          "points": 35
-        },
-        "groupSize": 60,
-        "totalRounds": 5,
-        "rounds": [
-          {
-            "index": 0,
-            "code": "R032",
-            "label": "1/16 Фіналу (R032)",
-            "matches": 16,
-            "pointsLT": 40
-          },
-          {
-            "index": 1,
-            "code": "R016",
-            "label": "1/8 Фіналу (R016)",
-            "matches": 8,
-            "pointsLT": 60
-          },
-          {
-            "index": 2,
-            "code": "QF",
-            "label": "Чвертьфінал (1/4)",
-            "matches": 4,
-            "pointsLT": 80
-          },
-          {
-            "index": 3,
-            "code": "SF",
-            "label": "Півфінал (1/2)",
-            "matches": 2,
-            "pointsLT": 110
-          },
-          {
-            "index": 4,
-            "code": "FINAL",
-            "label": "Гранд-Фінал",
-            "matches": 1,
-            "pointsLT": 140
-          }
-        ],
-        "currentStage": "1/16 Фіналу (R032)",
-        "guaranteedCupPoints": 40,
-        "eliminated": true,
-        "knockoutMatches": [
-          {
-            "id": 1693162,
-            "roundIndex": 0,
-            "stageCode": "R032",
-            "stageLabel": "1/16 Фіналу (R032)",
-            "guaranteedPointsLT": 40,
-            "datetime": "2026-12-06T20:15:00+00:00",
-            "status": "complete",
-            "isHome": true,
-            "opponent": "Mesmerize",
-            "opponentLogo": "https://virtualprogaming.com/cdn-cgi/imagedelivery/cl8ocWLdmZDs72LEaQYaYw/admin_4922a620-59ff-4003-a978-6a1cc35f8e72/public",
-            "score": "1:3",
-            "homeName": "Brothers",
-            "awayName": "Mesmerize",
-            "outcome": "L"
-          }
-        ]
+        "groupStanding": null,
+        "groupSize": 0,
+        "totalRounds": 0,
+        "rounds": [],
+        "currentStage": "Очікується",
+        "guaranteedCupPoints": 0,
+        "eliminated": false,
+        "knockoutMatches": []
       }
     },
-    "trophies": [
-      {
-        "id": 11510,
-        "name": "Midweek Championship - S13 - 9th",
-        "image_id": "admin_a29af7f3-3737-484a-ad47-9cf6724b3274",
-        "season": 13,
-        "value": 0,
-        "awarded_at": "2026-03-23",
-        "league_id": 1669,
-        "tournament_id": null,
-        "wins": 4,
-        "draws": 2,
-        "losses": 12
-      },
-      {
-        "id": 11669,
-        "name": "SuperLeague 3 - S4 - 7th",
-        "image_id": "admin_d0d5f6c1-98be-4e58-b601-d72227b1d81e",
-        "season": 4,
-        "value": 0,
-        "awarded_at": "2026-03-26",
-        "league_id": 2039,
-        "tournament_id": null,
-        "wins": 7,
-        "draws": 2,
-        "losses": 6
-      },
-      {
-        "id": 12115,
-        "name": "Conference Premier A - S17 - 12th",
-        "image_id": "f443e905-4f6e-4320-d07f-e5177b1f6600",
-        "season": 17,
-        "value": 250,
-        "awarded_at": "2026-04-02",
-        "league_id": 544,
-        "tournament_id": null,
-        "wins": 11,
-        "draws": 4,
-        "losses": 15
-      },
-      {
-        "id": 12953,
-        "name": "SuperLeague 1 - S5 - 4th",
-        "image_id": "admin_d0d5f6c1-98be-4e58-b601-d72227b1d81e",
-        "season": 5,
-        "value": 15,
-        "awarded_at": "2026-06-29",
-        "league_id": 2037,
-        "tournament_id": null,
-        "wins": 14,
-        "draws": 3,
-        "losses": 5
-      },
-      {
-        "id": 13503,
-        "name": "Conference Premier C - S18 - 5th",
-        "image_id": "admin_039fa66d-78ce-42d7-aaf0-b1add3d6d4c6",
-        "season": 18,
-        "value": 500,
-        "awarded_at": "2026-07-04",
-        "league_id": 547,
-        "tournament_id": null,
-        "wins": 16,
-        "draws": 4,
-        "losses": 6
-      },
-      {
-        "id": 13998,
-        "name": "Cup winners 10 season UCFL",
-        "image_id": "admin_b6bc800f-d186-4f49-b928-6a4ca40676ad",
-        "season": 10,
-        "value": 1000,
-        "awarded_at": "2026-07-28",
-        "league_id": null,
-        "tournament_id": 1909,
-        "wins": 0,
-        "draws": 0,
-        "losses": 0
-      },
-      {
-        "id": 15590,
-        "name": "League Four - S20 - 7th",
-        "image_id": "admin_4ffece7a-1400-43b9-aa8d-9113ccac2dd1",
-        "season": 20,
-        "value": 1500,
-        "awarded_at": "2026-12-26",
-        "league_id": 1511,
-        "tournament_id": null,
-        "wins": 31,
-        "draws": 3,
-        "losses": 16
-      },
-      {
-        "id": 15612,
-        "name": "EU Pro Series LT - S20 - 1st",
-        "image_id": "admin_89cb62e5-5af5-43e3-ba5c-9bf0bb749634",
-        "season": 20,
-        "value": 2000,
-        "awarded_at": "2026-12-26",
-        "league_id": null,
-        "tournament_id": 2164,
-        "wins": 8,
-        "draws": 0,
-        "losses": 1
-      }
-    ],
-    "recentMatches": [
-      {
-        "id": 1660431,
-        "datetime": "2026-12-21T21:15:00+00:00",
-        "competition": "League Four",
-        "opponent": "Samba Carlos",
-        "opponentLogo": "https://virtualprogaming.com/cdn-cgi/imagedelivery/cl8ocWLdmZDs72LEaQYaYw/admin_4a95d977-0fa6-487c-8180-cfc236b06e8b/public",
-        "score": "3:0",
-        "outcome": "W"
-      },
-      {
-        "id": 1691609,
-        "datetime": "2026-12-21T21:15:00+00:00",
-        "competition": "European Pro Series LT",
-        "opponent": "SC Verl eSports",
-        "opponentLogo": "https://virtualprogaming.com/cdn-cgi/imagedelivery/cl8ocWLdmZDs72LEaQYaYw/admin_a08d7946-571a-4ba8-8e6e-161d1495d69d/public",
-        "score": "2:1",
-        "outcome": "W"
-      },
-      {
-        "id": 1660396,
-        "datetime": "2026-12-17T21:15:00+00:00",
-        "competition": "League Four",
-        "opponent": "WARRIORS ESPORTS",
-        "opponentLogo": "https://virtualprogaming.com/cdn-cgi/imagedelivery/cl8ocWLdmZDs72LEaQYaYw/admin_1587103c-cea0-4f07-bddb-76d8bc407273/public",
-        "score": "1:3",
-        "outcome": "L"
-      },
-      {
-        "id": 1660392,
-        "datetime": "2026-12-17T20:45:00+00:00",
-        "competition": "League Four",
-        "opponent": "UNICOS GAMING",
-        "opponentLogo": "https://virtualprogaming.com/cdn-cgi/imagedelivery/cl8ocWLdmZDs72LEaQYaYw/admin_642683dc-157a-4c30-bb0c-b6fc6739bb75/public",
-        "score": "0:7",
-        "outcome": "L"
-      },
-      {
-        "id": 1691608,
-        "datetime": "2026-12-15T21:35:00+00:00",
-        "competition": "European Pro Series LT",
-        "opponent": "Nifty Esports",
-        "opponentLogo": "https://virtualprogaming.com/cdn-cgi/imagedelivery/cl8ocWLdmZDs72LEaQYaYw/admin_ff775dcc-5641-4d7f-bc6e-a2bb59751a15/public",
-        "score": "1:0",
-        "outcome": "W"
-      },
-      {
-        "id": 1660374,
-        "datetime": "2026-12-15T21:15:00+00:00",
-        "competition": "League Four",
-        "opponent": "Barnsley Esports",
-        "opponentLogo": "https://virtualprogaming.com/cdn-cgi/imagedelivery/cl8ocWLdmZDs72LEaQYaYw/admin_b946539e-6ffa-43ab-a0a6-ee30cd1f5ca5/public",
-        "score": "7:2",
-        "outcome": "W"
-      },
-      {
-        "id": 1660358,
-        "datetime": "2026-12-15T20:45:00+00:00",
-        "competition": "League Four",
-        "opponent": "UGENTO ESPORTS",
-        "opponentLogo": "https://virtualprogaming.com/cdn-cgi/imagedelivery/cl8ocWLdmZDs72LEaQYaYw/admin_290c4975-d282-4d77-a8de-879aba81de8d/public",
-        "score": "3:0",
-        "outcome": "W"
-      },
-      {
-        "id": 1660343,
-        "datetime": "2026-12-14T21:15:00+00:00",
-        "competition": "League Four",
-        "opponent": "FC Carthaginios",
-        "opponentLogo": "https://virtualprogaming.com/cdn-cgi/imagedelivery/cl8ocWLdmZDs72LEaQYaYw/admin_1069e9e3-a729-452d-a150-7dbf695bb59f/public",
-        "score": "3:2",
-        "outcome": "W"
-      },
-      {
-        "id": 1660336,
-        "datetime": "2026-12-14T20:45:00+00:00",
-        "competition": "League Four",
-        "opponent": "Zceosh Army",
-        "opponentLogo": "https://virtualprogaming.com/cdn-cgi/imagedelivery/cl8ocWLdmZDs72LEaQYaYw/admin_2bc485c0-9dcb-4223-b83c-db31db904c80/public",
-        "score": "0:1",
-        "outcome": "L"
-      },
-      {
-        "id": 1660318,
-        "datetime": "2026-12-10T21:15:00+00:00",
-        "competition": "League Four",
-        "opponent": "PUR ESPORT",
-        "opponentLogo": "https://virtualprogaming.com/cdn-cgi/imagedelivery/cl8ocWLdmZDs72LEaQYaYw/admin_f837ef1f-56ae-42b4-ab84-ba6fc58ccfa7/public",
-        "score": "3:1",
-        "outcome": "W"
-      },
-      {
-        "id": 1660306,
-        "datetime": "2026-12-10T20:45:00+00:00",
-        "competition": "League Four",
-        "opponent": "Poundz Esports ",
-        "opponentLogo": "https://virtualprogaming.com/cdn-cgi/imagedelivery/cl8ocWLdmZDs72LEaQYaYw/admin_fd4af4dd-8f78-4473-84e9-89791f4803ae/public",
-        "score": "3:0",
-        "outcome": "W"
-      },
-      {
-        "id": 1691605,
-        "datetime": "2026-12-08T21:35:00+00:00",
-        "competition": "European Pro Series LT",
-        "opponent": "No Loss eSports",
-        "opponentLogo": "https://virtualprogaming.com/cdn-cgi/imagedelivery/cl8ocWLdmZDs72LEaQYaYw/admin_a652d9a1-aed9-4461-b640-4a154448c2d0/public",
-        "score": "4:3",
-        "outcome": "W"
-      }
-    ]
+    "trophies": [],
+    "recentMatches": []
   },
   "roster": [
     {
@@ -2120,11 +1683,6 @@
           "goalsConceded": 0
         },
         "vpgSeason": {
-          "username": "Lexor_UA",
-          "position": "CB",
-          "nationality": "UA",
-          "isAssistant": false,
-          "season": 20,
           "matches": 0,
           "goals": 0,
           "assists": 0,
@@ -2164,8 +1722,7 @@
       "isNew": false,
       "priority": 2,
       "platforms": [
-        "UCFL",
-        "VPG"
+        "UCFL"
       ],
       "stats": {
         "ucflSeason": {
@@ -2199,20 +1756,15 @@
           "goalsConceded": 0
         },
         "vpgSeason": {
-          "username": "Gorchak_UA",
-          "position": "CB",
-          "nationality": "UA",
-          "isAssistant": true,
-          "season": 20,
-          "matches": 13,
+          "matches": 0,
           "goals": 0,
           "assists": 0,
-          "cleanSheets": 3,
+          "cleanSheets": 0,
           "saves": 0,
-          "tackles": 8,
-          "passes": 118,
-          "avgRating": 7.44,
-          "cupMatches": 5,
+          "tackles": 0,
+          "passes": 0,
+          "avgRating": 0,
+          "cupMatches": 0,
           "cupGoals": 0,
           "cupAssists": 0
         }
@@ -2243,8 +1795,7 @@
       "isNew": false,
       "priority": 3,
       "platforms": [
-        "UCFL",
-        "VPG"
+        "UCFL"
       ],
       "stats": {
         "ucflSeason": {
@@ -2278,20 +1829,15 @@
           "goalsConceded": 0
         },
         "vpgSeason": {
-          "username": "Dr House",
-          "position": "CB",
-          "nationality": "UA",
-          "isAssistant": false,
-          "season": 20,
-          "matches": 51,
+          "matches": 0,
           "goals": 0,
           "assists": 0,
-          "cleanSheets": 18,
+          "cleanSheets": 0,
           "saves": 0,
-          "tackles": 58,
-          "passes": 550,
-          "avgRating": 7.66,
-          "cupMatches": 16,
+          "tackles": 0,
+          "passes": 0,
+          "avgRating": 0,
+          "cupMatches": 0,
           "cupGoals": 0,
           "cupAssists": 0
         }
@@ -2322,8 +1868,7 @@
       "isNew": false,
       "priority": 4,
       "platforms": [
-        "UCFL",
-        "VPG"
+        "UCFL"
       ],
       "stats": {
         "ucflSeason": {
@@ -2357,20 +1902,15 @@
           "goalsConceded": 60
         },
         "vpgSeason": {
-          "username": "tr1p1k_1",
-          "position": "GK",
-          "nationality": "UA",
-          "isAssistant": false,
-          "season": 20,
-          "matches": 39,
+          "matches": 0,
           "goals": 0,
           "assists": 0,
-          "cleanSheets": 17,
-          "saves": 105,
+          "cleanSheets": 0,
+          "saves": 0,
           "tackles": 0,
-          "passes": 84,
-          "avgRating": 5.8,
-          "cupMatches": 9,
+          "passes": 0,
+          "avgRating": 0,
+          "cupMatches": 0,
           "cupGoals": 0,
           "cupAssists": 0
         }
@@ -2401,8 +1941,7 @@
       "isNew": true,
       "priority": 5,
       "platforms": [
-        "UCFL",
-        "VPG"
+        "UCFL"
       ],
       "stats": {
         "ucflSeason": {
@@ -2436,20 +1975,15 @@
           "goalsConceded": 8
         },
         "vpgSeason": {
-          "username": "psihi1986",
-          "position": "GK",
-          "nationality": "UA",
-          "isAssistant": false,
-          "season": 20,
-          "matches": 31,
+          "matches": 0,
           "goals": 0,
           "assists": 0,
-          "cleanSheets": 9,
-          "saves": 84,
+          "cleanSheets": 0,
+          "saves": 0,
           "tackles": 0,
-          "passes": 77,
-          "avgRating": 5.63,
-          "cupMatches": 13,
+          "passes": 0,
+          "avgRating": 0,
+          "cupMatches": 0,
           "cupGoals": 0,
           "cupAssists": 0
         }
@@ -2553,8 +2087,7 @@
       "isNew": false,
       "priority": 7,
       "platforms": [
-        "UCFL",
-        "VPG"
+        "UCFL"
       ],
       "stats": {
         "ucflSeason": {
@@ -2588,21 +2121,16 @@
           "goalsConceded": 0
         },
         "vpgSeason": {
-          "username": "Hasfer23",
-          "position": "CB",
-          "nationality": "UA",
-          "isAssistant": false,
-          "season": 20,
-          "matches": 73,
-          "goals": 8,
+          "matches": 0,
+          "goals": 0,
           "assists": 0,
-          "cleanSheets": 27,
+          "cleanSheets": 0,
           "saves": 0,
-          "tackles": 72,
-          "passes": 730,
-          "avgRating": 7.63,
-          "cupMatches": 25,
-          "cupGoals": 3,
+          "tackles": 0,
+          "passes": 0,
+          "avgRating": 0,
+          "cupMatches": 0,
+          "cupGoals": 0,
           "cupAssists": 0
         }
       }
@@ -2632,8 +2160,7 @@
       "isNew": false,
       "priority": 8,
       "platforms": [
-        "UCFL",
-        "VPG"
+        "UCFL"
       ],
       "stats": {
         "ucflSeason": {
@@ -2667,22 +2194,17 @@
           "goalsConceded": 0
         },
         "vpgSeason": {
-          "username": "10bogdanych",
-          "position": "ST",
-          "nationality": "UA",
-          "isAssistant": false,
-          "season": 20,
-          "matches": 65,
-          "goals": 44,
-          "assists": 13,
+          "matches": 0,
+          "goals": 0,
+          "assists": 0,
           "cleanSheets": 0,
           "saves": 0,
-          "tackles": 42,
-          "passes": 745,
-          "avgRating": 7.34,
-          "cupMatches": 19,
-          "cupGoals": 16,
-          "cupAssists": 5
+          "tackles": 0,
+          "passes": 0,
+          "avgRating": 0,
+          "cupMatches": 0,
+          "cupGoals": 0,
+          "cupAssists": 0
         }
       }
     },
@@ -2711,8 +2233,7 @@
       "isNew": false,
       "priority": 9,
       "platforms": [
-        "UCFL",
-        "VPG"
+        "UCFL"
       ],
       "stats": {
         "ucflSeason": {
@@ -2746,22 +2267,17 @@
           "goalsConceded": 0
         },
         "vpgSeason": {
-          "username": "Nederfox",
-          "position": "ST",
-          "nationality": "UA",
-          "isAssistant": true,
-          "season": 20,
-          "matches": 71,
-          "goals": 41,
-          "assists": 21,
+          "matches": 0,
+          "goals": 0,
+          "assists": 0,
           "cleanSheets": 0,
           "saves": 0,
-          "tackles": 41,
-          "passes": 730,
-          "avgRating": 7.2,
-          "cupMatches": 25,
-          "cupGoals": 17,
-          "cupAssists": 13
+          "tackles": 0,
+          "passes": 0,
+          "avgRating": 0,
+          "cupMatches": 0,
+          "cupGoals": 0,
+          "cupAssists": 0
         }
       }
     },
@@ -2790,8 +2306,7 @@
       "isNew": false,
       "priority": 10,
       "platforms": [
-        "UCFL",
-        "VPG"
+        "UCFL"
       ],
       "stats": {
         "ucflSeason": {
@@ -2825,22 +2340,17 @@
           "goalsConceded": 0
         },
         "vpgSeason": {
-          "username": "Luneek1",
-          "position": "LW",
-          "nationality": "PL",
-          "isAssistant": false,
-          "season": 20,
-          "matches": 71,
-          "goals": 8,
-          "assists": 23,
+          "matches": 0,
+          "goals": 0,
+          "assists": 0,
           "cleanSheets": 0,
           "saves": 0,
-          "tackles": 72,
-          "passes": 858,
-          "avgRating": 7.47,
-          "cupMatches": 25,
-          "cupGoals": 4,
-          "cupAssists": 10
+          "tackles": 0,
+          "passes": 0,
+          "avgRating": 0,
+          "cupMatches": 0,
+          "cupGoals": 0,
+          "cupAssists": 0
         }
       }
     },
@@ -2942,8 +2452,7 @@
       "isNew": true,
       "priority": 12,
       "platforms": [
-        "UCFL",
-        "VPG"
+        "UCFL"
       ],
       "stats": {
         "ucflSeason": {
@@ -2977,22 +2486,17 @@
           "goalsConceded": 0
         },
         "vpgSeason": {
-          "username": "elaizer7",
-          "position": "CM",
-          "nationality": "UA",
-          "isAssistant": false,
-          "season": 20,
-          "matches": 70,
-          "goals": 2,
-          "assists": 8,
-          "cleanSheets": 27,
+          "matches": 0,
+          "goals": 0,
+          "assists": 0,
+          "cleanSheets": 0,
           "saves": 0,
-          "tackles": 81,
-          "passes": 1178,
-          "avgRating": 7.53,
-          "cupMatches": 24,
-          "cupGoals": 2,
-          "cupAssists": 4
+          "tackles": 0,
+          "passes": 0,
+          "avgRating": 0,
+          "cupMatches": 0,
+          "cupGoals": 0,
+          "cupAssists": 0
         }
       }
     },
@@ -3055,11 +2559,6 @@
           "goalsConceded": 0
         },
         "vpgSeason": {
-          "username": "Hallowed_bread3",
-          "position": "CAM",
-          "nationality": "UA",
-          "isAssistant": false,
-          "season": 20,
           "matches": 0,
           "goals": 0,
           "assists": 0,
@@ -3099,8 +2598,7 @@
       "isNew": false,
       "priority": 14,
       "platforms": [
-        "UCFL",
-        "VPG"
+        "UCFL"
       ],
       "stats": {
         "ucflSeason": {
@@ -3134,22 +2632,17 @@
           "goalsConceded": 0
         },
         "vpgSeason": {
-          "username": "etherealyo",
-          "position": "CAM",
-          "nationality": "UA",
-          "isAssistant": false,
-          "season": 20,
-          "matches": 37,
-          "goals": 3,
-          "assists": 8,
+          "matches": 0,
+          "goals": 0,
+          "assists": 0,
           "cleanSheets": 0,
           "saves": 0,
-          "tackles": 64,
-          "passes": 658,
-          "avgRating": 7.68,
-          "cupMatches": 10,
-          "cupGoals": 2,
-          "cupAssists": 5
+          "tackles": 0,
+          "passes": 0,
+          "avgRating": 0,
+          "cupMatches": 0,
+          "cupGoals": 0,
+          "cupAssists": 0
         }
       }
     },
@@ -3178,8 +2671,7 @@
       "isNew": false,
       "priority": 15,
       "platforms": [
-        "UCFL",
-        "VPG"
+        "UCFL"
       ],
       "stats": {
         "ucflSeason": {
@@ -3213,22 +2705,17 @@
           "goalsConceded": 0
         },
         "vpgSeason": {
-          "username": "Andrew_3707",
-          "position": "CM",
-          "nationality": "UA",
-          "isAssistant": true,
-          "season": 20,
-          "matches": 71,
-          "goals": 2,
-          "assists": 10,
-          "cleanSheets": 26,
+          "matches": 0,
+          "goals": 0,
+          "assists": 0,
+          "cleanSheets": 0,
           "saves": 0,
-          "tackles": 68,
-          "passes": 988,
-          "avgRating": 7.32,
-          "cupMatches": 25,
-          "cupGoals": 1,
-          "cupAssists": 5
+          "tackles": 0,
+          "passes": 0,
+          "avgRating": 0,
+          "cupMatches": 0,
+          "cupGoals": 0,
+          "cupAssists": 0
         }
       }
     },
@@ -3288,11 +2775,6 @@
           "goalsConceded": 7
         },
         "vpgSeason": {
-          "username": "Peltik",
-          "position": "CM",
-          "nationality": "UA",
-          "isAssistant": false,
-          "season": 20,
           "matches": 0,
           "goals": 0,
           "assists": 0,
@@ -3332,8 +2814,7 @@
       "isNew": false,
       "priority": 17,
       "platforms": [
-        "UCFL",
-        "VPG"
+        "UCFL"
       ],
       "stats": {
         "ucflSeason": {
@@ -3367,22 +2848,17 @@
           "goalsConceded": 0
         },
         "vpgSeason": {
-          "username": "SiRiOuS38",
-          "position": "RW",
-          "nationality": "ES",
-          "isAssistant": false,
-          "season": 20,
-          "matches": 37,
-          "goals": 2,
-          "assists": 3,
-          "cleanSheets": 1,
+          "matches": 0,
+          "goals": 0,
+          "assists": 0,
+          "cleanSheets": 0,
           "saves": 0,
-          "tackles": 36,
-          "passes": 433,
-          "avgRating": 7.04,
-          "cupMatches": 10,
+          "tackles": 0,
+          "passes": 0,
+          "avgRating": 0,
+          "cupMatches": 0,
           "cupGoals": 0,
-          "cupAssists": 2
+          "cupAssists": 0
         }
       }
     },
@@ -3411,8 +2887,7 @@
       "isNew": true,
       "priority": 18,
       "platforms": [
-        "UCFL",
-        "VPG"
+        "UCFL"
       ],
       "stats": {
         "ucflSeason": {
@@ -3446,20 +2921,15 @@
           "goalsConceded": 0
         },
         "vpgSeason": {
-          "username": "Alex_Legeida",
-          "position": "CM",
-          "nationality": "UA",
-          "isAssistant": false,
-          "season": 20,
-          "matches": 5,
+          "matches": 0,
           "goals": 0,
           "assists": 0,
-          "cleanSheets": 1,
+          "cleanSheets": 0,
           "saves": 0,
-          "tackles": 4,
-          "passes": 46,
-          "avgRating": 7.4,
-          "cupMatches": 5,
+          "tackles": 0,
+          "passes": 0,
+          "avgRating": 0,
+          "cupMatches": 0,
           "cupGoals": 0,
           "cupAssists": 0
         }
@@ -3490,8 +2960,7 @@
       "isNew": true,
       "priority": 19,
       "platforms": [
-        "UCFL",
-        "VPG"
+        "UCFL"
       ],
       "stats": {
         "ucflSeason": {
@@ -3525,20 +2994,15 @@
           "goalsConceded": 0
         },
         "vpgSeason": {
-          "username": "SirGusya",
-          "position": "CM",
-          "nationality": "UA",
-          "isAssistant": false,
-          "season": 20,
-          "matches": 7,
+          "matches": 0,
           "goals": 0,
-          "assists": 1,
+          "assists": 0,
           "cleanSheets": 0,
           "saves": 0,
-          "tackles": 5,
-          "passes": 101,
-          "avgRating": 6.83,
-          "cupMatches": 1,
+          "tackles": 0,
+          "passes": 0,
+          "avgRating": 0,
+          "cupMatches": 0,
           "cupGoals": 0,
           "cupAssists": 0
         }
@@ -3610,150 +3074,6 @@
           "avgRating": 0,
           "cupMatches": 0,
           "cupGoals": 0,
-          "cupAssists": 0
-        }
-      }
-    },
-    {
-      "id": "romanqwest",
-      "name": "ROMANQWEST",
-      "realName": null,
-      "ucflHandle": null,
-      "vpgHandle": "RomanQwest",
-      "number": "3",
-      "ovr": 90,
-      "pos": "ЦЗ",
-      "posEn": "CB",
-      "posCategory": "DEFENSE",
-      "archetype": "Stopper",
-      "height": "188",
-      "weight": "82",
-      "preferredFoot": "Права",
-      "skillMoves": 3,
-      "weakFoot": 4,
-      "role": "Захисник VPG Europe #3",
-      "badge": "🌍 VPG Europe • ЦЗ",
-      "quote": "«Один із лідерів оборонної лінії Brothers у європейських дивізіонах VPG та кубку Pro Series.»",
-      "image": null,
-      "appScreen": null,
-      "isNew": true,
-      "priority": 21,
-      "platforms": [
-        "VPG"
-      ],
-      "stats": {
-        "ucflSeason": {
-          "matches": 0,
-          "goals": 0,
-          "assists": 0,
-          "rating": 0,
-          "posWon": 0,
-          "passPct": 0,
-          "tackles": 0,
-          "interceptions": 0,
-          "saves": 0,
-          "savePct": 0
-        },
-        "ucflAllTime": {
-          "matches": 0,
-          "goals": 0,
-          "assists": 0,
-          "rating": 0,
-          "posWon": 0,
-          "passPct": 0,
-          "tackles": 0,
-          "interceptions": 0,
-          "saves": 0,
-          "savePct": 0
-        },
-        "vpgSeason": {
-          "username": "RomanQwest",
-          "position": "CB",
-          "nationality": "UA",
-          "isAssistant": false,
-          "season": 20,
-          "matches": 73,
-          "goals": 16,
-          "assists": 7,
-          "cleanSheets": 27,
-          "saves": 0,
-          "tackles": 126,
-          "passes": 898,
-          "avgRating": 8.45,
-          "cupMatches": 25,
-          "cupGoals": 9,
-          "cupAssists": 0
-        }
-      }
-    },
-    {
-      "id": "vpg_ostap_dnp",
-      "name": "OSTAP_DNP",
-      "realName": null,
-      "ucflHandle": null,
-      "vpgHandle": "Ostap_dnp",
-      "number": "25",
-      "ovr": 88,
-      "pos": "ПП",
-      "posEn": "RM",
-      "posCategory": "ATTACK",
-      "archetype": "Engine",
-      "height": "184",
-      "weight": "77",
-      "preferredFoot": "Права",
-      "skillMoves": 4,
-      "weakFoot": 4,
-      "role": "Легіонер VPG Europe • ПП",
-      "badge": "🌍 VPG Europe • ПП",
-      "quote": "«Виступає за клуб Brothers у міжнародних дивізіонах VPG Europe та кубку Pro Series.»",
-      "image": null,
-      "appScreen": null,
-      "isNew": false,
-      "priority": 60,
-      "platforms": [
-        "VPG"
-      ],
-      "stats": {
-        "ucflSeason": {
-          "matches": 0,
-          "goals": 0,
-          "assists": 0,
-          "rating": 0,
-          "posWon": 0,
-          "passPct": 0,
-          "tackles": 0,
-          "interceptions": 0,
-          "saves": 0,
-          "savePct": 0
-        },
-        "ucflAllTime": {
-          "matches": 0,
-          "goals": 0,
-          "assists": 0,
-          "rating": 0,
-          "posWon": 0,
-          "passPct": 0,
-          "tackles": 0,
-          "interceptions": 0,
-          "saves": 0,
-          "savePct": 0
-        },
-        "vpgSeason": {
-          "username": "Ostap_dnp",
-          "position": "RM",
-          "nationality": "UA",
-          "isAssistant": false,
-          "season": 20,
-          "matches": 31,
-          "goals": 4,
-          "assists": 6,
-          "cleanSheets": 0,
-          "saves": 0,
-          "tackles": 25,
-          "passes": 294,
-          "avgRating": 7.16,
-          "cupMatches": 5,
-          "cupGoals": 2,
           "cupAssists": 0
         }
       }
